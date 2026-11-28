@@ -1,0 +1,8006 @@
+{
+ "fetched_at": "2026-11-28T05:48:13+00:00",
+ "source": "https://crates.io/api/v1/crates?sort=downloads",
+ "crates": [
+  {
+   "rank": 1,
+   "name": "hashbrown",
+   "downloads": 3282570277,
+   "recent_downloads": 983591019,
+   "default_version": "0.17.2",
+   "updated_at": "2026-11-22T01:08:02.018306Z"
+  },
+  {
+   "rank": 2,
+   "name": "syn",
+   "downloads": 3236138543,
+   "recent_downloads": 980667688,
+   "default_version": "3.0.10",
+   "updated_at": "2026-11-09T05:53:12.392384Z"
+  },
+  {
+   "rank": 3,
+   "name": "getrandom",
+   "downloads": 2780535169,
+   "recent_downloads": 893801407,
+   "default_version": "0.4.3",
+   "updated_at": "2026-06-17T18:01:59.979552Z"
+  },
+  {
+   "rank": 4,
+   "name": "bitflags",
+   "downloads": 2390826251,
+   "recent_downloads": 641530787,
+   "default_version": "2.13.2",
+   "updated_at": "2026-09-10T01:11:38.500809Z"
+  },
+  {
+   "rank": 5,
+   "name": "rand_core",
+   "downloads": 2333280191,
+   "recent_downloads": 697290036,
+   "default_version": "0.10.1",
+   "updated_at": "2026-09-02T08:19:33.285884Z"
+  },
+  {
+   "rank": 6,
+   "name": "rand",
+   "downloads": 2311761791,
+   "recent_downloads": 697010960,
+   "default_version": "0.10.4",
+   "updated_at": "2026-11-15T13:54:26.803018Z"
+  },
+  {
+   "rank": 7,
+   "name": "base64",
+   "downloads": 2087965672,
+   "recent_downloads": 590251437,
+   "default_version": "0.23.1",
+   "updated_at": "2026-08-04T12:34:31.976297Z"
+  },
+  {
+   "rank": 8,
+   "name": "libc",
+   "downloads": 2079034190,
+   "recent_downloads": 527082807,
+   "default_version": "0.2.191",
+   "updated_at": "2026-10-16T22:56:46.041660Z"
+  },
+  {
+   "rank": 9,
+   "name": "quote",
+   "downloads": 2064372431,
+   "recent_downloads": 527450599,
+   "default_version": "1.0.47",
+   "updated_at": "2026-07-19T00:16:57.083778Z"
+  },
+  {
+   "rank": 10,
+   "name": "proc-macro2",
+   "downloads": 2053824327,
+   "recent_downloads": 520661088,
+   "default_version": "1.0.107",
+   "updated_at": "2026-07-19T00:18:25.189787Z"
+  },
+  {
+   "rank": 11,
+   "name": "windows-sys",
+   "downloads": 2026627149,
+   "recent_downloads": 549481905,
+   "default_version": "0.61.2",
+   "updated_at": "2025-10-06T19:18:30.163595Z"
+  },
+  {
+   "rank": 12,
+   "name": "indexmap",
+   "downloads": 1987533464,
+   "recent_downloads": 525937417,
+   "default_version": "2.14.2",
+   "updated_at": "2026-09-05T01:53:48.019655Z"
+  },
+  {
+   "rank": 13,
+   "name": "thiserror-impl",
+   "downloads": 1964725366,
+   "recent_downloads": 579287306,
+   "default_version": "2.0.21",
+   "updated_at": "2026-09-23T20:24:05.038819Z"
+  },
+  {
+   "rank": 14,
+   "name": "thiserror",
+   "downloads": 1964573479,
+   "recent_downloads": 579368342,
+   "default_version": "2.0.21",
+   "updated_at": "2026-09-23T20:24:07.771104Z"
+  },
+  {
+   "rank": 15,
+   "name": "itertools",
+   "downloads": 1936047535,
+   "recent_downloads": 502293196,
+   "default_version": "0.15.0",
+   "updated_at": "2026-06-16T15:09:28.880416Z"
+  },
+  {
+   "rank": 16,
+   "name": "cfg-if",
+   "downloads": 1859946922,
+   "recent_downloads": 493556074,
+   "default_version": "1.0.5",
+   "updated_at": "2026-10-13T06:49:22.204875Z"
+  },
+  {
+   "rank": 17,
+   "name": "memchr",
+   "downloads": 1837799488,
+   "recent_downloads": 502937896,
+   "default_version": "2.8.3",
+   "updated_at": "2026-07-08T00:49:54.408285Z"
+  },
+  {
+   "rank": 18,
+   "name": "unicode-ident",
+   "downloads": 1806518893,
+   "recent_downloads": 506401758,
+   "default_version": "1.0.27",
+   "updated_at": "2026-10-12T04:20:27.796258Z"
+  },
+  {
+   "rank": 19,
+   "name": "serde",
+   "downloads": 1797632242,
+   "recent_downloads": 468373298,
+   "default_version": "1.0.229",
+   "updated_at": "2026-07-18T23:05:13.266456Z"
+  },
+  {
+   "rank": 20,
+   "name": "regex-syntax",
+   "downloads": 1784266550,
+   "recent_downloads": 403257517,
+   "default_version": "0.8.12",
+   "updated_at": "2026-11-19T05:14:14.540595Z"
+  },
+  {
+   "rank": 21,
+   "name": "rand_chacha",
+   "downloads": 1753631096,
+   "recent_downloads": 439062022,
+   "default_version": "0.10.0",
+   "updated_at": "2026-11-18T14:12:19.966185Z"
+  },
+  {
+   "rank": 22,
+   "name": "itoa",
+   "downloads": 1738818739,
+   "recent_downloads": 466957577,
+   "default_version": "1.0.19",
+   "updated_at": "2026-11-09T01:42:29.996457Z"
+  },
+  {
+   "rank": 23,
+   "name": "serde_derive",
+   "downloads": 1710273433,
+   "recent_downloads": 455740441,
+   "default_version": "1.0.229",
+   "updated_at": "2026-07-18T23:05:07.504375Z"
+  },
+  {
+   "rank": 24,
+   "name": "serde_json",
+   "downloads": 1705279259,
+   "recent_downloads": 471686474,
+   "default_version": "1.0.154",
+   "updated_at": "2026-10-11T15:31:46.076577Z"
+  },
+  {
+   "rank": 25,
+   "name": "heck",
+   "downloads": 1639679426,
+   "recent_downloads": 410452270,
+   "default_version": "0.5.0",
+   "updated_at": "2024-03-12T22:42:23.303234Z"
+  },
+  {
+   "rank": 26,
+   "name": "autocfg",
+   "downloads": 1638337249,
+   "recent_downloads": 407824362,
+   "default_version": "1.5.1",
+   "updated_at": "2026-05-22T11:03:04.576867Z"
+  },
+  {
+   "rank": 27,
+   "name": "log",
+   "downloads": 1616183189,
+   "recent_downloads": 428663586,
+   "default_version": "0.4.35",
+   "updated_at": "2026-10-30T21:36:19.748360Z"
+  },
+  {
+   "rank": 28,
+   "name": "once_cell",
+   "downloads": 1612663881,
+   "recent_downloads": 419094013,
+   "default_version": "1.21.4",
+   "updated_at": "2026-03-12T10:59:52.512992Z"
+  },
+  {
+   "rank": 29,
+   "name": "cc",
+   "downloads": 1600430231,
+   "recent_downloads": 422116620,
+   "default_version": "1.12.0",
+   "updated_at": "2026-11-27T06:16:09.631686Z"
+  },
+  {
+   "rank": 30,
+   "name": "regex-automata",
+   "downloads": 1582126861,
+   "recent_downloads": 391632215,
+   "default_version": "0.4.19",
+   "updated_at": "2026-11-19T05:14:11.569972Z"
+  },
+  {
+   "rank": 31,
+   "name": "socket2",
+   "downloads": 1566440322,
+   "recent_downloads": 410644241,
+   "default_version": "0.6.5",
+   "updated_at": "2026-11-24T17:30:20.824742Z"
+  },
+  {
+   "rank": 32,
+   "name": "smallvec",
+   "downloads": 1542760131,
+   "recent_downloads": 419283707,
+   "default_version": "1.16.6",
+   "updated_at": "2026-11-18T08:09:40.352001Z"
+  },
+  {
+   "rank": 33,
+   "name": "rustix",
+   "downloads": 1482085324,
+   "recent_downloads": 401421895,
+   "default_version": "1.1.6",
+   "updated_at": "2026-10-27T00:49:03.146056Z"
+  },
+  {
+   "rank": 34,
+   "name": "digest",
+   "downloads": 1473159888,
+   "recent_downloads": 467069241,
+   "default_version": "0.11.3",
+   "updated_at": "2026-05-03T12:54:48.023505Z"
+  },
+  {
+   "rank": 35,
+   "name": "regex",
+   "downloads": 1460733041,
+   "recent_downloads": 356809558,
+   "default_version": "1.13.2",
+   "updated_at": "2026-11-19T05:14:10.234069Z"
+  },
+  {
+   "rank": 36,
+   "name": "aho-corasick",
+   "downloads": 1458054004,
+   "recent_downloads": 374344925,
+   "default_version": "1.1.5",
+   "updated_at": "2026-08-03T11:44:11.111398Z"
+  },
+  {
+   "rank": 37,
+   "name": "block-buffer",
+   "downloads": 1442551304,
+   "recent_downloads": 460523844,
+   "default_version": "0.12.1",
+   "updated_at": "2026-06-11T15:40:05.682576Z"
+  },
+  {
+   "rank": 38,
+   "name": "ryu",
+   "downloads": 1399206283,
+   "recent_downloads": 318793776,
+   "default_version": "1.0.23",
+   "updated_at": "2026-02-08T20:34:03.456199Z"
+  },
+  {
+   "rank": 39,
+   "name": "linux-raw-sys",
+   "downloads": 1396664107,
+   "recent_downloads": 377687724,
+   "default_version": "0.12.1",
+   "updated_at": "2025-12-23T00:00:07.059646Z"
+  },
+  {
+   "rank": 40,
+   "name": "clap",
+   "downloads": 1394082672,
+   "recent_downloads": 306431365,
+   "default_version": "4.6.10",
+   "updated_at": "2026-11-24T21:41:19.477913Z"
+  },
+  {
+   "rank": 41,
+   "name": "cpufeatures",
+   "downloads": 1391874822,
+   "recent_downloads": 507988226,
+   "default_version": "0.3.1",
+   "updated_at": "2026-08-26T18:40:04.110390Z"
+  },
+  {
+   "rank": 42,
+   "name": "parking_lot_core",
+   "downloads": 1369980503,
+   "recent_downloads": 312411244,
+   "default_version": "0.10.0",
+   "updated_at": "2026-10-21T10:30:41.689158Z"
+  },
+  {
+   "rank": 43,
+   "name": "windows_x86_64_msvc",
+   "downloads": 1354009460,
+   "recent_downloads": 309083491,
+   "default_version": "0.53.1",
+   "updated_at": "2025-10-06T17:34:07.266605Z"
+  },
+  {
+   "rank": 44,
+   "name": "bytes",
+   "downloads": 1347537642,
+   "recent_downloads": 360255771,
+   "default_version": "1.12.2",
+   "updated_at": "2026-11-17T20:58:59.774443Z"
+  },
+  {
+   "rank": 45,
+   "name": "parking_lot",
+   "downloads": 1337250668,
+   "recent_downloads": 307626298,
+   "default_version": "0.13.0",
+   "updated_at": "2026-10-21T10:30:45.752743Z"
+  },
+  {
+   "rank": 46,
+   "name": "strsim",
+   "downloads": 1331599856,
+   "recent_downloads": 303232172,
+   "default_version": "0.11.1",
+   "updated_at": "2024-04-02T22:18:09.406790Z"
+  },
+  {
+   "rank": 47,
+   "name": "mio",
+   "downloads": 1330843401,
+   "recent_downloads": 349483630,
+   "default_version": "1.2.5",
+   "updated_at": "2026-11-13T17:07:23.414067Z"
+  },
+  {
+   "rank": 48,
+   "name": "pin-project-lite",
+   "downloads": 1327796090,
+   "recent_downloads": 355677973,
+   "default_version": "0.2.18",
+   "updated_at": "2026-11-19T16:48:32.689240Z"
+  },
+  {
+   "rank": 49,
+   "name": "http",
+   "downloads": 1324226003,
+   "recent_downloads": 360974899,
+   "default_version": "1.5.0",
+   "updated_at": "2026-07-29T14:57:21.755258Z"
+  },
+  {
+   "rank": 50,
+   "name": "sha2",
+   "downloads": 1314916218,
+   "recent_downloads": 427472383,
+   "default_version": "0.11.2",
+   "updated_at": "2026-11-25T15:26:54.368320Z"
+  },
+  {
+   "rank": 51,
+   "name": "num-traits",
+   "downloads": 1305144318,
+   "recent_downloads": 340924093,
+   "default_version": "0.2.19",
+   "updated_at": "2024-05-03T21:27:39.856244Z"
+  },
+  {
+   "rank": 52,
+   "name": "windows_x86_64_gnu",
+   "downloads": 1304609006,
+   "recent_downloads": 296937991,
+   "default_version": "0.53.1",
+   "updated_at": "2025-10-06T17:33:55.996108Z"
+  },
+  {
+   "rank": 53,
+   "name": "version_check",
+   "downloads": 1303577677,
+   "recent_downloads": 333512918,
+   "default_version": "0.9.5",
+   "updated_at": "2024-07-25T23:38:14.142737Z"
+  },
+  {
+   "rank": 54,
+   "name": "windows-targets",
+   "downloads": 1297093137,
+   "recent_downloads": 303839993,
+   "default_version": "0.53.5",
+   "updated_at": "2025-10-06T19:18:45.726277Z"
+  },
+  {
+   "rank": 55,
+   "name": "windows_aarch64_msvc",
+   "downloads": 1296037071,
+   "recent_downloads": 294896003,
+   "default_version": "0.53.1",
+   "updated_at": "2025-10-06T17:33:33.380608Z"
+  },
+  {
+   "rank": 56,
+   "name": "either",
+   "downloads": 1294456837,
+   "recent_downloads": 337145692,
+   "default_version": "1.19.0",
+   "updated_at": "2026-10-06T18:29:04.213219Z"
+  },
+  {
+   "rank": 57,
+   "name": "windows_i686_msvc",
+   "downloads": 1293304552,
+   "recent_downloads": 293250078,
+   "default_version": "0.53.1",
+   "updated_at": "2025-10-06T17:33:49.033999Z"
+  },
+  {
+   "rank": 58,
+   "name": "windows_i686_gnu",
+   "downloads": 1291187323,
+   "recent_downloads": 293110703,
+   "default_version": "0.53.1",
+   "updated_at": "2025-10-06T17:33:40.576678Z"
+  },
+  {
+   "rank": 59,
+   "name": "semver",
+   "downloads": 1263511957,
+   "recent_downloads": 314004786,
+   "default_version": "1.0.28",
+   "updated_at": "2026-04-04T00:25:14.379075Z"
+  },
+  {
+   "rank": 60,
+   "name": "crypto-common",
+   "downloads": 1262993260,
+   "recent_downloads": 454433286,
+   "default_version": "0.2.2",
+   "updated_at": "2026-05-19T16:01:22.304187Z"
+  },
+  {
+   "rank": 61,
+   "name": "tokio",
+   "downloads": 1255773514,
+   "recent_downloads": 334090952,
+   "default_version": "1.54.1",
+   "updated_at": "2026-10-21T21:05:43.950213Z"
+  },
+  {
+   "rank": 62,
+   "name": "winnow",
+   "downloads": 1253232540,
+   "recent_downloads": 411024123,
+   "default_version": "1.0.5",
+   "updated_at": "2026-11-05T01:18:41.061954Z"
+  },
+  {
+   "rank": 63,
+   "name": "lock_api",
+   "downloads": 1248033675,
+   "recent_downloads": 304267843,
+   "default_version": "0.5.0",
+   "updated_at": "2026-10-21T10:30:36.849357Z"
+  },
+  {
+   "rank": 64,
+   "name": "windows_aarch64_gnullvm",
+   "downloads": 1239849121,
+   "recent_downloads": 288489030,
+   "default_version": "0.53.1",
+   "updated_at": "2025-10-06T17:33:29.033577Z"
+  },
+  {
+   "rank": 65,
+   "name": "windows_x86_64_gnullvm",
+   "downloads": 1239721709,
+   "recent_downloads": 288378017,
+   "default_version": "0.53.1",
+   "updated_at": "2025-10-06T17:34:01.241547Z"
+  },
+  {
+   "rank": 66,
+   "name": "anyhow",
+   "downloads": 1231086822,
+   "recent_downloads": 317259786,
+   "default_version": "1.0.105",
+   "updated_at": "2026-11-23T06:21:21.769182Z"
+  },
+  {
+   "rank": 67,
+   "name": "lazy_static",
+   "downloads": 1230694713,
+   "recent_downloads": 287606663,
+   "default_version": "1.5.1",
+   "updated_at": "2026-10-01T07:26:15.744470Z"
+  },
+  {
+   "rank": 68,
+   "name": "zerocopy",
+   "downloads": 1215499573,
+   "recent_downloads": 362135368,
+   "default_version": "0.8.66",
+   "updated_at": "2026-11-25T21:46:47.272241Z"
+  },
+  {
+   "rank": 69,
+   "name": "futures-core",
+   "downloads": 1215498225,
+   "recent_downloads": 342959877,
+   "default_version": "0.3.34",
+   "updated_at": "2026-11-02T13:23:45.317486Z"
+  },
+  {
+   "rank": 70,
+   "name": "idna",
+   "downloads": 1211355084,
+   "recent_downloads": 296964789,
+   "default_version": "1.1.0",
+   "updated_at": "2025-08-21T08:48:20.326736Z"
+  },
+  {
+   "rank": 71,
+   "name": "toml",
+   "downloads": 1205046210,
+   "recent_downloads": 345440966,
+   "default_version": "1.2.3+spec-1.1.0",
+   "updated_at": "2026-11-25T01:44:12.122385Z"
+  },
+  {
+   "rank": 72,
+   "name": "futures-util",
+   "downloads": 1200399927,
+   "recent_downloads": 340312642,
+   "default_version": "0.3.34",
+   "updated_at": "2026-11-02T13:23:55.452591Z"
+  },
+  {
+   "rank": 73,
+   "name": "slab",
+   "downloads": 1199806550,
+   "recent_downloads": 324991743,
+   "default_version": "0.4.12",
+   "updated_at": "2026-01-31T12:59:22.609198Z"
+  },
+  {
+   "rank": 74,
+   "name": "scopeguard",
+   "downloads": 1199733224,
+   "recent_downloads": 298163299,
+   "default_version": "1.2.0",
+   "updated_at": "2023-07-17T13:47:53.232324Z"
+  },
+  {
+   "rank": 75,
+   "name": "futures-task",
+   "downloads": 1197481023,
+   "recent_downloads": 338531533,
+   "default_version": "0.3.34",
+   "updated_at": "2026-11-02T13:23:50.839419Z"
+  },
+  {
+   "rank": 76,
+   "name": "hyper",
+   "downloads": 1187707319,
+   "recent_downloads": 311026557,
+   "default_version": "1.13.0",
+   "updated_at": "2026-11-23T21:22:31.995335Z"
+  },
+  {
+   "rank": 77,
+   "name": "typenum",
+   "downloads": 1187605518,
+   "recent_downloads": 342644191,
+   "default_version": "1.20.1",
+   "updated_at": "2026-05-29T16:00:41.793255Z"
+  },
+  {
+   "rank": 78,
+   "name": "fastrand",
+   "downloads": 1186065580,
+   "recent_downloads": 324355915,
+   "default_version": "2.5.0",
+   "updated_at": "2026-07-19T12:40:53.683020Z"
+  },
+  {
+   "rank": 79,
+   "name": "miniz_oxide",
+   "downloads": 1184053747,
+   "recent_downloads": 327334433,
+   "default_version": "0.9.1",
+   "updated_at": "2026-03-13T00:19:26.378812Z"
+  },
+  {
+   "rank": 80,
+   "name": "rustls",
+   "downloads": 1180041535,
+   "recent_downloads": 308390852,
+   "default_version": "0.23.46",
+   "updated_at": "2026-11-12T14:18:37.811990Z"
+  },
+  {
+   "rank": 81,
+   "name": "shlex",
+   "downloads": 1172735890,
+   "recent_downloads": 399001468,
+   "default_version": "2.0.1",
+   "updated_at": "2026-05-17T18:56:12.775983Z"
+  },
+  {
+   "rank": 82,
+   "name": "crossbeam-utils",
+   "downloads": 1172049780,
+   "recent_downloads": 308077233,
+   "default_version": "0.8.23",
+   "updated_at": "2026-09-05T17:46:14.665751Z"
+  },
+  {
+   "rank": 83,
+   "name": "percent-encoding",
+   "downloads": 1165491710,
+   "recent_downloads": 311041125,
+   "default_version": "2.3.2",
+   "updated_at": "2025-08-21T08:46:50.131801Z"
+  },
+  {
+   "rank": 84,
+   "name": "generic-array",
+   "downloads": 1159493051,
+   "recent_downloads": 312512083,
+   "default_version": "1.4.5",
+   "updated_at": "2026-08-13T23:24:49.084689Z"
+  },
+  {
+   "rank": 85,
+   "name": "http-body",
+   "downloads": 1141171030,
+   "recent_downloads": 314821500,
+   "default_version": "1.1.0",
+   "updated_at": "2026-07-13T17:25:06.475903Z"
+  },
+  {
+   "rank": 86,
+   "name": "futures-channel",
+   "downloads": 1134338479,
+   "recent_downloads": 308733675,
+   "default_version": "0.3.34",
+   "updated_at": "2026-11-02T13:23:44.852695Z"
+  },
+  {
+   "rank": 87,
+   "name": "futures-sink",
+   "downloads": 1134230141,
+   "recent_downloads": 305722809,
+   "default_version": "0.3.34",
+   "updated_at": "2026-11-02T13:23:48.828338Z"
+  },
+  {
+   "rank": 88,
+   "name": "equivalent",
+   "downloads": 1133172808,
+   "recent_downloads": 358750991,
+   "default_version": "1.0.3",
+   "updated_at": "2026-10-13T23:06:49.442503Z"
+  },
+  {
+   "rank": 89,
+   "name": "time",
+   "downloads": 1128564239,
+   "recent_downloads": 268098702,
+   "default_version": "0.3.55",
+   "updated_at": "2026-08-01T08:08:34.139758Z"
+  },
+  {
+   "rank": 90,
+   "name": "url",
+   "downloads": 1123997532,
+   "recent_downloads": 289300599,
+   "default_version": "2.5.9",
+   "updated_at": "2026-11-20T23:03:07.148548Z"
+  },
+  {
+   "rank": 91,
+   "name": "ppv-lite86",
+   "downloads": 1123524005,
+   "recent_downloads": 271121111,
+   "default_version": "0.2.21",
+   "updated_at": "2025-03-09T20:01:40.419162Z"
+  },
+  {
+   "rank": 92,
+   "name": "errno",
+   "downloads": 1120122490,
+   "recent_downloads": 326817502,
+   "default_version": "0.3.15",
+   "updated_at": "2026-11-12T09:54:35.128491Z"
+  },
+  {
+   "rank": 93,
+   "name": "tracing-core",
+   "downloads": 1118053903,
+   "recent_downloads": 299615293,
+   "default_version": "0.1.36",
+   "updated_at": "2025-12-18T14:13:04.171045Z"
+  },
+  {
+   "rank": 94,
+   "name": "toml_datetime",
+   "downloads": 1112929216,
+   "recent_downloads": 377818547,
+   "default_version": "1.1.3+spec-1.1.0",
+   "updated_at": "2026-11-06T13:52:00.591421Z"
+  },
+  {
+   "rank": 95,
+   "name": "tracing",
+   "downloads": 1107840317,
+   "recent_downloads": 300215838,
+   "default_version": "0.1.44",
+   "updated_at": "2025-12-18T14:26:12.360139Z"
+  },
+  {
+   "rank": 96,
+   "name": "clap_lex",
+   "downloads": 1107409493,
+   "recent_downloads": 273853321,
+   "default_version": "1.1.2",
+   "updated_at": "2026-11-16T23:54:38.124200Z"
+  },
+  {
+   "rank": 97,
+   "name": "toml_edit",
+   "downloads": 1086048380,
+   "recent_downloads": 312750754,
+   "default_version": "0.25.21+spec-1.1.0",
+   "updated_at": "2026-11-25T01:44:12.895367Z"
+  },
+  {
+   "rank": 98,
+   "name": "rustc-hash",
+   "downloads": 1085096635,
+   "recent_downloads": 334533426,
+   "default_version": "2.1.3",
+   "updated_at": "2026-07-03T11:55:08.028059Z"
+  },
+  {
+   "rank": 99,
+   "name": "futures-io",
+   "downloads": 1077143148,
+   "recent_downloads": 287273212,
+   "default_version": "0.3.34",
+   "updated_at": "2026-11-02T13:23:46.391401Z"
+  },
+  {
+   "rank": 100,
+   "name": "tempfile",
+   "downloads": 1049214186,
+   "recent_downloads": 277305217,
+   "default_version": "3.27.0",
+   "updated_at": "2026-03-11T00:20:04.812840Z"
+  },
+  {
+   "rank": 101,
+   "name": "uuid",
+   "downloads": 1045517332,
+   "recent_downloads": 282734788,
+   "default_version": "1.29.3",
+   "updated_at": "2026-11-17T01:19:44.774559Z"
+  },
+  {
+   "rank": 102,
+   "name": "form_urlencoded",
+   "downloads": 1043248678,
+   "recent_downloads": 285135154,
+   "default_version": "1.2.3",
+   "updated_at": "2026-11-20T23:02:49.484853Z"
+  },
+  {
+   "rank": 103,
+   "name": "rustls-webpki",
+   "downloads": 1036418057,
+   "recent_downloads": 298482459,
+   "default_version": "0.103.17",
+   "updated_at": "2026-11-12T17:39:47.642757Z"
+  },
+  {
+   "rank": 104,
+   "name": "tokio-macros",
+   "downloads": 1032090807,
+   "recent_downloads": 280676829,
+   "default_version": "2.7.2",
+   "updated_at": "2026-07-29T13:15:27.042096Z"
+  },
+  {
+   "rank": 105,
+   "name": "nix",
+   "downloads": 1031524016,
+   "recent_downloads": 273035159,
+   "default_version": "0.32.0",
+   "updated_at": "2026-11-17T00:20:01.322894Z"
+  },
+  {
+   "rank": 106,
+   "name": "chrono",
+   "downloads": 1030348732,
+   "recent_downloads": 261580458,
+   "default_version": "0.4.45",
+   "updated_at": "2026-06-04T12:16:42.063037Z"
+  },
+  {
+   "rank": 107,
+   "name": "rustversion",
+   "downloads": 1025678533,
+   "recent_downloads": 309134338,
+   "default_version": "1.0.23",
+   "updated_at": "2026-07-07T02:10:26.015429Z"
+  },
+  {
+   "rank": 108,
+   "name": "untrusted",
+   "downloads": 1024960355,
+   "recent_downloads": 296593301,
+   "default_version": "0.9.0",
+   "updated_at": "2021-07-13T22:13:26.650010Z"
+  },
+  {
+   "rank": 109,
+   "name": "h2",
+   "downloads": 1022833906,
+   "recent_downloads": 245309960,
+   "default_version": "0.4.21",
+   "updated_at": "2026-11-24T21:40:58.329957Z"
+  },
+  {
+   "rank": 110,
+   "name": "unicode-width",
+   "downloads": 1016824235,
+   "recent_downloads": 249220967,
+   "default_version": "0.2.3",
+   "updated_at": "2026-10-28T00:24:47.852753Z"
+  },
+  {
+   "rank": 111,
+   "name": "futures-macro",
+   "downloads": 1013806173,
+   "recent_downloads": 270324324,
+   "default_version": "0.3.34",
+   "updated_at": "2026-11-02T13:23:46.865131Z"
+  },
+  {
+   "rank": 112,
+   "name": "fnv",
+   "downloads": 1013030242,
+   "recent_downloads": 252014155,
+   "default_version": "1.0.7",
+   "updated_at": "2020-05-14T16:06:29.223002Z"
+  },
+  {
+   "rank": 113,
+   "name": "tokio-util",
+   "downloads": 1004578260,
+   "recent_downloads": 261243202,
+   "default_version": "0.7.20",
+   "updated_at": "2026-10-09T11:02:11.456952Z"
+  },
+  {
+   "rank": 114,
+   "name": "pkg-config",
+   "downloads": 1000205571,
+   "recent_downloads": 285288564,
+   "default_version": "0.3.34",
+   "updated_at": "2026-11-10T12:48:13.398088Z"
+  },
+  {
+   "rank": 115,
+   "name": "byteorder",
+   "downloads": 998102503,
+   "recent_downloads": 227354368,
+   "default_version": "1.5.0",
+   "updated_at": "2023-10-06T00:45:57.877036Z"
+  },
+  {
+   "rank": 116,
+   "name": "tokio-rustls",
+   "downloads": 993771900,
+   "recent_downloads": 263909791,
+   "default_version": "0.26.6",
+   "updated_at": "2026-09-28T09:18:10.392472Z"
+  },
+  {
+   "rank": 117,
+   "name": "futures",
+   "downloads": 982196869,
+   "recent_downloads": 233158382,
+   "default_version": "0.3.34",
+   "updated_at": "2026-11-02T13:23:44.377584Z"
+  },
+  {
+   "rank": 118,
+   "name": "webpki-roots",
+   "downloads": 980924931,
+   "recent_downloads": 279867736,
+   "default_version": "1.0.12",
+   "updated_at": "2026-11-10T21:08:56.515281Z"
+  },
+  {
+   "rank": 119,
+   "name": "clap_builder",
+   "downloads": 980880047,
+   "recent_downloads": 270619003,
+   "default_version": "4.6.10",
+   "updated_at": "2026-11-24T21:41:17.516779Z"
+  },
+  {
+   "rank": 120,
+   "name": "synstructure",
+   "downloads": 977642854,
+   "recent_downloads": 327323862,
+   "default_version": "0.14.0",
+   "updated_at": "2026-07-30T19:43:04.804397Z"
+  },
+  {
+   "rank": 121,
+   "name": "darling_core",
+   "downloads": 973350087,
+   "recent_downloads": 289575736,
+   "default_version": "0.24.1",
+   "updated_at": "2026-08-20T15:11:43.129462Z"
+  },
+  {
+   "rank": 122,
+   "name": "darling",
+   "downloads": 973127952,
+   "recent_downloads": 289477298,
+   "default_version": "0.24.1",
+   "updated_at": "2026-08-20T15:12:01.702411Z"
+  },
+  {
+   "rank": 123,
+   "name": "darling_macro",
+   "downloads": 973113980,
+   "recent_downloads": 289295399,
+   "default_version": "0.24.1",
+   "updated_at": "2026-08-20T15:11:50.704280Z"
+  },
+  {
+   "rank": 124,
+   "name": "tracing-attributes",
+   "downloads": 969358483,
+   "recent_downloads": 261911777,
+   "default_version": "0.1.31",
+   "updated_at": "2025-11-26T11:23:01.809940Z"
+  },
+  {
+   "rank": 125,
+   "name": "clap_derive",
+   "downloads": 966453698,
+   "recent_downloads": 243065004,
+   "default_version": "4.6.9",
+   "updated_at": "2026-11-20T01:40:57.431046Z"
+  },
+  {
+   "rank": 126,
+   "name": "reqwest",
+   "downloads": 966339144,
+   "recent_downloads": 288875357,
+   "default_version": "0.13.5",
+   "updated_at": "2026-09-08T20:55:26.479356Z"
+  },
+  {
+   "rank": 127,
+   "name": "anstyle",
+   "downloads": 962703789,
+   "recent_downloads": 265215852,
+   "default_version": "1.0.14",
+   "updated_at": "2026-03-13T18:59:28.450723Z"
+  },
+  {
+   "rank": 128,
+   "name": "rustc_version",
+   "downloads": 957808981,
+   "recent_downloads": 249914466,
+   "default_version": "0.4.1",
+   "updated_at": "2024-08-28T09:21:22.033328Z"
+  },
+  {
+   "rank": 129,
+   "name": "tinyvec",
+   "downloads": 955081920,
+   "recent_downloads": 270779561,
+   "default_version": "1.13.3",
+   "updated_at": "2026-09-13T23:30:12.904680Z"
+  },
+  {
+   "rank": 130,
+   "name": "ring",
+   "downloads": 954739796,
+   "recent_downloads": 251969765,
+   "default_version": "0.17.14",
+   "updated_at": "2025-03-11T19:42:03.889273Z"
+  },
+  {
+   "rank": 131,
+   "name": "signal-hook-registry",
+   "downloads": 952074715,
+   "recent_downloads": 255335764,
+   "default_version": "1.4.8",
+   "updated_at": "2025-12-25T17:35:43.742246Z"
+  },
+  {
+   "rank": 132,
+   "name": "futures-executor",
+   "downloads": 951846113,
+   "recent_downloads": 246162530,
+   "default_version": "0.3.34",
+   "updated_at": "2026-11-02T13:23:45.871680Z"
+  },
+  {
+   "rank": 133,
+   "name": "ahash",
+   "downloads": 950393420,
+   "recent_downloads": 211530761,
+   "default_version": "0.8.15",
+   "updated_at": "2026-11-28T01:02:08.276097Z"
+  },
+  {
+   "rank": 134,
+   "name": "httparse",
+   "downloads": 947060266,
+   "recent_downloads": 263212502,
+   "default_version": "1.10.1",
+   "updated_at": "2025-03-03T14:44:09.975762Z"
+  },
+  {
+   "rank": 135,
+   "name": "nom",
+   "downloads": 943854055,
+   "recent_downloads": 256559944,
+   "default_version": "8.0.0",
+   "updated_at": "2025-01-26T16:03:28.068915Z"
+  },
+  {
+   "rank": 136,
+   "name": "serde_core",
+   "downloads": 942358296,
+   "recent_downloads": 427518159,
+   "default_version": "1.0.229",
+   "updated_at": "2026-07-18T23:05:10.896830Z"
+  },
+  {
+   "rank": 137,
+   "name": "zeroize",
+   "downloads": 941955451,
+   "recent_downloads": 288777862,
+   "default_version": "1.9.2",
+   "updated_at": "2026-11-17T14:47:39.506189Z"
+  },
+  {
+   "rank": 138,
+   "name": "wasi",
+   "downloads": 933957741,
+   "recent_downloads": 207746030,
+   "default_version": "0.14.7+wasi-0.2.4",
+   "updated_at": "2025-09-15T22:01:38.940804Z"
+  },
+  {
+   "rank": 139,
+   "name": "subtle",
+   "downloads": 927012715,
+   "recent_downloads": 262163471,
+   "default_version": "2.6.1",
+   "updated_at": "2024-06-24T17:25:24.458503Z"
+  },
+  {
+   "rank": 140,
+   "name": "crc32fast",
+   "downloads": 924036414,
+   "recent_downloads": 272014782,
+   "default_version": "1.5.6",
+   "updated_at": "2026-11-24T11:18:29.031857Z"
+  },
+  {
+   "rank": 141,
+   "name": "foldhash",
+   "downloads": 904520376,
+   "recent_downloads": 381091106,
+   "default_version": "0.2.0",
+   "updated_at": "2025-08-23T19:14:01.103482Z"
+  },
+  {
+   "rank": 142,
+   "name": "stable_deref_trait",
+   "downloads": 904014494,
+   "recent_downloads": 289558576,
+   "default_version": "1.2.1",
+   "updated_at": "2025-10-09T05:24:54.643083Z"
+  },
+  {
+   "rank": 143,
+   "name": "flate2",
+   "downloads": 903272828,
+   "recent_downloads": 257240248,
+   "default_version": "1.1.11",
+   "updated_at": "2026-11-06T09:20:41.620132Z"
+  },
+  {
+   "rank": 144,
+   "name": "redox_syscall",
+   "downloads": 902046474,
+   "recent_downloads": 206977944,
+   "default_version": "0.10.0",
+   "updated_at": "2026-11-21T16:46:50.164708Z"
+  },
+  {
+   "rank": 145,
+   "name": "num-integer",
+   "downloads": 894028452,
+   "recent_downloads": 241947000,
+   "default_version": "0.1.47",
+   "updated_at": "2026-08-12T00:11:57.840357Z"
+  },
+  {
+   "rank": 146,
+   "name": "time-macros",
+   "downloads": 891565454,
+   "recent_downloads": 238678006,
+   "default_version": "0.2.32",
+   "updated_at": "2026-07-20T08:27:37.909264Z"
+  },
+  {
+   "rank": 147,
+   "name": "tower",
+   "downloads": 891273087,
+   "recent_downloads": 265226225,
+   "default_version": "0.5.3",
+   "updated_at": "2026-01-12T18:43:05.227461Z"
+  },
+  {
+   "rank": 148,
+   "name": "anstream",
+   "downloads": 885767299,
+   "recent_downloads": 239780908,
+   "default_version": "1.0.0",
+   "updated_at": "2026-02-11T13:23:11.167553Z"
+  },
+  {
+   "rank": 149,
+   "name": "thread_local",
+   "downloads": 881998787,
+   "recent_downloads": 222486895,
+   "default_version": "1.1.10",
+   "updated_at": "2026-07-10T21:20:29.158200Z"
+  },
+  {
+   "rank": 150,
+   "name": "memoffset",
+   "downloads": 879081641,
+   "recent_downloads": 164726533,
+   "default_version": "0.9.1",
+   "updated_at": "2024-03-26T19:58:31.849513Z"
+  },
+  {
+   "rank": 151,
+   "name": "anstyle-parse",
+   "downloads": 870432455,
+   "recent_downloads": 238260546,
+   "default_version": "1.0.0",
+   "updated_at": "2026-02-11T13:23:08.814303Z"
+  },
+  {
+   "rank": 152,
+   "name": "iana-time-zone",
+   "downloads": 863907270,
+   "recent_downloads": 229122720,
+   "default_version": "0.1.65",
+   "updated_at": "2026-01-28T08:40:52.528531Z"
+  },
+  {
+   "rank": 153,
+   "name": "time-core",
+   "downloads": 860186189,
+   "recent_downloads": 245218218,
+   "default_version": "0.1.9",
+   "updated_at": "2026-06-30T08:52:47.846641Z"
+  },
+  {
+   "rank": 154,
+   "name": "crossbeam-epoch",
+   "downloads": 859567983,
+   "recent_downloads": 232259715,
+   "default_version": "0.9.21",
+   "updated_at": "2026-09-05T17:46:49.471801Z"
+  },
+  {
+   "rank": 155,
+   "name": "async-trait",
+   "downloads": 859167339,
+   "recent_downloads": 229794908,
+   "default_version": "0.1.92",
+   "updated_at": "2026-08-08T07:10:35.376083Z"
+  },
+  {
+   "rank": 156,
+   "name": "sync_wrapper",
+   "downloads": 852476582,
+   "recent_downloads": 246190346,
+   "default_version": "1.0.2",
+   "updated_at": "2024-11-20T16:29:59.416129Z"
+  },
+  {
+   "rank": 157,
+   "name": "hyper-rustls",
+   "downloads": 851567182,
+   "recent_downloads": 246770516,
+   "default_version": "0.27.10",
+   "updated_at": "2026-09-20T18:30:18.653717Z"
+  },
+  {
+   "rank": 158,
+   "name": "colorchoice",
+   "downloads": 849418508,
+   "recent_downloads": 232420065,
+   "default_version": "1.0.5",
+   "updated_at": "2026-03-13T18:59:29.020348Z"
+  },
+  {
+   "rank": 159,
+   "name": "spin",
+   "downloads": 849086261,
+   "recent_downloads": 219475518,
+   "default_version": "0.12.3",
+   "updated_at": "2026-08-17T20:21:30.551414Z"
+  },
+  {
+   "rank": 160,
+   "name": "hex",
+   "downloads": 848509693,
+   "recent_downloads": 230336664,
+   "default_version": "0.4.3",
+   "updated_at": "2021-03-03T10:48:58.682837Z"
+  },
+  {
+   "rank": 161,
+   "name": "anstyle-query",
+   "downloads": 847119025,
+   "recent_downloads": 229499805,
+   "default_version": "1.1.5",
+   "updated_at": "2025-11-13T17:30:22.615151Z"
+  },
+  {
+   "rank": 162,
+   "name": "tinystr",
+   "downloads": 841989439,
+   "recent_downloads": 303503183,
+   "default_version": "0.8.5",
+   "updated_at": "2026-10-22T08:51:49.200908Z"
+  },
+  {
+   "rank": 163,
+   "name": "yoke",
+   "downloads": 841483400,
+   "recent_downloads": 301722640,
+   "default_version": "0.8.4",
+   "updated_at": "2026-10-22T08:51:34.589056Z"
+  },
+  {
+   "rank": 164,
+   "name": "displaydoc",
+   "downloads": 841385467,
+   "recent_downloads": 297380875,
+   "default_version": "0.2.7",
+   "updated_at": "2026-07-28T13:58:21.461609Z"
+  },
+  {
+   "rank": 165,
+   "name": "tower-service",
+   "downloads": 841068591,
+   "recent_downloads": 236577206,
+   "default_version": "0.3.3",
+   "updated_at": "2024-08-13T16:23:33.548845Z"
+  },
+  {
+   "rank": 166,
+   "name": "yoke-derive",
+   "downloads": 831378566,
+   "recent_downloads": 300678988,
+   "default_version": "0.8.4",
+   "updated_at": "2026-09-30T13:19:39.412870Z"
+  },
+  {
+   "rank": 167,
+   "name": "litemap",
+   "downloads": 830785154,
+   "recent_downloads": 298292814,
+   "default_version": "0.8.3",
+   "updated_at": "2026-08-13T23:27:57.524692Z"
+  },
+  {
+   "rank": 168,
+   "name": "want",
+   "downloads": 830722413,
+   "recent_downloads": 230875394,
+   "default_version": "0.3.2",
+   "updated_at": "2026-10-05T23:37:04.836245Z"
+  },
+  {
+   "rank": 169,
+   "name": "zerovec",
+   "downloads": 829726312,
+   "recent_downloads": 302149498,
+   "default_version": "0.11.9",
+   "updated_at": "2026-10-22T08:51:43.982490Z"
+  },
+  {
+   "rank": 170,
+   "name": "icu_properties_data",
+   "downloads": 827268148,
+   "recent_downloads": 297879859,
+   "default_version": "2.4.0",
+   "updated_at": "2026-10-22T08:56:15.143869Z"
+  },
+  {
+   "rank": 171,
+   "name": "icu_provider",
+   "downloads": 826399541,
+   "recent_downloads": 302015226,
+   "default_version": "2.4.0",
+   "updated_at": "2026-10-22T08:52:08.277979Z"
+  },
+  {
+   "rank": 172,
+   "name": "try-lock",
+   "downloads": 824431188,
+   "recent_downloads": 225248108,
+   "default_version": "0.2.5",
+   "updated_at": "2023-12-07T16:13:16.960779Z"
+  },
+  {
+   "rank": 173,
+   "name": "icu_properties",
+   "downloads": 823602346,
+   "recent_downloads": 297408900,
+   "default_version": "2.4.0",
+   "updated_at": "2026-10-22T08:56:21.837545Z"
+  },
+  {
+   "rank": 174,
+   "name": "zerovec-derive",
+   "downloads": 823111540,
+   "recent_downloads": 300810269,
+   "default_version": "0.11.7",
+   "updated_at": "2026-10-22T08:51:38.515193Z"
+  },
+  {
+   "rank": 175,
+   "name": "icu_collections",
+   "downloads": 822789119,
+   "recent_downloads": 300990068,
+   "default_version": "2.4.0",
+   "updated_at": "2026-10-22T08:56:10.314911Z"
+  },
+  {
+   "rank": 176,
+   "name": "phf_shared",
+   "downloads": 822459081,
+   "recent_downloads": 269453512,
+   "default_version": "0.14.0",
+   "updated_at": "2026-06-21T00:37:12.234879Z"
+  },
+  {
+   "rank": 177,
+   "name": "strum_macros",
+   "downloads": 821221008,
+   "recent_downloads": 213040903,
+   "default_version": "0.28.0",
+   "updated_at": "2026-02-22T15:46:01.148831Z"
+  },
+  {
+   "rank": 178,
+   "name": "writeable",
+   "downloads": 820531590,
+   "recent_downloads": 297740333,
+   "default_version": "0.6.4",
+   "updated_at": "2026-08-13T23:28:09.637125Z"
+  },
+  {
+   "rank": 179,
+   "name": "walkdir",
+   "downloads": 817217216,
+   "recent_downloads": 226081089,
+   "default_version": "2.5.1",
+   "updated_at": "2026-11-21T03:06:27.622382Z"
+  },
+  {
+   "rank": 180,
+   "name": "zerocopy-derive",
+   "downloads": 816232053,
+   "recent_downloads": 250403877,
+   "default_version": "0.8.66",
+   "updated_at": "2026-11-25T21:45:40.486684Z"
+  },
+  {
+   "rank": 181,
+   "name": "icu_normalizer_data",
+   "downloads": 814510574,
+   "recent_downloads": 294649506,
+   "default_version": "2.4.0",
+   "updated_at": "2026-10-22T08:56:37.139212Z"
+  },
+  {
+   "rank": 182,
+   "name": "strum",
+   "downloads": 812082447,
+   "recent_downloads": 211101950,
+   "default_version": "0.28.0",
+   "updated_at": "2026-02-22T15:46:16.247520Z"
+  },
+  {
+   "rank": 183,
+   "name": "icu_normalizer",
+   "downloads": 810947386,
+   "recent_downloads": 294770898,
+   "default_version": "2.4.0",
+   "updated_at": "2026-10-22T08:56:44.926074Z"
+  },
+  {
+   "rank": 184,
+   "name": "crossbeam-deque",
+   "downloads": 810368038,
+   "recent_downloads": 212686612,
+   "default_version": "0.8.8",
+   "updated_at": "2026-09-05T17:47:08.254122Z"
+  },
+  {
+   "rank": 185,
+   "name": "serde_spanned",
+   "downloads": 808739909,
+   "recent_downloads": 274270165,
+   "default_version": "1.1.3",
+   "updated_at": "2026-11-06T13:51:59.982009Z"
+  },
+  {
+   "rank": 186,
+   "name": "utf8parse",
+   "downloads": 808672060,
+   "recent_downloads": 220237955,
+   "default_version": "0.2.2",
+   "updated_at": "2024-06-08T07:07:41.813419Z"
+  },
+  {
+   "rank": 187,
+   "name": "hmac",
+   "downloads": 807119171,
+   "recent_downloads": 259198015,
+   "default_version": "0.13.0",
+   "updated_at": "2026-03-29T23:19:21.430299Z"
+  },
+  {
+   "rank": 188,
+   "name": "deranged",
+   "downloads": 807040154,
+   "recent_downloads": 238941200,
+   "default_version": "0.5.9",
+   "updated_at": "2026-10-13T07:29:13.912111Z"
+  },
+  {
+   "rank": 189,
+   "name": "zerofrom",
+   "downloads": 806640250,
+   "recent_downloads": 285957061,
+   "default_version": "0.1.8",
+   "updated_at": "2026-05-12T09:08:18.380489Z"
+  },
+  {
+   "rank": 190,
+   "name": "mime",
+   "downloads": 802271003,
+   "recent_downloads": 220110178,
+   "default_version": "0.3.18",
+   "updated_at": "2026-11-05T13:59:51.417009Z"
+  },
+  {
+   "rank": 191,
+   "name": "zerofrom-derive",
+   "downloads": 801356262,
+   "recent_downloads": 289707155,
+   "default_version": "0.1.8",
+   "updated_at": "2026-09-15T21:39:20.888453Z"
+  },
+  {
+   "rank": 192,
+   "name": "pin-utils",
+   "downloads": 801329106,
+   "recent_downloads": 120637910,
+   "default_version": "0.1.1",
+   "updated_at": "2026-10-01T07:26:16.154122Z"
+  },
+  {
+   "rank": 193,
+   "name": "num-bigint",
+   "downloads": 798265501,
+   "recent_downloads": 242062785,
+   "default_version": "0.5.1",
+   "updated_at": "2026-07-05T01:20:47.603095Z"
+  },
+  {
+   "rank": 194,
+   "name": "same-file",
+   "downloads": 795027430,
+   "recent_downloads": 223896072,
+   "default_version": "1.0.6",
+   "updated_at": "2020-01-11T17:02:30.960838Z"
+  },
+  {
+   "rank": 195,
+   "name": "tinyvec_macros",
+   "downloads": 790641782,
+   "recent_downloads": 168514526,
+   "default_version": "0.1.1",
+   "updated_at": "2023-02-02T23:03:04.651564Z"
+  },
+  {
+   "rank": 196,
+   "name": "openssl-probe",
+   "downloads": 788390153,
+   "recent_downloads": 218294325,
+   "default_version": "0.2.2",
+   "updated_at": "2026-10-26T16:29:20.254627Z"
+  },
+  {
+   "rank": 197,
+   "name": "tracing-subscriber",
+   "downloads": 787791281,
+   "recent_downloads": 211447410,
+   "default_version": "0.3.23",
+   "updated_at": "2026-03-13T10:04:15.571048Z"
+  },
+  {
+   "rank": 198,
+   "name": "ipnet",
+   "downloads": 780717724,
+   "recent_downloads": 231118593,
+   "default_version": "2.12.2",
+   "updated_at": "2026-09-06T05:45:08.121491Z"
+  },
+  {
+   "rank": 199,
+   "name": "idna_adapter",
+   "downloads": 776444108,
+   "recent_downloads": 277354611,
+   "default_version": "1.2.2",
+   "updated_at": "2026-04-27T17:45:54.838641Z"
+  },
+  {
+   "rank": 200,
+   "name": "bumpalo",
+   "downloads": 771746708,
+   "recent_downloads": 223160379,
+   "default_version": "3.20.4",
+   "updated_at": "2026-11-13T19:44:09.757031Z"
+  },
+  {
+   "rank": 201,
+   "name": "httpdate",
+   "downloads": 770534380,
+   "recent_downloads": 206197305,
+   "default_version": "1.0.3",
+   "updated_at": "2023-08-13T10:55:54.391658Z"
+  },
+  {
+   "rank": 202,
+   "name": "phf",
+   "downloads": 768950549,
+   "recent_downloads": 260848830,
+   "default_version": "0.14.0",
+   "updated_at": "2026-06-21T00:37:50.027327Z"
+  },
+  {
+   "rank": 203,
+   "name": "zmij",
+   "downloads": 764990684,
+   "recent_downloads": 391290971,
+   "default_version": "1.0.23",
+   "updated_at": "2026-07-13T12:58:53.705886Z"
+  },
+  {
+   "rank": 204,
+   "name": "glob",
+   "downloads": 764755215,
+   "recent_downloads": 186386828,
+   "default_version": "0.3.4",
+   "updated_at": "2026-10-08T18:12:11.966824Z"
+  },
+  {
+   "rank": 205,
+   "name": "find-msvc-tools",
+   "downloads": 762965921,
+   "recent_downloads": 353074558,
+   "default_version": "0.1.16",
+   "updated_at": "2026-11-27T06:16:04.730105Z"
+  },
+  {
+   "rank": 206,
+   "name": "num-conv",
+   "downloads": 758788295,
+   "recent_downloads": 240012634,
+   "default_version": "0.2.2",
+   "updated_at": "2026-05-18T18:35:52.284847Z"
+  },
+  {
+   "rank": 207,
+   "name": "object",
+   "downloads": 748130936,
+   "recent_downloads": 159678861,
+   "default_version": "0.41.0",
+   "updated_at": "2026-11-10T05:12:25.130412Z"
+  },
+  {
+   "rank": 208,
+   "name": "prost",
+   "downloads": 746133017,
+   "recent_downloads": 188297541,
+   "default_version": "0.14.6",
+   "updated_at": "2026-11-12T17:42:17.010527Z"
+  },
+  {
+   "rank": 209,
+   "name": "powerfmt",
+   "downloads": 741596962,
+   "recent_downloads": 231362467,
+   "default_version": "0.2.1",
+   "updated_at": "2026-10-05T09:01:10.344615Z"
+  },
+  {
+   "rank": 210,
+   "name": "siphasher",
+   "downloads": 740447862,
+   "recent_downloads": 225197156,
+   "default_version": "1.0.4",
+   "updated_at": "2026-09-25T08:51:05.944322Z"
+  },
+  {
+   "rank": 211,
+   "name": "crossbeam-channel",
+   "downloads": 739681995,
+   "recent_downloads": 171986079,
+   "default_version": "0.5.17",
+   "updated_at": "2026-09-05T17:47:21.507092Z"
+  },
+  {
+   "rank": 212,
+   "name": "serde_urlencoded",
+   "downloads": 737706822,
+   "recent_downloads": 204280477,
+   "default_version": "0.7.1",
+   "updated_at": "2022-01-17T11:26:21.628923Z"
+  },
+  {
+   "rank": 213,
+   "name": "utf8_iter",
+   "downloads": 736313112,
+   "recent_downloads": 265909392,
+   "default_version": "1.1.0",
+   "updated_at": "2026-10-29T18:47:53.966530Z"
+  },
+  {
+   "rank": 214,
+   "name": "arrayvec",
+   "downloads": 734311173,
+   "recent_downloads": 199381105,
+   "default_version": "0.7.8",
+   "updated_at": "2026-07-02T12:44:35.487269Z"
+  },
+  {
+   "rank": 215,
+   "name": "jobserver",
+   "downloads": 734203723,
+   "recent_downloads": 216549012,
+   "default_version": "0.1.35",
+   "updated_at": "2026-07-21T07:18:23.295009Z"
+  },
+  {
+   "rank": 216,
+   "name": "unicode-xid",
+   "downloads": 733942091,
+   "recent_downloads": 148293968,
+   "default_version": "0.2.6",
+   "updated_at": "2024-09-19T15:55:24.420864Z"
+  },
+  {
+   "rank": 217,
+   "name": "rustls-pki-types",
+   "downloads": 733414923,
+   "recent_downloads": 257212365,
+   "default_version": "1.16.0",
+   "updated_at": "2026-11-10T17:38:32.491976Z"
+  },
+  {
+   "rank": 218,
+   "name": "sha1",
+   "downloads": 733051922,
+   "recent_downloads": 249178887,
+   "default_version": "0.11.0",
+   "updated_at": "2026-07-10T14:30:11.575923Z"
+  },
+  {
+   "rank": 219,
+   "name": "windows_i686_gnullvm",
+   "downloads": 732387820,
+   "recent_downloads": 202314035,
+   "default_version": "0.53.1",
+   "updated_at": "2025-10-06T17:33:44.926477Z"
+  },
+  {
+   "rank": 220,
+   "name": "prost-derive",
+   "downloads": 732176602,
+   "recent_downloads": 184491649,
+   "default_version": "0.14.6",
+   "updated_at": "2026-11-12T17:42:07.894358Z"
+  },
+  {
+   "rank": 221,
+   "name": "cfg_aliases",
+   "downloads": 730092707,
+   "recent_downloads": 264180467,
+   "default_version": "0.2.2",
+   "updated_at": "2026-07-16T14:57:16.699789Z"
+  },
+  {
+   "rank": 222,
+   "name": "rustls-native-certs",
+   "downloads": 725986797,
+   "recent_downloads": 206194606,
+   "default_version": "0.8.5",
+   "updated_at": "2026-10-13T09:30:35.776742Z"
+  },
+  {
+   "rank": 223,
+   "name": "adler2",
+   "downloads": 725581960,
+   "recent_downloads": 239304090,
+   "default_version": "2.0.1",
+   "updated_at": "2025-06-09T22:31:53.608434Z"
+  },
+  {
+   "rank": 224,
+   "name": "unicode-segmentation",
+   "downloads": 722017874,
+   "recent_downloads": 197601033,
+   "default_version": "1.13.3",
+   "updated_at": "2026-06-01T15:58:43.979474Z"
+  },
+  {
+   "rank": 225,
+   "name": "pin-project-internal",
+   "downloads": 715894568,
+   "recent_downloads": 157910271,
+   "default_version": "1.2.0",
+   "updated_at": "2026-11-19T16:48:48.948637Z"
+  },
+  {
+   "rank": 226,
+   "name": "pin-project",
+   "downloads": 715667910,
+   "recent_downloads": 157779633,
+   "default_version": "1.2.0",
+   "updated_at": "2026-11-19T16:48:50.707940Z"
+  },
+  {
+   "rank": 227,
+   "name": "is_terminal_polyfill",
+   "downloads": 715136444,
+   "recent_downloads": 217175729,
+   "default_version": "1.70.2",
+   "updated_at": "2025-10-21T17:10:33.347971Z"
+  },
+  {
+   "rank": 228,
+   "name": "unicode-normalization",
+   "downloads": 714818278,
+   "recent_downloads": 166102328,
+   "default_version": "0.1.26",
+   "updated_at": "2026-10-16T23:28:29.955206Z"
+  },
+  {
+   "rank": 229,
+   "name": "sharded-slab",
+   "downloads": 712002751,
+   "recent_downloads": 195344010,
+   "default_version": "0.1.7",
+   "updated_at": "2023-10-04T19:37:55.401239Z"
+  },
+  {
+   "rank": 230,
+   "name": "tower-layer",
+   "downloads": 707867476,
+   "recent_downloads": 226279787,
+   "default_version": "0.3.3",
+   "updated_at": "2024-08-13T16:53:54.096608Z"
+  },
+  {
+   "rank": 231,
+   "name": "tracing-log",
+   "downloads": 704109294,
+   "recent_downloads": 181702830,
+   "default_version": "0.2.0",
+   "updated_at": "2023-10-25T17:01:37.024993Z"
+  },
+  {
+   "rank": 232,
+   "name": "schemars",
+   "downloads": 702346022,
+   "recent_downloads": 274368528,
+   "default_version": "1.2.3",
+   "updated_at": "2026-10-12T20:30:07.644403Z"
+  },
+  {
+   "rank": 233,
+   "name": "rayon",
+   "downloads": 701823164,
+   "recent_downloads": 183227825,
+   "default_version": "1.12.0",
+   "updated_at": "2026-04-14T00:56:56.454086Z"
+  },
+  {
+   "rank": 234,
+   "name": "proc-macro-crate",
+   "downloads": 697597747,
+   "recent_downloads": 191832672,
+   "default_version": "3.5.0",
+   "updated_at": "2026-03-04T11:12:33.029865Z"
+  },
+  {
+   "rank": 235,
+   "name": "const-oid",
+   "downloads": 697454536,
+   "recent_downloads": 273132349,
+   "default_version": "0.10.3",
+   "updated_at": "2026-11-10T17:17:10.923953Z"
+  },
+  {
+   "rank": 236,
+   "name": "wasm-bindgen",
+   "downloads": 696716247,
+   "recent_downloads": 194495065,
+   "default_version": "0.2.130",
+   "updated_at": "2026-10-30T06:15:04.504224Z"
+  },
+  {
+   "rank": 237,
+   "name": "wasm-bindgen-macro-support",
+   "downloads": 695916799,
+   "recent_downloads": 194337514,
+   "default_version": "0.2.130",
+   "updated_at": "2026-10-30T06:15:00.831743Z"
+  },
+  {
+   "rank": 238,
+   "name": "wasm-bindgen-macro",
+   "downloads": 695795841,
+   "recent_downloads": 193916730,
+   "default_version": "0.2.130",
+   "updated_at": "2026-10-30T06:15:02.683402Z"
+  },
+  {
+   "rank": 239,
+   "name": "wasm-bindgen-shared",
+   "downloads": 695280271,
+   "recent_downloads": 193996717,
+   "default_version": "0.2.130",
+   "updated_at": "2026-10-30T06:14:57.203710Z"
+  },
+  {
+   "rank": 240,
+   "name": "num_cpus",
+   "downloads": 694887609,
+   "recent_downloads": 121352989,
+   "default_version": "1.17.0",
+   "updated_at": "2025-05-30T18:59:42.537878Z"
+  },
+  {
+   "rank": 241,
+   "name": "nu-ansi-term",
+   "downloads": 689832111,
+   "recent_downloads": 191665316,
+   "default_version": "0.50.3",
+   "updated_at": "2025-10-10T17:34:18.972478Z"
+  },
+  {
+   "rank": 242,
+   "name": "rayon-core",
+   "downloads": 688778213,
+   "recent_downloads": 179279518,
+   "default_version": "1.13.0",
+   "updated_at": "2025-08-12T23:21:51.666309Z"
+  },
+  {
+   "rank": 243,
+   "name": "hyper-util",
+   "downloads": 683518593,
+   "recent_downloads": 239163280,
+   "default_version": "0.1.21",
+   "updated_at": "2026-09-24T17:47:59.783880Z"
+  },
+  {
+   "rank": 244,
+   "name": "convert_case",
+   "downloads": 683152313,
+   "recent_downloads": 184401229,
+   "default_version": "0.12.0",
+   "updated_at": "2026-08-27T10:11:15.495987Z"
+  },
+  {
+   "rank": 245,
+   "name": "atomic-waker",
+   "downloads": 677770733,
+   "recent_downloads": 238065717,
+   "default_version": "1.1.2",
+   "updated_at": "2023-09-25T17:45:09.388277Z"
+  },
+  {
+   "rank": 246,
+   "name": "event-listener",
+   "downloads": 676573343,
+   "recent_downloads": 168800133,
+   "default_version": "5.4.2",
+   "updated_at": "2026-07-27T11:31:20.582548Z"
+  },
+  {
+   "rank": 247,
+   "name": "encoding_rs",
+   "downloads": 675234155,
+   "recent_downloads": 171639532,
+   "default_version": "0.8.44",
+   "updated_at": "2026-10-30T14:56:20.787583Z"
+  },
+  {
+   "rank": 248,
+   "name": "libloading",
+   "downloads": 672689809,
+   "recent_downloads": 174971530,
+   "default_version": "0.9.1",
+   "updated_at": "2026-11-13T14:41:56.278837Z"
+  },
+  {
+   "rank": 249,
+   "name": "minimal-lexical",
+   "downloads": 671937334,
+   "recent_downloads": 168565992,
+   "default_version": "0.2.1",
+   "updated_at": "2021-10-04T10:53:11.629475Z"
+  },
+  {
+   "rank": 250,
+   "name": "tower-http",
+   "downloads": 667180672,
+   "recent_downloads": 243999512,
+   "default_version": "0.7.1",
+   "updated_at": "2026-08-31T14:49:25.697237Z"
+  },
+  {
+   "rank": 251,
+   "name": "http-body-util",
+   "downloads": 667133567,
+   "recent_downloads": 238532910,
+   "default_version": "0.1.5",
+   "updated_at": "2026-08-12T15:22:21.622138Z"
+  },
+  {
+   "rank": 252,
+   "name": "gimli",
+   "downloads": 665563914,
+   "recent_downloads": 122776257,
+   "default_version": "0.34.0",
+   "updated_at": "2026-06-25T07:08:40.637831Z"
+  },
+  {
+   "rank": 253,
+   "name": "rustc-demangle",
+   "downloads": 662874610,
+   "recent_downloads": 120125329,
+   "default_version": "0.1.28",
+   "updated_at": "2026-10-11T22:50:45.151392Z"
+  },
+  {
+   "rank": 254,
+   "name": "allocator-api2",
+   "downloads": 650857056,
+   "recent_downloads": 201904958,
+   "default_version": "0.4.0",
+   "updated_at": "2026-11-26T09:19:09.528489Z"
+  },
+  {
+   "rank": 255,
+   "name": "js-sys",
+   "downloads": 648471643,
+   "recent_downloads": 181261667,
+   "default_version": "0.3.107",
+   "updated_at": "2026-10-30T06:15:06.268363Z"
+  },
+  {
+   "rank": 256,
+   "name": "env_logger",
+   "downloads": 645915768,
+   "recent_downloads": 105209427,
+   "default_version": "0.11.12",
+   "updated_at": "2026-11-20T19:42:21.755257Z"
+  },
+  {
+   "rank": 257,
+   "name": "petgraph",
+   "downloads": 644490544,
+   "recent_downloads": 158174844,
+   "default_version": "0.8.3",
+   "updated_at": "2025-09-30T13:16:04.011947Z"
+  },
+  {
+   "rank": 258,
+   "name": "hermit-abi",
+   "downloads": 644206589,
+   "recent_downloads": 117394158,
+   "default_version": "0.5.3",
+   "updated_at": "2026-08-31T11:45:18.991301Z"
+  },
+  {
+   "rank": 259,
+   "name": "prettyplease",
+   "downloads": 641340086,
+   "recent_downloads": 171008087,
+   "default_version": "0.3.0",
+   "updated_at": "2026-07-18T20:47:50.263251Z"
+  },
+  {
+   "rank": 260,
+   "name": "static_assertions",
+   "downloads": 639215274,
+   "recent_downloads": 165646076,
+   "default_version": "1.1.0",
+   "updated_at": "2019-11-03T17:02:11.618786Z"
+  },
+  {
+   "rank": 261,
+   "name": "paste",
+   "downloads": 637904270,
+   "recent_downloads": 140913810,
+   "default_version": "1.0.15",
+   "updated_at": "2024-05-07T01:50:22.784771Z"
+  },
+  {
+   "rank": 262,
+   "name": "fixedbitset",
+   "downloads": 637136746,
+   "recent_downloads": 163037596,
+   "default_version": "0.5.9",
+   "updated_at": "2026-11-08T19:38:22.885868Z"
+  },
+  {
+   "rank": 263,
+   "name": "zerotrie",
+   "downloads": 635437680,
+   "recent_downloads": 273881054,
+   "default_version": "0.2.5",
+   "updated_at": "2026-08-13T23:28:19.996564Z"
+  },
+  {
+   "rank": 264,
+   "name": "matchers",
+   "downloads": 634801552,
+   "recent_downloads": 173770529,
+   "default_version": "0.2.0",
+   "updated_at": "2024-07-01T22:20:07.033866Z"
+  },
+  {
+   "rank": 265,
+   "name": "icu_locale_core",
+   "downloads": 633239945,
+   "recent_downloads": 276314547,
+   "default_version": "2.4.0",
+   "updated_at": "2026-10-22T08:51:54.513231Z"
+  },
+  {
+   "rank": 266,
+   "name": "potential_utf",
+   "downloads": 631515940,
+   "recent_downloads": 272904170,
+   "default_version": "0.1.6",
+   "updated_at": "2026-08-13T23:28:14.578806Z"
+  },
+  {
+   "rank": 267,
+   "name": "libm",
+   "downloads": 630925285,
+   "recent_downloads": 191073009,
+   "default_version": "0.2.16",
+   "updated_at": "2026-03-17T09:19:16.815251Z"
+  },
+  {
+   "rank": 268,
+   "name": "portable-atomic",
+   "downloads": 630359349,
+   "recent_downloads": 208195984,
+   "default_version": "1.15.0",
+   "updated_at": "2026-08-09T17:31:27.814296Z"
+  },
+  {
+   "rank": 269,
+   "name": "axum",
+   "downloads": 627490226,
+   "recent_downloads": 180925937,
+   "default_version": "0.8.9",
+   "updated_at": "2026-04-14T07:55:20.258398Z"
+  },
+  {
+   "rank": 270,
+   "name": "derive_more",
+   "downloads": 627436686,
+   "recent_downloads": 171479629,
+   "default_version": "2.1.1",
+   "updated_at": "2025-12-22T09:13:44.198298Z"
+  },
+  {
+   "rank": 271,
+   "name": "vcpkg",
+   "downloads": 626201760,
+   "recent_downloads": 180530108,
+   "default_version": "0.2.15",
+   "updated_at": "2021-06-19T16:35:46.573605Z"
+  },
+  {
+   "rank": 272,
+   "name": "bit-vec",
+   "downloads": 623730886,
+   "recent_downloads": 225338005,
+   "default_version": "0.10.2",
+   "updated_at": "2026-11-10T16:28:16.722444Z"
+  },
+  {
+   "rank": 273,
+   "name": "axum-core",
+   "downloads": 621698332,
+   "recent_downloads": 179582692,
+   "default_version": "0.5.6",
+   "updated_at": "2025-12-27T09:19:34.014637Z"
+  },
+  {
+   "rank": 274,
+   "name": "der",
+   "downloads": 617841636,
+   "recent_downloads": 184476081,
+   "default_version": "0.8.3",
+   "updated_at": "2026-10-25T22:03:44.181658Z"
+  },
+  {
+   "rank": 275,
+   "name": "tokio-stream",
+   "downloads": 616079555,
+   "recent_downloads": 169956893,
+   "default_version": "0.1.19",
+   "updated_at": "2026-07-22T08:19:01.447272Z"
+  },
+  {
+   "rank": 276,
+   "name": "ident_case",
+   "downloads": 613245227,
+   "recent_downloads": 173760478,
+   "default_version": "1.0.1",
+   "updated_at": "2019-03-18T20:07:20.426691Z"
+  },
+  {
+   "rank": 277,
+   "name": "rustls-pemfile",
+   "downloads": 609619702,
+   "recent_downloads": 90958161,
+   "default_version": "2.2.0",
+   "updated_at": "2024-09-30T16:29:22.598843Z"
+  },
+  {
+   "rank": 278,
+   "name": "windows-link",
+   "downloads": 607570443,
+   "recent_downloads": 218459770,
+   "default_version": "0.100.0",
+   "updated_at": "2026-09-03T16:39:03.349369Z"
+  },
+  {
+   "rank": 279,
+   "name": "unicode-bidi",
+   "downloads": 607204925,
+   "recent_downloads": 121791327,
+   "default_version": "0.3.18",
+   "updated_at": "2024-12-16T23:09:47.459625Z"
+  },
+  {
+   "rank": 280,
+   "name": "phf_generator",
+   "downloads": 604386003,
+   "recent_downloads": 184750751,
+   "default_version": "0.14.0",
+   "updated_at": "2026-06-21T00:37:27.827587Z"
+  },
+  {
+   "rank": 281,
+   "name": "winapi",
+   "downloads": 603466935,
+   "recent_downloads": 131567745,
+   "default_version": "0.3.9",
+   "updated_at": "2020-06-26T11:34:33.480855Z"
+  },
+  {
+   "rank": 282,
+   "name": "half",
+   "downloads": 602758281,
+   "recent_downloads": 168220913,
+   "default_version": "2.7.1",
+   "updated_at": "2025-10-14T03:59:26.575229Z"
+  },
+  {
+   "rank": 283,
+   "name": "addr2line",
+   "downloads": 602723990,
+   "recent_downloads": 105266306,
+   "default_version": "0.27.1",
+   "updated_at": "2026-08-01T08:57:27.644957Z"
+  },
+  {
+   "rank": 284,
+   "name": "termcolor",
+   "downloads": 602089980,
+   "recent_downloads": 104560837,
+   "default_version": "1.4.1",
+   "updated_at": "2024-01-10T12:40:32.427230Z"
+  },
+  {
+   "rank": 285,
+   "name": "matchit",
+   "downloads": 599223722,
+   "recent_downloads": 181502740,
+   "default_version": "0.9.2",
+   "updated_at": "2026-04-08T04:23:31.542402Z"
+  },
+  {
+   "rank": 286,
+   "name": "core-foundation",
+   "downloads": 589042690,
+   "recent_downloads": 171273150,
+   "default_version": "0.10.1",
+   "updated_at": "2025-05-26T12:40:41.787847Z"
+  },
+  {
+   "rank": 287,
+   "name": "quick-xml",
+   "downloads": 585438824,
+   "recent_downloads": 194938969,
+   "default_version": "0.42.0",
+   "updated_at": "2026-08-22T19:22:01.795943Z"
+  },
+  {
+   "rank": 288,
+   "name": "signature",
+   "downloads": 584719137,
+   "recent_downloads": 173052754,
+   "default_version": "3.0.0",
+   "updated_at": "2026-05-02T16:30:00.281044Z"
+  },
+  {
+   "rank": 289,
+   "name": "simd-adler32",
+   "downloads": 584519860,
+   "recent_downloads": 229184770,
+   "default_version": "0.3.10",
+   "updated_at": "2026-07-14T17:42:45.047242Z"
+  },
+  {
+   "rank": 290,
+   "name": "windows-core",
+   "downloads": 578963743,
+   "recent_downloads": 180751379,
+   "default_version": "0.100.0",
+   "updated_at": "2026-09-03T16:42:56.290894Z"
+  },
+  {
+   "rank": 291,
+   "name": "prost-types",
+   "downloads": 576405186,
+   "recent_downloads": 140513508,
+   "default_version": "0.14.6",
+   "updated_at": "2026-11-12T17:42:25.577872Z"
+  },
+  {
+   "rank": 292,
+   "name": "ordered-float",
+   "downloads": 573932874,
+   "recent_downloads": 150072463,
+   "default_version": "5.5.1",
+   "updated_at": "2026-10-25T20:55:00.090130Z"
+  },
+  {
+   "rank": 293,
+   "name": "backtrace",
+   "downloads": 567445690,
+   "recent_downloads": 87852213,
+   "default_version": "0.3.77",
+   "updated_at": "2026-10-27T04:20:26.434224Z"
+  },
+  {
+   "rank": 294,
+   "name": "data-encoding",
+   "downloads": 562494447,
+   "recent_downloads": 170496792,
+   "default_version": "2.11.1",
+   "updated_at": "2026-08-03T10:39:52.996245Z"
+  },
+  {
+   "rank": 295,
+   "name": "spki",
+   "downloads": 562286480,
+   "recent_downloads": 163064146,
+   "default_version": "0.8.1",
+   "updated_at": "2026-10-05T22:12:26.781743Z"
+  },
+  {
+   "rank": 296,
+   "name": "bit-set",
+   "downloads": 561219646,
+   "recent_downloads": 192048115,
+   "default_version": "0.11.1",
+   "updated_at": "2026-07-10T12:48:28.097356Z"
+  },
+  {
+   "rank": 297,
+   "name": "r-efi",
+   "downloads": 558291603,
+   "recent_downloads": 249929700,
+   "default_version": "7.2.0",
+   "updated_at": "2026-11-13T12:15:09.733879Z"
+  },
+  {
+   "rank": 298,
+   "name": "base64ct",
+   "downloads": 535507380,
+   "recent_downloads": 157460990,
+   "default_version": "1.8.3",
+   "updated_at": "2026-01-12T04:41:30.672776Z"
+  },
+  {
+   "rank": 299,
+   "name": "bstr",
+   "downloads": 535152327,
+   "recent_downloads": 138082018,
+   "default_version": "1.14.0",
+   "updated_at": "2026-11-18T21:18:55.768412Z"
+  },
+  {
+   "rank": 300,
+   "name": "pkcs8",
+   "downloads": 533735416,
+   "recent_downloads": 149062633,
+   "default_version": "0.11.0",
+   "updated_at": "2026-04-27T20:07:44.331910Z"
+  },
+  {
+   "rank": 301,
+   "name": "core-foundation-sys",
+   "downloads": 533347089,
+   "recent_downloads": 143140416,
+   "default_version": "0.8.7",
+   "updated_at": "2024-08-11T00:48:27.870880Z"
+  },
+  {
+   "rank": 302,
+   "name": "openssl-sys",
+   "downloads": 533264658,
+   "recent_downloads": 101903399,
+   "default_version": "0.9.118",
+   "updated_at": "2026-11-01T20:48:21.907069Z"
+  },
+  {
+   "rank": 303,
+   "name": "foreign-types",
+   "downloads": 532855132,
+   "recent_downloads": 122198903,
+   "default_version": "0.5.0",
+   "updated_at": "2019-10-13T19:24:15.900127Z"
+  },
+  {
+   "rank": 304,
+   "name": "foreign-types-shared",
+   "downloads": 532192847,
+   "recent_downloads": 122202406,
+   "default_version": "0.3.1",
+   "updated_at": "2022-03-21T22:06:37.413498Z"
+  },
+  {
+   "rank": 305,
+   "name": "home",
+   "downloads": 520637854,
+   "recent_downloads": 115920776,
+   "default_version": "0.5.12",
+   "updated_at": "2026-11-10T08:56:15.694153Z"
+  },
+  {
+   "rank": 306,
+   "name": "zstd-safe",
+   "downloads": 519318219,
+   "recent_downloads": 142189716,
+   "default_version": "8.4.0",
+   "updated_at": "2026-11-24T16:48:27.599724Z"
+  },
+  {
+   "rank": 307,
+   "name": "unicase",
+   "downloads": 519175478,
+   "recent_downloads": 146677073,
+   "default_version": "2.10.0",
+   "updated_at": "2026-10-05T13:11:23.376696Z"
+  },
+  {
+   "rank": 308,
+   "name": "winapi-util",
+   "downloads": 519027849,
+   "recent_downloads": 142556703,
+   "default_version": "0.1.11",
+   "updated_at": "2025-09-07T12:24:31.232695Z"
+  },
+  {
+   "rank": 309,
+   "name": "zstd",
+   "downloads": 508085339,
+   "recent_downloads": 138143335,
+   "default_version": "0.14.5",
+   "updated_at": "2026-11-24T16:48:39.850038Z"
+  },
+  {
+   "rank": 310,
+   "name": "humantime",
+   "downloads": 507939552,
+   "recent_downloads": 82866208,
+   "default_version": "2.4.0",
+   "updated_at": "2026-07-02T11:38:57.566374Z"
+  },
+  {
+   "rank": 311,
+   "name": "bytemuck",
+   "downloads": 507116951,
+   "recent_downloads": 157526236,
+   "default_version": "1.25.2",
+   "updated_at": "2026-07-19T19:36:16.239554Z"
+  },
+  {
+   "rank": 312,
+   "name": "windows-result",
+   "downloads": 506143104,
+   "recent_downloads": 176642689,
+   "default_version": "0.100.0",
+   "updated_at": "2026-09-03T16:41:24.764970Z"
+  },
+  {
+   "rank": 313,
+   "name": "cipher",
+   "downloads": 503707554,
+   "recent_downloads": 162554431,
+   "default_version": "0.5.2",
+   "updated_at": "2026-05-19T16:06:33.576545Z"
+  },
+  {
+   "rank": 314,
+   "name": "winapi-x86_64-pc-windows-gnu",
+   "downloads": 502311707,
+   "recent_downloads": 113396639,
+   "default_version": "0.4.0",
+   "updated_at": "2018-01-18T00:55:12.008307Z"
+  },
+  {
+   "rank": 315,
+   "name": "winapi-i686-pc-windows-gnu",
+   "downloads": 499558156,
+   "recent_downloads": 112710148,
+   "default_version": "0.4.0",
+   "updated_at": "2018-01-18T00:55:38.910834Z"
+  },
+  {
+   "rank": 316,
+   "name": "num-complex",
+   "downloads": 499221821,
+   "recent_downloads": 141131514,
+   "default_version": "0.4.6",
+   "updated_at": "2025-01-25T00:38:03.406755Z"
+  },
+  {
+   "rank": 317,
+   "name": "web-sys",
+   "downloads": 499064402,
+   "recent_downloads": 139504164,
+   "default_version": "0.3.107",
+   "updated_at": "2026-10-30T06:15:08.844914Z"
+  },
+  {
+   "rank": 318,
+   "name": "md-5",
+   "downloads": 497372736,
+   "recent_downloads": 165068293,
+   "default_version": "0.11.0",
+   "updated_at": "2026-03-27T14:59:39.677170Z"
+  },
+  {
+   "rank": 319,
+   "name": "which",
+   "downloads": 496247047,
+   "recent_downloads": 91106173,
+   "default_version": "8.0.6",
+   "updated_at": "2026-08-26T18:06:08.860806Z"
+  },
+  {
+   "rank": 320,
+   "name": "tonic",
+   "downloads": 495384821,
+   "recent_downloads": 122088792,
+   "default_version": "0.14.9",
+   "updated_at": "2026-10-29T17:37:37.972422Z"
+  },
+  {
+   "rank": 321,
+   "name": "num-rational",
+   "downloads": 492352184,
+   "recent_downloads": 127815753,
+   "default_version": "0.4.2",
+   "updated_at": "2025-01-25T00:45:16.565243Z"
+  },
+  {
+   "rank": 322,
+   "name": "quick-error",
+   "downloads": 491261170,
+   "recent_downloads": 139557986,
+   "default_version": "2.0.1",
+   "updated_at": "2021-05-07T12:10:10.154641Z"
+  },
+  {
+   "rank": 323,
+   "name": "num-iter",
+   "downloads": 488202592,
+   "recent_downloads": 134756595,
+   "default_version": "0.1.46",
+   "updated_at": "2026-07-07T19:51:46.163752Z"
+  },
+  {
+   "rank": 324,
+   "name": "serde_yaml",
+   "downloads": 487443947,
+   "recent_downloads": 102270263,
+   "default_version": "0.9.34+deprecated",
+   "updated_at": "2024-03-25T00:50:19.759577Z"
+  },
+  {
+   "rank": 325,
+   "name": "textwrap",
+   "downloads": 487257614,
+   "recent_downloads": 73024006,
+   "default_version": "0.16.4",
+   "updated_at": "2026-09-13T19:48:56.924244Z"
+  },
+  {
+   "rank": 326,
+   "name": "bindgen",
+   "downloads": 486148858,
+   "recent_downloads": 113906491,
+   "default_version": "0.73.2",
+   "updated_at": "2026-11-12T09:39:13.487992Z"
+  },
+  {
+   "rank": 327,
+   "name": "filetime",
+   "downloads": 485701376,
+   "recent_downloads": 125549983,
+   "default_version": "0.2.30",
+   "updated_at": "2026-11-16T21:02:27.577903Z"
+  },
+  {
+   "rank": 328,
+   "name": "target-lexicon",
+   "downloads": 481314315,
+   "recent_downloads": 130406643,
+   "default_version": "0.13.6",
+   "updated_at": "2026-11-13T16:51:39.002008Z"
+  },
+  {
+   "rank": 329,
+   "name": "crunchy",
+   "downloads": 480576975,
+   "recent_downloads": 130719015,
+   "default_version": "0.2.4",
+   "updated_at": "2025-06-25T12:54:43.146786Z"
+  },
+  {
+   "rank": 330,
+   "name": "openssl",
+   "downloads": 475992212,
+   "recent_downloads": 92628458,
+   "default_version": "0.10.82",
+   "updated_at": "2026-11-01T20:48:23.849704Z"
+  },
+  {
+   "rank": 331,
+   "name": "toml_parser",
+   "downloads": 475858094,
+   "recent_downloads": 215370716,
+   "default_version": "1.1.7+spec-1.1.0",
+   "updated_at": "2026-11-25T01:44:10.355513Z"
+  },
+  {
+   "rank": 332,
+   "name": "dashmap",
+   "downloads": 475478193,
+   "recent_downloads": 115582689,
+   "default_version": "6.2.1",
+   "updated_at": "2026-05-17T21:28:34.356251Z"
+  },
+  {
+   "rank": 333,
+   "name": "dyn-clone",
+   "downloads": 475384056,
+   "recent_downloads": 155038547,
+   "default_version": "1.0.20",
+   "updated_at": "2025-07-27T19:29:46.625527Z"
+  },
+  {
+   "rank": 334,
+   "name": "hashlink",
+   "downloads": 474050713,
+   "recent_downloads": 162663852,
+   "default_version": "0.12.2",
+   "updated_at": "2026-09-07T11:07:51.607641Z"
+  },
+  {
+   "rank": 335,
+   "name": "security-framework",
+   "downloads": 473844564,
+   "recent_downloads": 125370810,
+   "default_version": "3.7.0",
+   "updated_at": "2026-02-20T00:28:54.024219Z"
+  },
+  {
+   "rank": 336,
+   "name": "lru",
+   "downloads": 469884645,
+   "recent_downloads": 143912107,
+   "default_version": "0.19.2",
+   "updated_at": "2026-11-23T13:38:23.918588Z"
+  },
+  {
+   "rank": 337,
+   "name": "serde_with",
+   "downloads": 466715448,
+   "recent_downloads": 120488419,
+   "default_version": "3.25.0",
+   "updated_at": "2026-11-19T22:06:28.954262Z"
+  },
+  {
+   "rank": 338,
+   "name": "zstd-sys",
+   "downloads": 465098173,
+   "recent_downloads": 125451545,
+   "default_version": "2.2.0+zstd.1.6.0",
+   "updated_at": "2026-11-24T16:15:57.624132Z"
+  },
+  {
+   "rank": 339,
+   "name": "quinn-proto",
+   "downloads": 463078869,
+   "recent_downloads": 173174197,
+   "default_version": "0.11.19",
+   "updated_at": "2026-09-30T09:13:59.040527Z"
+  },
+  {
+   "rank": 340,
+   "name": "windows-strings",
+   "downloads": 460380333,
+   "recent_downloads": 165086649,
+   "default_version": "0.100.0",
+   "updated_at": "2026-09-03T16:41:44.762627Z"
+  },
+  {
+   "rank": 341,
+   "name": "parking",
+   "downloads": 458913548,
+   "recent_downloads": 141201822,
+   "default_version": "2.2.1",
+   "updated_at": "2024-09-07T17:39:03.956479Z"
+  },
+  {
+   "rank": 342,
+   "name": "crossbeam-queue",
+   "downloads": 458579762,
+   "recent_downloads": 125068740,
+   "default_version": "0.3.14",
+   "updated_at": "2026-09-05T17:46:34.288577Z"
+  },
+  {
+   "rank": 343,
+   "name": "serde_with_macros",
+   "downloads": 458465368,
+   "recent_downloads": 117624359,
+   "default_version": "3.25.0",
+   "updated_at": "2026-11-19T22:06:23.628575Z"
+  },
+  {
+   "rank": 344,
+   "name": "quinn-udp",
+   "downloads": 457846658,
+   "recent_downloads": 172491704,
+   "default_version": "0.6.3",
+   "updated_at": "2026-09-30T09:14:22.960018Z"
+  },
+  {
+   "rank": 345,
+   "name": "memmap2",
+   "downloads": 453537003,
+   "recent_downloads": 128718972,
+   "default_version": "0.9.12",
+   "updated_at": "2026-10-21T17:56:30.027126Z"
+  },
+  {
+   "rank": 346,
+   "name": "quinn",
+   "downloads": 452764573,
+   "recent_downloads": 170113150,
+   "default_version": "0.11.12",
+   "updated_at": "2026-09-14T10:08:47.662258Z"
+  },
+  {
+   "rank": 347,
+   "name": "prost-build",
+   "downloads": 451135539,
+   "recent_downloads": 107169308,
+   "default_version": "0.14.6",
+   "updated_at": "2026-11-12T17:42:35.344921Z"
+  },
+  {
+   "rank": 348,
+   "name": "dirs-sys",
+   "downloads": 442901969,
+   "recent_downloads": 120615615,
+   "default_version": "0.5.0",
+   "updated_at": "2025-01-11T22:10:02.119353Z"
+  },
+  {
+   "rank": 349,
+   "name": "aes",
+   "downloads": 440562334,
+   "recent_downloads": 140916876,
+   "default_version": "0.9.4",
+   "updated_at": "2026-11-02T12:21:29.388533Z"
+  },
+  {
+   "rank": 350,
+   "name": "console",
+   "downloads": 439493551,
+   "recent_downloads": 107533838,
+   "default_version": "0.16.6",
+   "updated_at": "2026-09-10T07:42:27.489839Z"
+  },
+  {
+   "rank": 351,
+   "name": "dunce",
+   "downloads": 437062149,
+   "recent_downloads": 154528618,
+   "default_version": "1.0.5",
+   "updated_at": "2024-08-04T01:36:46.487482Z"
+  },
+  {
+   "rank": 352,
+   "name": "arc-swap",
+   "downloads": 435518716,
+   "recent_downloads": 128543343,
+   "default_version": "1.9.5",
+   "updated_at": "2026-11-09T19:33:08.233900Z"
+  },
+  {
+   "rank": 353,
+   "name": "pem-rfc7468",
+   "downloads": 434473698,
+   "recent_downloads": 132343293,
+   "default_version": "1.0.0",
+   "updated_at": "2025-11-08T17:42:28.724565Z"
+  },
+  {
+   "rank": 354,
+   "name": "wasm-bindgen-futures",
+   "downloads": 433614908,
+   "recent_downloads": 126572613,
+   "default_version": "0.4.80",
+   "updated_at": "2026-10-30T06:15:11.833866Z"
+  },
+  {
+   "rank": 355,
+   "name": "windows",
+   "downloads": 431650009,
+   "recent_downloads": 122666757,
+   "default_version": "0.62.2",
+   "updated_at": "2025-10-06T19:19:49.704461Z"
+  },
+  {
+   "rank": 356,
+   "name": "dirs",
+   "downloads": 431172044,
+   "recent_downloads": 120239204,
+   "default_version": "7.0.0",
+   "updated_at": "2026-09-05T17:32:15.811659Z"
+  },
+  {
+   "rank": 357,
+   "name": "cmake",
+   "downloads": 431152453,
+   "recent_downloads": 143798796,
+   "default_version": "0.1.58",
+   "updated_at": "2026-10-08T15:18:36.701986Z"
+  },
+  {
+   "rank": 358,
+   "name": "concurrent-queue",
+   "downloads": 429432493,
+   "recent_downloads": 107587894,
+   "default_version": "2.5.0",
+   "updated_at": "2024-04-26T14:26:18.816602Z"
+  },
+  {
+   "rank": 359,
+   "name": "tungstenite",
+   "downloads": 428324328,
+   "recent_downloads": 141265632,
+   "default_version": "0.30.0",
+   "updated_at": "2026-07-11T12:50:30.264231Z"
+  },
+  {
+   "rank": 360,
+   "name": "chacha20",
+   "downloads": 426971758,
+   "recent_downloads": 237718745,
+   "default_version": "0.10.2",
+   "updated_at": "2026-08-27T17:51:13.045493Z"
+  },
+  {
+   "rank": 361,
+   "name": "anstyle-wincon",
+   "downloads": 424473442,
+   "recent_downloads": 113762093,
+   "default_version": "3.0.11",
+   "updated_at": "2025-11-13T17:30:26.488661Z"
+  },
+  {
+   "rank": 362,
+   "name": "inout",
+   "downloads": 423813917,
+   "recent_downloads": 154054321,
+   "default_version": "0.2.6",
+   "updated_at": "2026-11-07T10:57:20.068511Z"
+  },
+  {
+   "rank": 363,
+   "name": "pem",
+   "downloads": 423576654,
+   "recent_downloads": 131890886,
+   "default_version": "4.0.0",
+   "updated_at": "2026-07-28T13:38:46.529827Z"
+  },
+  {
+   "rank": 364,
+   "name": "windows-implement",
+   "downloads": 415670306,
+   "recent_downloads": 146901536,
+   "default_version": "0.100.0",
+   "updated_at": "2026-09-03T16:38:25.707732Z"
+  },
+  {
+   "rank": 365,
+   "name": "async-channel",
+   "downloads": 415277473,
+   "recent_downloads": 94440001,
+   "default_version": "2.5.0",
+   "updated_at": "2025-07-06T07:06:07.101546Z"
+  },
+  {
+   "rank": 366,
+   "name": "hyper-timeout",
+   "downloads": 412116073,
+   "recent_downloads": 99433751,
+   "default_version": "0.5.2",
+   "updated_at": "2024-11-03T19:44:30.127358Z"
+  },
+  {
+   "rank": 367,
+   "name": "pest",
+   "downloads": 409604019,
+   "recent_downloads": 95150051,
+   "default_version": "2.9.7",
+   "updated_at": "2026-11-24T13:30:29.582553Z"
+  },
+  {
+   "rank": 368,
+   "name": "phf_codegen",
+   "downloads": 408404555,
+   "recent_downloads": 123038604,
+   "default_version": "0.14.0",
+   "updated_at": "2026-06-21T00:38:01.280165Z"
+  },
+  {
+   "rank": 369,
+   "name": "constant_time_eq",
+   "downloads": 408167615,
+   "recent_downloads": 107954821,
+   "default_version": "0.6.2",
+   "updated_at": "2026-11-25T00:48:55.719647Z"
+  },
+  {
+   "rank": 370,
+   "name": "windows-interface",
+   "downloads": 408004978,
+   "recent_downloads": 144909190,
+   "default_version": "0.100.0",
+   "updated_at": "2026-09-03T16:38:48.257023Z"
+  },
+  {
+   "rank": 371,
+   "name": "opaque-debug",
+   "downloads": 407521991,
+   "recent_downloads": 90692172,
+   "default_version": "0.4.0",
+   "updated_at": "2026-02-06T22:17:26.214398Z"
+  },
+  {
+   "rank": 372,
+   "name": "async-stream",
+   "downloads": 406078969,
+   "recent_downloads": 96273665,
+   "default_version": "0.3.6",
+   "updated_at": "2024-10-01T19:36:32.827442Z"
+  },
+  {
+   "rank": 373,
+   "name": "async-stream-impl",
+   "downloads": 405808024,
+   "recent_downloads": 96268517,
+   "default_version": "0.3.6",
+   "updated_at": "2024-10-01T19:35:11.626317Z"
+  },
+  {
+   "rank": 374,
+   "name": "hyper-tls",
+   "downloads": 402823627,
+   "recent_downloads": 72221955,
+   "default_version": "0.6.0",
+   "updated_at": "2023-11-27T19:18:29.702911Z"
+  },
+  {
+   "rank": 375,
+   "name": "is-terminal",
+   "downloads": 402379465,
+   "recent_downloads": 76782383,
+   "default_version": "0.4.17",
+   "updated_at": "2025-10-23T18:19:40.385809Z"
+  },
+  {
+   "rank": 376,
+   "name": "serde_path_to_error",
+   "downloads": 401498872,
+   "recent_downloads": 140372431,
+   "default_version": "0.1.20",
+   "updated_at": "2025-09-15T15:05:54.817744Z"
+  },
+  {
+   "rank": 377,
+   "name": "native-tls",
+   "downloads": 399962825,
+   "recent_downloads": 76428407,
+   "default_version": "0.2.18",
+   "updated_at": "2026-02-18T17:46:54.517554Z"
+  },
+  {
+   "rank": 378,
+   "name": "android_system_properties",
+   "downloads": 394776383,
+   "recent_downloads": 114745481,
+   "default_version": "0.1.6",
+   "updated_at": "2026-08-05T13:44:27.717073Z"
+  },
+  {
+   "rank": 379,
+   "name": "security-framework-sys",
+   "downloads": 394190693,
+   "recent_downloads": 104907399,
+   "default_version": "2.17.0",
+   "updated_at": "2026-02-20T00:27:26.362406Z"
+  },
+  {
+   "rank": 380,
+   "name": "openssl-macros",
+   "downloads": 393593896,
+   "recent_downloads": 85117853,
+   "default_version": "0.1.1",
+   "updated_at": "2023-04-01T13:58:02.902200Z"
+  },
+  {
+   "rank": 381,
+   "name": "bincode",
+   "downloads": 393142777,
+   "recent_downloads": 87394032,
+   "default_version": "3.0.0",
+   "updated_at": "2025-12-16T21:34:14.694603Z"
+  },
+  {
+   "rank": 382,
+   "name": "fs_extra",
+   "downloads": 390446167,
+   "recent_downloads": 131635689,
+   "default_version": "1.3.0",
+   "updated_at": "2023-02-03T17:59:27.093041Z"
+  },
+  {
+   "rank": 383,
+   "name": "schannel",
+   "downloads": 387333373,
+   "recent_downloads": 101754480,
+   "default_version": "0.1.30",
+   "updated_at": "2026-10-16T16:28:17.375613Z"
+  },
+  {
+   "rank": 384,
+   "name": "indoc",
+   "downloads": 387073328,
+   "recent_downloads": 78352419,
+   "default_version": "2.0.8",
+   "updated_at": "2026-10-09T14:14:15.117824Z"
+  },
+  {
+   "rank": 385,
+   "name": "ref-cast",
+   "downloads": 385240012,
+   "recent_downloads": 157961669,
+   "default_version": "1.0.27",
+   "updated_at": "2026-08-19T04:27:28.040119Z"
+  },
+  {
+   "rank": 386,
+   "name": "ref-cast-impl",
+   "downloads": 385223649,
+   "recent_downloads": 157957969,
+   "default_version": "1.0.27",
+   "updated_at": "2026-08-19T04:27:24.118760Z"
+  },
+  {
+   "rank": 387,
+   "name": "ucd-trie",
+   "downloads": 384733378,
+   "recent_downloads": 91677141,
+   "default_version": "0.1.8",
+   "updated_at": "2026-11-18T20:59:15.368816Z"
+  },
+  {
+   "rank": 388,
+   "name": "tokio-tungstenite",
+   "downloads": 384568049,
+   "recent_downloads": 127395716,
+   "default_version": "0.30.0",
+   "updated_at": "2026-07-11T12:58:44.438987Z"
+  },
+  {
+   "rank": 389,
+   "name": "derive_more-impl",
+   "downloads": 384294880,
+   "recent_downloads": 140912311,
+   "default_version": "2.1.1",
+   "updated_at": "2025-12-22T09:13:41.301481Z"
+  },
+  {
+   "rank": 390,
+   "name": "multimap",
+   "downloads": 382335742,
+   "recent_downloads": 83489033,
+   "default_version": "0.10.1",
+   "updated_at": "2025-05-11T19:27:20.627530Z"
+  },
+  {
+   "rank": 391,
+   "name": "proc-macro-error",
+   "downloads": 380602807,
+   "recent_downloads": 50955985,
+   "default_version": "1.0.4",
+   "updated_at": "2020-07-31T18:08:20.096247Z"
+  },
+  {
+   "rank": 392,
+   "name": "clang-sys",
+   "downloads": 379546372,
+   "recent_downloads": 87611269,
+   "default_version": "1.9.1",
+   "updated_at": "2026-07-29T12:50:24.115950Z"
+  },
+  {
+   "rank": 393,
+   "name": "phf_macros",
+   "downloads": 379538843,
+   "recent_downloads": 133312903,
+   "default_version": "0.14.0",
+   "updated_at": "2026-06-21T00:37:40.436223Z"
+  },
+  {
+   "rank": 394,
+   "name": "proc-macro-error-attr",
+   "downloads": 379041670,
+   "recent_downloads": 50811668,
+   "default_version": "1.0.4",
+   "updated_at": "2020-07-31T18:06:37.966375Z"
+  },
+  {
+   "rank": 395,
+   "name": "wit-bindgen",
+   "downloads": 378389618,
+   "recent_downloads": 157258260,
+   "default_version": "0.63.0",
+   "updated_at": "2026-10-14T18:03:57.394711Z"
+  },
+  {
+   "rank": 396,
+   "name": "futures-lite",
+   "downloads": 378311739,
+   "recent_downloads": 85381186,
+   "default_version": "2.6.1",
+   "updated_at": "2025-08-04T00:29:25.672150Z"
+  },
+  {
+   "rank": 397,
+   "name": "hkdf",
+   "downloads": 377035132,
+   "recent_downloads": 133187359,
+   "default_version": "0.13.0",
+   "updated_at": "2026-03-30T14:36:50.965552Z"
+  },
+  {
+   "rank": 398,
+   "name": "atty",
+   "downloads": 376382374,
+   "recent_downloads": 32014088,
+   "default_version": "0.2.14",
+   "updated_at": "2020-01-05T22:19:33.123499Z"
+  },
+  {
+   "rank": 399,
+   "name": "iana-time-zone-haiku",
+   "downloads": 375983450,
+   "recent_downloads": 108297203,
+   "default_version": "0.1.2",
+   "updated_at": "2023-05-12T08:43:45.406909Z"
+  },
+  {
+   "rank": 400,
+   "name": "async-lock",
+   "downloads": 372402615,
+   "recent_downloads": 95000191,
+   "default_version": "3.5.0",
+   "updated_at": "2026-11-02T17:09:41.933032Z"
+  },
+  {
+   "rank": 401,
+   "name": "fallible-iterator",
+   "downloads": 371164012,
+   "recent_downloads": 121940041,
+   "default_version": "0.3.0",
+   "updated_at": "2023-05-22T23:12:37.497125Z"
+  },
+  {
+   "rank": 402,
+   "name": "unsafe-libyaml",
+   "downloads": 370765619,
+   "recent_downloads": 95616877,
+   "default_version": "0.2.11",
+   "updated_at": "2024-03-17T05:44:18.590756Z"
+  },
+  {
+   "rank": 403,
+   "name": "cexpr",
+   "downloads": 367553353,
+   "recent_downloads": 84530643,
+   "default_version": "0.6.0",
+   "updated_at": "2021-10-11T09:31:52.220209Z"
+  },
+  {
+   "rank": 404,
+   "name": "crypto-bigint",
+   "downloads": 366957761,
+   "recent_downloads": 106169857,
+   "default_version": "0.7.11",
+   "updated_at": "2026-11-08T21:20:22.881992Z"
+  },
+  {
+   "rank": 405,
+   "name": "mime_guess",
+   "downloads": 366919040,
+   "recent_downloads": 103848629,
+   "default_version": "2.0.5",
+   "updated_at": "2024-06-29T07:32:21.605352Z"
+  },
+  {
+   "rank": 406,
+   "name": "zip",
+   "downloads": 366376552,
+   "recent_downloads": 113997684,
+   "default_version": "9.9.0",
+   "updated_at": "2026-11-28T00:29:36.721817Z"
+  },
+  {
+   "rank": 407,
+   "name": "serde_repr",
+   "downloads": 366216667,
+   "recent_downloads": 104343658,
+   "default_version": "0.1.21",
+   "updated_at": "2026-07-18T21:51:01.774317Z"
+  },
+  {
+   "rank": 408,
+   "name": "zeroize_derive",
+   "downloads": 366185993,
+   "recent_downloads": 124537384,
+   "default_version": "1.5.0",
+   "updated_at": "2026-06-12T18:22:11.102996Z"
+  },
+  {
+   "rank": 409,
+   "name": "crc",
+   "downloads": 365617648,
+   "recent_downloads": 98889893,
+   "default_version": "3.4.0",
+   "updated_at": "2025-11-26T17:46:02.621035Z"
+  },
+  {
+   "rank": 410,
+   "name": "num",
+   "downloads": 365114500,
+   "recent_downloads": 98267916,
+   "default_version": "0.4.3",
+   "updated_at": "2025-01-25T00:57:47.642450Z"
+  },
+  {
+   "rank": 411,
+   "name": "valuable",
+   "downloads": 364872667,
+   "recent_downloads": 94930327,
+   "default_version": "0.1.1",
+   "updated_at": "2025-01-17T00:46:34.256238Z"
+  },
+  {
+   "rank": 412,
+   "name": "lru-slab",
+   "downloads": 362723360,
+   "recent_downloads": 162670346,
+   "default_version": "0.1.3",
+   "updated_at": "2026-09-13T19:19:47.208511Z"
+  },
+  {
+   "rank": 413,
+   "name": "web-time",
+   "downloads": 362567691,
+   "recent_downloads": 133666886,
+   "default_version": "1.1.0",
+   "updated_at": "2024-03-01T10:51:46.373917Z"
+  },
+  {
+   "rank": 414,
+   "name": "sct",
+   "downloads": 362116972,
+   "recent_downloads": 40850698,
+   "default_version": "0.7.1",
+   "updated_at": "2023-10-24T14:57:55.376462Z"
+  },
+  {
+   "rank": 415,
+   "name": "instant",
+   "downloads": 361960183,
+   "recent_downloads": 43853286,
+   "default_version": "0.1.13",
+   "updated_at": "2024-05-17T19:56:13.760985Z"
+  },
+  {
+   "rank": 416,
+   "name": "pest_derive",
+   "downloads": 359259363,
+   "recent_downloads": 84003135,
+   "default_version": "2.9.7",
+   "updated_at": "2026-11-24T13:32:35.756924Z"
+  },
+  {
+   "rank": 417,
+   "name": "brotli-decompressor",
+   "downloads": 358522765,
+   "recent_downloads": 109429913,
+   "default_version": "6.4.0",
+   "updated_at": "2026-11-24T07:45:07.496537Z"
+  },
+  {
+   "rank": 418,
+   "name": "pest_meta",
+   "downloads": 357455949,
+   "recent_downloads": 84023652,
+   "default_version": "2.9.7",
+   "updated_at": "2026-11-24T13:31:00.624211Z"
+  },
+  {
+   "rank": 419,
+   "name": "pest_generator",
+   "downloads": 357230995,
+   "recent_downloads": 83967191,
+   "default_version": "2.9.7",
+   "updated_at": "2026-11-24T13:32:04.110220Z"
+  },
+  {
+   "rank": 420,
+   "name": "tracing-serde",
+   "downloads": 356868654,
+   "recent_downloads": 100221250,
+   "default_version": "0.2.0",
+   "updated_at": "2024-11-27T21:24:29.884640Z"
+  },
+  {
+   "rank": 421,
+   "name": "curve25519-dalek",
+   "downloads": 356451331,
+   "recent_downloads": 114476092,
+   "default_version": "5.0.0",
+   "updated_at": "2026-07-06T16:22:48.020142Z"
+  },
+  {
+   "rank": 422,
+   "name": "combine",
+   "downloads": 355782403,
+   "recent_downloads": 110148648,
+   "default_version": "4.6.9",
+   "updated_at": "2026-10-15T13:17:58.967822Z"
+  },
+  {
+   "rank": 423,
+   "name": "rand_xorshift",
+   "downloads": 355522277,
+   "recent_downloads": 98241259,
+   "default_version": "0.5.0",
+   "updated_at": "2026-11-18T14:14:14.895053Z"
+  },
+  {
+   "rank": 424,
+   "name": "criterion",
+   "downloads": 355365773,
+   "recent_downloads": 86524895,
+   "default_version": "0.8.2",
+   "updated_at": "2026-02-04T10:43:03.398729Z"
+  },
+  {
+   "rank": 425,
+   "name": "linked-hash-map",
+   "downloads": 351445156,
+   "recent_downloads": 60667115,
+   "default_version": "0.5.6",
+   "updated_at": "2022-06-25T19:52:40.173594Z"
+  },
+  {
+   "rank": 426,
+   "name": "brotli",
+   "downloads": 350860973,
+   "recent_downloads": 102469742,
+   "default_version": "9.1.3",
+   "updated_at": "2026-11-15T17:56:30.887046Z"
+  },
+  {
+   "rank": 427,
+   "name": "opentelemetry",
+   "downloads": 348536873,
+   "recent_downloads": 97328350,
+   "default_version": "0.33.1",
+   "updated_at": "2026-10-09T20:45:06.452460Z"
+  },
+  {
+   "rank": 428,
+   "name": "event-listener-strategy",
+   "downloads": 348020795,
+   "recent_downloads": 104633364,
+   "default_version": "0.5.4",
+   "updated_at": "2025-03-27T17:31:33.741698Z"
+  },
+  {
+   "rank": 429,
+   "name": "bitvec",
+   "downloads": 344873527,
+   "recent_downloads": 78069914,
+   "default_version": "1.1.1",
+   "updated_at": "2026-06-18T19:47:24.730968Z"
+  },
+  {
+   "rank": 430,
+   "name": "camino",
+   "downloads": 343254764,
+   "recent_downloads": 93674784,
+   "default_version": "1.2.6",
+   "updated_at": "2026-09-15T03:32:22.693003Z"
+  },
+  {
+   "rank": 431,
+   "name": "libsqlite3-sys",
+   "downloads": 342584766,
+   "recent_downloads": 124145996,
+   "default_version": "0.40.0",
+   "updated_at": "2026-11-11T06:46:44.116774Z"
+  },
+  {
+   "rank": 432,
+   "name": "aws-lc-sys",
+   "downloads": 342279962,
+   "recent_downloads": 135217872,
+   "default_version": "0.47.0",
+   "updated_at": "2026-10-28T15:43:12.261263Z"
+  },
+  {
+   "rank": 433,
+   "name": "criterion-plot",
+   "downloads": 341677021,
+   "recent_downloads": 89587256,
+   "default_version": "0.8.2",
+   "updated_at": "2026-02-04T10:41:23.096352Z"
+  },
+  {
+   "rank": 434,
+   "name": "urlencoding",
+   "downloads": 340863941,
+   "recent_downloads": 88916155,
+   "default_version": "2.1.3",
+   "updated_at": "2023-07-21T15:12:17.534094Z"
+  },
+  {
+   "rank": 435,
+   "name": "crc-catalog",
+   "downloads": 339873176,
+   "recent_downloads": 97486413,
+   "default_version": "2.5.0",
+   "updated_at": "2026-04-24T18:44:55.973498Z"
+  },
+  {
+   "rank": 436,
+   "name": "aws-lc-rs",
+   "downloads": 339224985,
+   "recent_downloads": 133797808,
+   "default_version": "1.19.0",
+   "updated_at": "2026-10-28T15:48:44.285686Z"
+  },
+  {
+   "rank": 437,
+   "name": "tokio-native-tls",
+   "downloads": 339088745,
+   "recent_downloads": 64093358,
+   "default_version": "0.3.1",
+   "updated_at": "2023-02-07T17:08:45.567482Z"
+  },
+  {
+   "rank": 438,
+   "name": "radium",
+   "downloads": 338200205,
+   "recent_downloads": 75888367,
+   "default_version": "1.1.1",
+   "updated_at": "2025-07-09T20:30:49.536165Z"
+  },
+  {
+   "rank": 439,
+   "name": "png",
+   "downloads": 338118620,
+   "recent_downloads": 129138561,
+   "default_version": "0.18.1",
+   "updated_at": "2026-02-14T16:24:10.825565Z"
+  },
+  {
+   "rank": 440,
+   "name": "tap",
+   "downloads": 337372226,
+   "recent_downloads": 77432365,
+   "default_version": "1.0.1",
+   "updated_at": "2021-02-13T02:43:25.525644Z"
+  },
+  {
+   "rank": 441,
+   "name": "num_enum",
+   "downloads": 336593723,
+   "recent_downloads": 77155644,
+   "default_version": "0.7.6",
+   "updated_at": "2026-03-15T21:29:40.865699Z"
+  },
+  {
+   "rank": 442,
+   "name": "num_enum_derive",
+   "downloads": 336453888,
+   "recent_downloads": 77140663,
+   "default_version": "0.7.6",
+   "updated_at": "2026-03-15T21:29:38.220565Z"
+  },
+  {
+   "rank": 443,
+   "name": "cast",
+   "downloads": 335747369,
+   "recent_downloads": 88671769,
+   "default_version": "0.3.0",
+   "updated_at": "2021-09-04T11:07:33.449935Z"
+  },
+  {
+   "rank": 444,
+   "name": "simdutf8",
+   "downloads": 333067357,
+   "recent_downloads": 135748701,
+   "default_version": "0.1.5",
+   "updated_at": "2024-09-22T09:18:22.610907Z"
+  },
+  {
+   "rank": 445,
+   "name": "xattr",
+   "downloads": 333037328,
+   "recent_downloads": 87243605,
+   "default_version": "1.7.0",
+   "updated_at": "2026-10-28T03:29:08.516131Z"
+  },
+  {
+   "rank": 446,
+   "name": "utf-8",
+   "downloads": 332859177,
+   "recent_downloads": 76560075,
+   "default_version": "0.7.6",
+   "updated_at": "2021-04-16T14:55:34.691346Z"
+  },
+  {
+   "rank": 447,
+   "name": "wyz",
+   "downloads": 331542941,
+   "recent_downloads": 75216810,
+   "default_version": "0.6.1",
+   "updated_at": "2022-11-16T04:54:37.181940Z"
+  },
+  {
+   "rank": 448,
+   "name": "funty",
+   "downloads": 331447523,
+   "recent_downloads": 74904721,
+   "default_version": "2.0.0",
+   "updated_at": "2023-01-29T04:40:16.975264Z"
+  },
+  {
+   "rank": 449,
+   "name": "fancy-regex",
+   "downloads": 329481177,
+   "recent_downloads": 118225374,
+   "default_version": "0.20.2",
+   "updated_at": "2026-11-11T21:09:13.234865Z"
+  },
+  {
+   "rank": 450,
+   "name": "pyo3-build-config",
+   "downloads": 329374507,
+   "recent_downloads": 80382908,
+   "default_version": "0.30.1",
+   "updated_at": "2026-10-14T21:19:33.508248Z"
+  },
+  {
+   "rank": 451,
+   "name": "base16ct",
+   "downloads": 328506394,
+   "recent_downloads": 107735861,
+   "default_version": "1.0.0",
+   "updated_at": "2026-01-03T17:10:19.013127Z"
+  },
+  {
+   "rank": 452,
+   "name": "arrayref",
+   "downloads": 327351590,
+   "recent_downloads": 75599399,
+   "default_version": "0.3.9",
+   "updated_at": "2026-08-20T07:15:00.821563Z"
+  },
+  {
+   "rank": 453,
+   "name": "oorandom",
+   "downloads": 327105216,
+   "recent_downloads": 86252569,
+   "default_version": "11.1.5",
+   "updated_at": "2025-03-07T13:10:16.263607Z"
+  },
+  {
+   "rank": 454,
+   "name": "wasm-bindgen-backend",
+   "downloads": 326454368,
+   "recent_downloads": 23883329,
+   "default_version": "0.2.104",
+   "updated_at": "2025-09-24T15:09:20.715312Z"
+  },
+  {
+   "rank": 455,
+   "name": "toml_writer",
+   "downloads": 324417524,
+   "recent_downloads": 153429046,
+   "default_version": "1.2.0+spec-1.1.0",
+   "updated_at": "2026-11-04T01:31:04.345652Z"
+  },
+  {
+   "rank": 456,
+   "name": "serde_derive_internals",
+   "downloads": 322756263,
+   "recent_downloads": 117921511,
+   "default_version": "0.30.0",
+   "updated_at": "2026-07-25T14:58:00.367023Z"
+  },
+  {
+   "rank": 457,
+   "name": "ff",
+   "downloads": 322556185,
+   "recent_downloads": 101078153,
+   "default_version": "0.14.0",
+   "updated_at": "2026-05-30T04:23:29.976891Z"
+  },
+  {
+   "rank": 458,
+   "name": "wasmparser",
+   "downloads": 322178885,
+   "recent_downloads": 107286687,
+   "default_version": "0.263.0",
+   "updated_at": "2026-10-30T20:31:18.304311Z"
+  },
+  {
+   "rank": 459,
+   "name": "schemars_derive",
+   "downloads": 321256274,
+   "recent_downloads": 119718015,
+   "default_version": "1.2.3",
+   "updated_at": "2026-10-12T20:30:04.560309Z"
+  },
+  {
+   "rank": 460,
+   "name": "pyo3",
+   "downloads": 318840185,
+   "recent_downloads": 78328483,
+   "default_version": "0.30.1",
+   "updated_at": "2026-10-14T21:19:37.242402Z"
+  },
+  {
+   "rank": 461,
+   "name": "yansi",
+   "downloads": 318679222,
+   "recent_downloads": 72173383,
+   "default_version": "1.0.1",
+   "updated_at": "2024-03-13T07:48:07.624195Z"
+  },
+  {
+   "rank": 462,
+   "name": "group",
+   "downloads": 318332455,
+   "recent_downloads": 100368897,
+   "default_version": "0.14.0",
+   "updated_at": "2026-06-01T21:35:19.575837Z"
+  },
+  {
+   "rank": 463,
+   "name": "alloc-stdlib",
+   "downloads": 316725280,
+   "recent_downloads": 99030399,
+   "default_version": "0.3.0",
+   "updated_at": "2026-06-14T18:42:03.107883Z"
+  },
+  {
+   "rank": 464,
+   "name": "ciborium-io",
+   "downloads": 316327710,
+   "recent_downloads": 92149943,
+   "default_version": "0.2.2",
+   "updated_at": "2024-01-24T03:02:36.662214Z"
+  },
+  {
+   "rank": 465,
+   "name": "twox-hash",
+   "downloads": 316280079,
+   "recent_downloads": 85773441,
+   "default_version": "2.1.5",
+   "updated_at": "2026-10-04T14:59:48.248258Z"
+  },
+  {
+   "rank": 466,
+   "name": "ciborium",
+   "downloads": 316222942,
+   "recent_downloads": 92123555,
+   "default_version": "0.2.2",
+   "updated_at": "2024-01-24T03:04:25.973012Z"
+  },
+  {
+   "rank": 467,
+   "name": "ciborium-ll",
+   "downloads": 316219404,
+   "recent_downloads": 92158833,
+   "default_version": "0.2.2",
+   "updated_at": "2024-01-24T03:03:42.992548Z"
+  },
+  {
+   "rank": 468,
+   "name": "pyo3-macros",
+   "downloads": 315658121,
+   "recent_downloads": 77858494,
+   "default_version": "0.30.1",
+   "updated_at": "2026-10-14T21:19:36.130967Z"
+  },
+  {
+   "rank": 469,
+   "name": "pyo3-macros-backend",
+   "downloads": 315615048,
+   "recent_downloads": 77970720,
+   "default_version": "0.30.1",
+   "updated_at": "2026-10-14T21:19:34.478650Z"
+  },
+  {
+   "rank": 470,
+   "name": "elliptic-curve",
+   "downloads": 315200595,
+   "recent_downloads": 99684443,
+   "default_version": "0.14.3",
+   "updated_at": "2026-10-25T15:50:54.339709Z"
+  },
+  {
+   "rank": 471,
+   "name": "tinytemplate",
+   "downloads": 315162462,
+   "recent_downloads": 81544057,
+   "default_version": "1.2.1",
+   "updated_at": "2021-03-04T00:05:08.069396Z"
+  },
+  {
+   "rank": 472,
+   "name": "alloc-no-stdlib",
+   "downloads": 314912566,
+   "recent_downloads": 98144538,
+   "default_version": "3.0.0",
+   "updated_at": "2026-06-14T07:37:22.713662Z"
+  },
+  {
+   "rank": 473,
+   "name": "cargo_metadata",
+   "downloads": 312423269,
+   "recent_downloads": 77914957,
+   "default_version": "0.23.1",
+   "updated_at": "2025-11-12T16:08:46.727799Z"
+  },
+  {
+   "rank": 474,
+   "name": "jiff",
+   "downloads": 311978659,
+   "recent_downloads": 137801768,
+   "default_version": "1.0.3",
+   "updated_at": "2026-11-24T11:54:44.498191Z"
+  },
+  {
+   "rank": 475,
+   "name": "signal-hook",
+   "downloads": 311306637,
+   "recent_downloads": 82850661,
+   "default_version": "0.4.6",
+   "updated_at": "2026-10-31T13:39:52.093576Z"
+  },
+  {
+   "rank": 476,
+   "name": "sec1",
+   "downloads": 311011089,
+   "recent_downloads": 99970483,
+   "default_version": "0.8.1",
+   "updated_at": "2026-03-31T21:47:09.619998Z"
+  },
+  {
+   "rank": 477,
+   "name": "pbkdf2",
+   "downloads": 310836375,
+   "recent_downloads": 79762754,
+   "default_version": "0.13.0",
+   "updated_at": "2026-04-21T13:26:45.248211Z"
+  },
+  {
+   "rank": 478,
+   "name": "flume",
+   "downloads": 309855519,
+   "recent_downloads": 90084348,
+   "default_version": "0.12.0",
+   "updated_at": "2025-12-08T17:22:31.630716Z"
+  },
+  {
+   "rank": 479,
+   "name": "globset",
+   "downloads": 309237831,
+   "recent_downloads": 83073420,
+   "default_version": "0.4.22",
+   "updated_at": "2026-11-22T23:00:39.875787Z"
+  },
+  {
+   "rank": 480,
+   "name": "ecdsa",
+   "downloads": 309000488,
+   "recent_downloads": 96997809,
+   "default_version": "0.17.0",
+   "updated_at": "2026-07-02T14:36:09.973019Z"
+  },
+  {
+   "rank": 481,
+   "name": "tar",
+   "downloads": 306543491,
+   "recent_downloads": 87257580,
+   "default_version": "0.4.46",
+   "updated_at": "2026-05-18T19:12:11.033813Z"
+  },
+  {
+   "rank": 482,
+   "name": "polling",
+   "downloads": 305544674,
+   "recent_downloads": 71863660,
+   "default_version": "3.11.0",
+   "updated_at": "2025-09-14T14:00:51.946852Z"
+  },
+  {
+   "rank": 483,
+   "name": "ed25519",
+   "downloads": 305454465,
+   "recent_downloads": 95558801,
+   "default_version": "3.0.0",
+   "updated_at": "2026-05-03T16:29:34.047893Z"
+  },
+  {
+   "rank": 484,
+   "name": "pyo3-ffi",
+   "downloads": 304486925,
+   "recent_downloads": 77692438,
+   "default_version": "0.30.1",
+   "updated_at": "2026-10-14T21:19:35.384457Z"
+  },
+  {
+   "rank": 485,
+   "name": "csv",
+   "downloads": 304463184,
+   "recent_downloads": 69917122,
+   "default_version": "1.4.0",
+   "updated_at": "2025-10-17T13:56:07.013801Z"
+  },
+  {
+   "rank": 486,
+   "name": "aead",
+   "downloads": 303856862,
+   "recent_downloads": 107116391,
+   "default_version": "0.6.1",
+   "updated_at": "2026-06-17T15:11:01.381082Z"
+  },
+  {
+   "rank": 487,
+   "name": "tonic-build",
+   "downloads": 303567602,
+   "recent_downloads": 68980941,
+   "default_version": "0.14.9",
+   "updated_at": "2026-10-29T17:37:45.539169Z"
+  },
+  {
+   "rank": 488,
+   "name": "csv-core",
+   "downloads": 303374326,
+   "recent_downloads": 70042365,
+   "default_version": "0.1.13",
+   "updated_at": "2025-10-17T13:55:35.267702Z"
+  },
+  {
+   "rank": 489,
+   "name": "rfc6979",
+   "downloads": 300940218,
+   "recent_downloads": 96024792,
+   "default_version": "0.6.0",
+   "updated_at": "2026-06-30T02:21:44.756111Z"
+  },
+  {
+   "rank": 490,
+   "name": "cookie",
+   "downloads": 298707628,
+   "recent_downloads": 78565183,
+   "default_version": "0.18.3",
+   "updated_at": "2026-11-23T20:16:50.801853Z"
+  },
+  {
+   "rank": 491,
+   "name": "rand_pcg",
+   "downloads": 298414436,
+   "recent_downloads": 135528986,
+   "default_version": "0.10.3",
+   "updated_at": "2026-11-18T14:23:33.733493Z"
+  },
+  {
+   "rank": 492,
+   "name": "tiny-keccak",
+   "downloads": 298201534,
+   "recent_downloads": 71151260,
+   "default_version": "2.0.2",
+   "updated_at": "2020-04-01T14:34:13.119797Z"
+  },
+  {
+   "rank": 493,
+   "name": "erased-serde",
+   "downloads": 297889388,
+   "recent_downloads": 79035200,
+   "default_version": "0.4.11",
+   "updated_at": "2026-10-25T04:15:33.787632Z"
+  },
+  {
+   "rank": 494,
+   "name": "num-derive",
+   "downloads": 297868471,
+   "recent_downloads": 75037241,
+   "default_version": "0.5.1",
+   "updated_at": "2026-07-21T00:49:03.392741Z"
+  },
+  {
+   "rank": 495,
+   "name": "opentelemetry_sdk",
+   "downloads": 297270582,
+   "recent_downloads": 89618714,
+   "default_version": "0.33.1",
+   "updated_at": "2026-10-09T20:45:11.115162Z"
+  },
+  {
+   "rank": 496,
+   "name": "whoami",
+   "downloads": 296418370,
+   "recent_downloads": 98216794,
+   "default_version": "2.1.3",
+   "updated_at": "2026-08-11T23:31:57.132972Z"
+  },
+  {
+   "rank": 497,
+   "name": "wasip2",
+   "downloads": 296170472,
+   "recent_downloads": 126955390,
+   "default_version": "2.0.1+wasi-0.2.12",
+   "updated_at": "2026-09-22T18:05:29.796161Z"
+  },
+  {
+   "rank": 498,
+   "name": "num_threads",
+   "downloads": 294651956,
+   "recent_downloads": 65530768,
+   "default_version": "0.1.8",
+   "updated_at": "2026-10-17T09:36:01.034409Z"
+  },
+  {
+   "rank": 499,
+   "name": "cargo-platform",
+   "downloads": 294218008,
+   "recent_downloads": 78232108,
+   "default_version": "0.3.3",
+   "updated_at": "2026-10-06T16:29:44.698029Z"
+  },
+  {
+   "rank": 500,
+   "name": "ed25519-dalek",
+   "downloads": 293890701,
+   "recent_downloads": 95144796,
+   "default_version": "3.0.0",
+   "updated_at": "2026-07-06T16:23:09.992366Z"
+  },
+  {
+   "rank": 501,
+   "name": "adler",
+   "downloads": 293719504,
+   "recent_downloads": 17465752,
+   "default_version": "1.0.2",
+   "updated_at": "2021-02-26T12:12:02.566Z"
+  },
+  {
+   "rank": 502,
+   "name": "universal-hash",
+   "downloads": 293606491,
+   "recent_downloads": 105910727,
+   "default_version": "0.6.1",
+   "updated_at": "2026-02-27T16:05:55.037699Z"
+  },
+  {
+   "rank": 503,
+   "name": "wait-timeout",
+   "downloads": 292082481,
+   "recent_downloads": 81621882,
+   "default_version": "0.2.1",
+   "updated_at": "2025-02-03T12:22:33.904538Z"
+  },
+  {
+   "rank": 504,
+   "name": "async-compression",
+   "downloads": 289767545,
+   "recent_downloads": 83567281,
+   "default_version": "0.4.54",
+   "updated_at": "2026-11-24T16:57:53.662494Z"
+  },
+  {
+   "rank": 505,
+   "name": "stringprep",
+   "downloads": 289045740,
+   "recent_downloads": 90696658,
+   "default_version": "0.1.5",
+   "updated_at": "2024-05-25T13:22:49.993689Z"
+  },
+  {
+   "rank": 506,
+   "name": "rsa",
+   "downloads": 287676523,
+   "recent_downloads": 78001931,
+   "default_version": "0.10.0",
+   "updated_at": "2026-11-08T22:51:08.099889Z"
+  },
+  {
+   "rank": 507,
+   "name": "plotters",
+   "downloads": 287031070,
+   "recent_downloads": 72155291,
+   "default_version": "0.3.7",
+   "updated_at": "2024-09-08T14:48:03.071447Z"
+  },
+  {
+   "rank": 508,
+   "name": "ureq",
+   "downloads": 285596453,
+   "recent_downloads": 96086085,
+   "default_version": "3.5.2",
+   "updated_at": "2026-11-12T11:20:05.748623Z"
+  },
+  {
+   "rank": 509,
+   "name": "ctr",
+   "downloads": 285392216,
+   "recent_downloads": 94635327,
+   "default_version": "0.10.1",
+   "updated_at": "2026-05-20T12:25:38.239223Z"
+  },
+  {
+   "rank": 510,
+   "name": "plotters-backend",
+   "downloads": 282770261,
+   "recent_downloads": 71642063,
+   "default_version": "0.3.7",
+   "updated_at": "2024-09-08T14:46:47.868379Z"
+  },
+  {
+   "rank": 511,
+   "name": "option-ext",
+   "downloads": 282615641,
+   "recent_downloads": 92888234,
+   "default_version": "0.2.0",
+   "updated_at": "2023-01-11T19:28:05.598091Z"
+  },
+  {
+   "rank": 512,
+   "name": "zlib-rs",
+   "downloads": 281896374,
+   "recent_downloads": 161170527,
+   "default_version": "0.6.9",
+   "updated_at": "2026-11-24T10:21:02.166726Z"
+  },
+  {
+   "rank": 513,
+   "name": "plotters-svg",
+   "downloads": 281508299,
+   "recent_downloads": 71362851,
+   "default_version": "0.3.7",
+   "updated_at": "2024-09-08T14:47:23.833784Z"
+  },
+  {
+   "rank": 514,
+   "name": "once_cell_polyfill",
+   "downloads": 280570947,
+   "recent_downloads": 100927076,
+   "default_version": "1.70.2",
+   "updated_at": "2025-10-21T16:49:23.438855Z"
+  },
+  {
+   "rank": 515,
+   "name": "redox_users",
+   "downloads": 279079485,
+   "recent_downloads": 68320576,
+   "default_version": "0.5.3",
+   "updated_at": "2026-09-16T13:29:14.315002Z"
+  },
+  {
+   "rank": 516,
+   "name": "pkcs1",
+   "downloads": 278375467,
+   "recent_downloads": 77108559,
+   "default_version": "0.8.0",
+   "updated_at": "2026-11-02T23:11:41.964958Z"
+  },
+  {
+   "rank": 517,
+   "name": "colored",
+   "downloads": 276788977,
+   "recent_downloads": 56052569,
+   "default_version": "3.1.1",
+   "updated_at": "2026-01-16T16:13:51.893178Z"
+  },
+  {
+   "rank": 518,
+   "name": "jni-sys",
+   "downloads": 276709465,
+   "recent_downloads": 113043649,
+   "default_version": "0.4.1",
+   "updated_at": "2026-03-22T16:30:17.889789Z"
+  },
+  {
+   "rank": 519,
+   "name": "anes",
+   "downloads": 276373520,
+   "recent_downloads": 76784026,
+   "default_version": "0.2.1",
+   "updated_at": "2025-07-01T14:49:33.393964Z"
+  },
+  {
+   "rank": 520,
+   "name": "async-io",
+   "downloads": 273044616,
+   "recent_downloads": 63020599,
+   "default_version": "2.6.0",
+   "updated_at": "2025-09-14T14:03:50.201510Z"
+  },
+  {
+   "rank": 521,
+   "name": "unicode-properties",
+   "downloads": 272392743,
+   "recent_downloads": 101422456,
+   "default_version": "0.1.5",
+   "updated_at": "2026-10-31T18:12:10.001920Z"
+  },
+  {
+   "rank": 522,
+   "name": "libredox",
+   "downloads": 270304740,
+   "recent_downloads": 78921287,
+   "default_version": "0.2.2",
+   "updated_at": "2026-11-25T15:59:07.164781Z"
+  },
+  {
+   "rank": 523,
+   "name": "libz-sys",
+   "downloads": 269612968,
+   "recent_downloads": 45681756,
+   "default_version": "1.1.33",
+   "updated_at": "2026-11-10T04:09:09.738475Z"
+  },
+  {
+   "rank": 524,
+   "name": "image",
+   "downloads": 268994149,
+   "recent_downloads": 91025482,
+   "default_version": "0.25.10",
+   "updated_at": "2026-03-10T16:29:18.250581Z"
+  },
+  {
+   "rank": 525,
+   "name": "hybrid-array",
+   "downloads": 267495939,
+   "recent_downloads": 172702079,
+   "default_version": "0.4.15",
+   "updated_at": "2026-09-08T18:21:39.618460Z"
+  },
+  {
+   "rank": 526,
+   "name": "predicates",
+   "downloads": 266836229,
+   "recent_downloads": 50566200,
+   "default_version": "3.1.4",
+   "updated_at": "2026-02-11T14:41:47.203240Z"
+  },
+  {
+   "rank": 527,
+   "name": "iri-string",
+   "downloads": 266773690,
+   "recent_downloads": 58857474,
+   "default_version": "0.7.15",
+   "updated_at": "2026-11-22T01:35:05.105487Z"
+  },
+  {
+   "rank": 528,
+   "name": "winreg",
+   "downloads": 266042442,
+   "recent_downloads": 57038585,
+   "default_version": "0.56.0",
+   "updated_at": "2026-03-14T22:02:40.054127Z"
+  },
+  {
+   "rank": 529,
+   "name": "jni",
+   "downloads": 265690041,
+   "recent_downloads": 94564125,
+   "default_version": "0.22.4",
+   "updated_at": "2026-03-16T15:38:08.740007Z"
+  },
+  {
+   "rank": 530,
+   "name": "similar",
+   "downloads": 265673726,
+   "recent_downloads": 79537587,
+   "default_version": "3.2.1",
+   "updated_at": "2026-10-24T09:57:54.800945Z"
+  },
+  {
+   "rank": 531,
+   "name": "indicatif",
+   "downloads": 265544457,
+   "recent_downloads": 57689786,
+   "default_version": "0.18.6",
+   "updated_at": "2026-07-01T13:45:24.733589Z"
+  },
+  {
+   "rank": 532,
+   "name": "new_debug_unreachable",
+   "downloads": 265400230,
+   "recent_downloads": 83951850,
+   "default_version": "1.0.6",
+   "updated_at": "2024-03-15T17:26:05.782555Z"
+  },
+  {
+   "rank": 533,
+   "name": "atoi",
+   "downloads": 264561116,
+   "recent_downloads": 82473757,
+   "default_version": "3.1.1",
+   "updated_at": "2026-10-16T19:05:15.187984Z"
+  },
+  {
+   "rank": 534,
+   "name": "block-padding",
+   "downloads": 264118642,
+   "recent_downloads": 76167989,
+   "default_version": "0.4.2",
+   "updated_at": "2026-02-06T17:19:08.045856Z"
+  },
+  {
+   "rank": 535,
+   "name": "tracing-opentelemetry",
+   "downloads": 263938565,
+   "recent_downloads": 70012900,
+   "default_version": "0.34.0",
+   "updated_at": "2026-09-23T08:25:46.694649Z"
+  },
+  {
+   "rank": 536,
+   "name": "proptest",
+   "downloads": 263391238,
+   "recent_downloads": 86074589,
+   "default_version": "1.12.0",
+   "updated_at": "2026-10-10T18:18:05.623491Z"
+  },
+  {
+   "rank": 537,
+   "name": "ctor",
+   "downloads": 261134827,
+   "recent_downloads": 78434612,
+   "default_version": "1.0.14",
+   "updated_at": "2026-11-14T00:18:40.928054Z"
+  },
+  {
+   "rank": 538,
+   "name": "num-bigint-dig",
+   "downloads": 261082421,
+   "recent_downloads": 71976958,
+   "default_version": "0.9.1",
+   "updated_at": "2025-11-12T14:16:01.001387Z"
+  },
+  {
+   "rank": 539,
+   "name": "borsh",
+   "downloads": 260436437,
+   "recent_downloads": 82652135,
+   "default_version": "1.8.1",
+   "updated_at": "2026-08-26T20:58:11.161301Z"
+  },
+  {
+   "rank": 540,
+   "name": "diff",
+   "downloads": 260334537,
+   "recent_downloads": 50430073,
+   "default_version": "0.1.13",
+   "updated_at": "2022-06-29T01:52:10.836270Z"
+  },
+  {
+   "rank": 541,
+   "name": "jsonwebtoken",
+   "downloads": 259619005,
+   "recent_downloads": 81140125,
+   "default_version": "12.0.0",
+   "updated_at": "2026-11-13T14:18:13.273032Z"
+  },
+  {
+   "rank": 542,
+   "name": "curve25519-dalek-derive",
+   "downloads": 259285293,
+   "recent_downloads": 88512049,
+   "default_version": "0.1.1",
+   "updated_at": "2023-10-31T17:58:09.620431Z"
+  },
+  {
+   "rank": 543,
+   "name": "sysinfo",
+   "downloads": 258604265,
+   "recent_downloads": 66752783,
+   "default_version": "0.40.4",
+   "updated_at": "2026-11-16T17:06:02.748588Z"
+  },
+  {
+   "rank": 544,
+   "name": "env_filter",
+   "downloads": 257778109,
+   "recent_downloads": 71651334,
+   "default_version": "2.1.0",
+   "updated_at": "2026-11-20T19:41:56.385647Z"
+  },
+  {
+   "rank": 545,
+   "name": "p256",
+   "downloads": 256314380,
+   "recent_downloads": 85496883,
+   "default_version": "0.14.0",
+   "updated_at": "2026-07-03T17:56:52.396813Z"
+  },
+  {
+   "rank": 546,
+   "name": "hostname",
+   "downloads": 256287440,
+   "recent_downloads": 57068805,
+   "default_version": "0.4.2",
+   "updated_at": "2025-11-28T19:32:27.326347Z"
+  },
+  {
+   "rank": 547,
+   "name": "futures-timer",
+   "downloads": 255377555,
+   "recent_downloads": 58096043,
+   "default_version": "3.0.4",
+   "updated_at": "2026-05-20T11:17:05.928899Z"
+  },
+  {
+   "rank": 548,
+   "name": "derive_builder",
+   "downloads": 254616807,
+   "recent_downloads": 66954488,
+   "default_version": "0.20.2",
+   "updated_at": "2024-10-08T16:55:17.031148Z"
+  },
+  {
+   "rank": 549,
+   "name": "derive_builder_core",
+   "downloads": 254564923,
+   "recent_downloads": 66944386,
+   "default_version": "0.20.2",
+   "updated_at": "2024-10-08T16:54:04.753323Z"
+  },
+  {
+   "rank": 550,
+   "name": "terminal_size",
+   "downloads": 252050023,
+   "recent_downloads": 55996342,
+   "default_version": "0.4.4",
+   "updated_at": "2026-03-23T16:39:14.510986Z"
+  },
+  {
+   "rank": 551,
+   "name": "rustls-platform-verifier",
+   "downloads": 251933468,
+   "recent_downloads": 126188169,
+   "default_version": "0.7.1",
+   "updated_at": "2026-09-24T20:39:00.557360Z"
+  },
+  {
+   "rank": 552,
+   "name": "outref",
+   "downloads": 251538962,
+   "recent_downloads": 89831440,
+   "default_version": "0.5.2",
+   "updated_at": "2025-01-15T09:06:04.205242Z"
+  },
+  {
+   "rank": 553,
+   "name": "polyval",
+   "downloads": 250632385,
+   "recent_downloads": 89477284,
+   "default_version": "0.7.3",
+   "updated_at": "2026-07-17T01:30:41.569470Z"
+  },
+  {
+   "rank": 554,
+   "name": "regex-lite",
+   "downloads": 249740636,
+   "recent_downloads": 80496746,
+   "default_version": "0.1.9",
+   "updated_at": "2026-11-19T05:14:13.195141Z"
+  },
+  {
+   "rank": 555,
+   "name": "wasm-encoder",
+   "downloads": 249570451,
+   "recent_downloads": 85605308,
+   "default_version": "0.263.0",
+   "updated_at": "2026-10-30T20:31:22.980015Z"
+  },
+  {
+   "rank": 556,
+   "name": "serde_bytes",
+   "downloads": 249048370,
+   "recent_downloads": 55929855,
+   "default_version": "0.11.19",
+   "updated_at": "2025-09-15T12:15:42.737874Z"
+  },
+  {
+   "rank": 557,
+   "name": "unindent",
+   "downloads": 247563129,
+   "recent_downloads": 31056704,
+   "default_version": "0.2.4",
+   "updated_at": "2025-03-03T23:32:26.449483Z"
+  },
+  {
+   "rank": 558,
+   "name": "fdeflate",
+   "downloads": 247531779,
+   "recent_downloads": 97987015,
+   "default_version": "0.3.7",
+   "updated_at": "2024-12-06T03:16:12.038530Z"
+  },
+  {
+   "rank": 559,
+   "name": "pretty_assertions",
+   "downloads": 246790180,
+   "recent_downloads": 48485858,
+   "default_version": "1.4.1",
+   "updated_at": "2024-09-15T13:11:03.148906Z"
+  },
+  {
+   "rank": 560,
+   "name": "derive_builder_macro",
+   "downloads": 244973625,
+   "recent_downloads": 66268287,
+   "default_version": "0.20.2",
+   "updated_at": "2024-10-08T16:54:13.062233Z"
+  },
+  {
+   "rank": 561,
+   "name": "crossterm",
+   "downloads": 243959914,
+   "recent_downloads": 62379508,
+   "default_version": "0.29.0",
+   "updated_at": "2025-04-05T15:21:48.500601Z"
+  },
+  {
+   "rank": 562,
+   "name": "sha1_smol",
+   "downloads": 243346822,
+   "recent_downloads": 80409438,
+   "default_version": "1.0.1",
+   "updated_at": "2024-07-21T20:34:38.814832Z"
+  },
+  {
+   "rank": 563,
+   "name": "unarray",
+   "downloads": 241373178,
+   "recent_downloads": 83510011,
+   "default_version": "0.1.4",
+   "updated_at": "2022-11-30T17:09:42.916530Z"
+  },
+  {
+   "rank": 564,
+   "name": "blake3",
+   "downloads": 240821671,
+   "recent_downloads": 68640223,
+   "default_version": "1.8.8",
+   "updated_at": "2026-11-26T21:01:42.814118Z"
+  },
+  {
+   "rank": 565,
+   "name": "ansi_term",
+   "downloads": 240754223,
+   "recent_downloads": 21390222,
+   "default_version": "0.12.1",
+   "updated_at": "2019-09-02T10:16:04.908577Z"
+  },
+  {
+   "rank": 566,
+   "name": "encode_unicode",
+   "downloads": 240680953,
+   "recent_downloads": 57309607,
+   "default_version": "1.0.0",
+   "updated_at": "2022-08-07T14:19:49.238999Z"
+  },
+  {
+   "rank": 567,
+   "name": "overload",
+   "downloads": 240130134,
+   "recent_downloads": 13870716,
+   "default_version": "0.1.1",
+   "updated_at": "2019-08-10T16:25:33.244486Z"
+  },
+  {
+   "rank": 568,
+   "name": "predicates-core",
+   "downloads": 239929807,
+   "recent_downloads": 47472956,
+   "default_version": "1.0.10",
+   "updated_at": "2026-02-11T14:38:54.464659Z"
+  },
+  {
+   "rank": 569,
+   "name": "predicates-tree",
+   "downloads": 239583988,
+   "recent_downloads": 47383398,
+   "default_version": "1.0.13",
+   "updated_at": "2026-02-11T14:41:54.899104Z"
+  },
+  {
+   "rank": 570,
+   "name": "scoped-tls",
+   "downloads": 237729645,
+   "recent_downloads": 53025466,
+   "default_version": "1.0.1",
+   "updated_at": "2022-10-31T15:01:56.394137Z"
+  },
+  {
+   "rank": 571,
+   "name": "async-task",
+   "downloads": 237573063,
+   "recent_downloads": 58366337,
+   "default_version": "4.7.1",
+   "updated_at": "2024-04-27T23:06:20.560257Z"
+  },
+  {
+   "rank": 572,
+   "name": "pathdiff",
+   "downloads": 234644578,
+   "recent_downloads": 52186037,
+   "default_version": "0.2.3",
+   "updated_at": "2024-11-25T18:15:15.304010Z"
+  },
+  {
+   "rank": 573,
+   "name": "io-lifetimes",
+   "downloads": 233831878,
+   "recent_downloads": 52351338,
+   "default_version": "3.0.1",
+   "updated_at": "2025-08-06T19:20:58.730550Z"
+  },
+  {
+   "rank": 574,
+   "name": "system-configuration",
+   "downloads": 233799225,
+   "recent_downloads": 56896277,
+   "default_version": "0.8.0",
+   "updated_at": "2026-08-11T14:28:09.786896Z"
+  },
+  {
+   "rank": 575,
+   "name": "termtree",
+   "downloads": 233415007,
+   "recent_downloads": 47542469,
+   "default_version": "1.0.0",
+   "updated_at": "2026-02-11T13:24:54.795001Z"
+  },
+  {
+   "rank": 576,
+   "name": "litrs",
+   "downloads": 233224401,
+   "recent_downloads": 84565750,
+   "default_version": "1.1.0",
+   "updated_at": "2026-11-24T16:59:12.309659Z"
+  },
+  {
+   "rank": 577,
+   "name": "compact_str",
+   "downloads": 232621708,
+   "recent_downloads": 88566545,
+   "default_version": "0.10.0",
+   "updated_at": "2026-07-13T13:10:59.211545Z"
+  },
+  {
+   "rank": 578,
+   "name": "x509-parser",
+   "downloads": 232573049,
+   "recent_downloads": 80109569,
+   "default_version": "0.18.1",
+   "updated_at": "2026-02-05T09:30:31.546618Z"
+  },
+  {
+   "rank": 579,
+   "name": "string_cache",
+   "downloads": 231331048,
+   "recent_downloads": 74211088,
+   "default_version": "0.11.0",
+   "updated_at": "2026-08-21T19:28:20.892252Z"
+  },
+  {
+   "rank": 580,
+   "name": "ghash",
+   "downloads": 231053421,
+   "recent_downloads": 85018493,
+   "default_version": "0.6.0",
+   "updated_at": "2026-02-28T19:17:45.938113Z"
+  },
+  {
+   "rank": 581,
+   "name": "aes-gcm",
+   "downloads": 230262223,
+   "recent_downloads": 84763548,
+   "default_version": "0.11.1",
+   "updated_at": "2026-08-21T20:55:56.614710Z"
+  },
+  {
+   "rank": 582,
+   "name": "const-random",
+   "downloads": 230242573,
+   "recent_downloads": 59978367,
+   "default_version": "0.1.20",
+   "updated_at": "2026-11-23T21:29:24.275335Z"
+  },
+  {
+   "rank": 583,
+   "name": "system-configuration-sys",
+   "downloads": 230063240,
+   "recent_downloads": 54865716,
+   "default_version": "0.6.0",
+   "updated_at": "2024-01-31T13:42:46.487586Z"
+  },
+  {
+   "rank": 584,
+   "name": "toml_write",
+   "downloads": 229823666,
+   "recent_downloads": 82575308,
+   "default_version": "0.1.2",
+   "updated_at": "2025-06-06T15:03:03.571556Z"
+  },
+  {
+   "rank": 585,
+   "name": "const-random-macro",
+   "downloads": 228657299,
+   "recent_downloads": 59611621,
+   "default_version": "0.1.18",
+   "updated_at": "2026-11-23T21:29:15.384531Z"
+  },
+  {
+   "rank": 586,
+   "name": "dotenvy",
+   "downloads": 228216888,
+   "recent_downloads": 73067720,
+   "default_version": "0.15.7",
+   "updated_at": "2023-03-22T16:04:41.028594Z"
+  },
+  {
+   "rank": 587,
+   "name": "vsimd",
+   "downloads": 227709402,
+   "recent_downloads": 87529227,
+   "default_version": "0.8.0",
+   "updated_at": "2022-12-28T03:06:21.978295Z"
+  },
+  {
+   "rank": 588,
+   "name": "der-parser",
+   "downloads": 226614970,
+   "recent_downloads": 76604965,
+   "default_version": "10.0.0",
+   "updated_at": "2025-01-21T09:43:38.524624Z"
+  },
+  {
+   "rank": 589,
+   "name": "lazycell",
+   "downloads": 226544096,
+   "recent_downloads": 22880147,
+   "default_version": "1.3.0",
+   "updated_at": "2020-08-12T01:11:24.894126Z"
+  },
+  {
+   "rank": 590,
+   "name": "wasm-streams",
+   "downloads": 226203914,
+   "recent_downloads": 82700190,
+   "default_version": "0.7.1",
+   "updated_at": "2026-11-08T11:32:25.047223Z"
+  },
+  {
+   "rank": 591,
+   "name": "simple_asn1",
+   "downloads": 224756288,
+   "recent_downloads": 60910311,
+   "default_version": "0.6.4",
+   "updated_at": "2026-02-12T17:09:18.366120Z"
+  },
+  {
+   "rank": 592,
+   "name": "downcast-rs",
+   "downloads": 224616215,
+   "recent_downloads": 70284763,
+   "default_version": "2.0.2",
+   "updated_at": "2025-09-01T20:32:31.465521Z"
+  },
+  {
+   "rank": 593,
+   "name": "ignore",
+   "downloads": 224432682,
+   "recent_downloads": 59118939,
+   "default_version": "0.4.35",
+   "updated_at": "2026-11-22T23:01:49.294201Z"
+  },
+  {
+   "rank": 594,
+   "name": "asn1-rs",
+   "downloads": 223996918,
+   "recent_downloads": 77733469,
+   "default_version": "0.7.2",
+   "updated_at": "2026-05-18T10:29:49.550731Z"
+  },
+  {
+   "rank": 595,
+   "name": "document-features",
+   "downloads": 223780940,
+   "recent_downloads": 81564143,
+   "default_version": "0.2.12",
+   "updated_at": "2025-10-24T09:43:31.356480Z"
+  },
+  {
+   "rank": 596,
+   "name": "pulldown-cmark",
+   "downloads": 222958270,
+   "recent_downloads": 79891815,
+   "default_version": "0.13.6",
+   "updated_at": "2026-10-30T08:50:18.586722Z"
+  },
+  {
+   "rank": 597,
+   "name": "sha3",
+   "downloads": 222598792,
+   "recent_downloads": 64719689,
+   "default_version": "0.12.0",
+   "updated_at": "2026-05-15T18:32:15.852781Z"
+  },
+  {
+   "rank": 598,
+   "name": "asn1-rs-derive",
+   "downloads": 222386102,
+   "recent_downloads": 77146406,
+   "default_version": "0.7.0",
+   "updated_at": "2025-04-14T12:03:58.682608Z"
+  },
+  {
+   "rank": 599,
+   "name": "float-cmp",
+   "downloads": 222297415,
+   "recent_downloads": 54169691,
+   "default_version": "0.10.0",
+   "updated_at": "2024-09-20T00:55:12.009814Z"
+  },
+  {
+   "rank": 600,
+   "name": "blocking",
+   "downloads": 221991935,
+   "recent_downloads": 54673525,
+   "default_version": "1.7.0",
+   "updated_at": "2026-08-23T09:00:11.479384Z"
+  },
+  {
+   "rank": 601,
+   "name": "oid-registry",
+   "downloads": 221764537,
+   "recent_downloads": 76005873,
+   "default_version": "0.8.1",
+   "updated_at": "2025-04-14T12:29:54.323064Z"
+  },
+  {
+   "rank": 602,
+   "name": "opentelemetry-proto",
+   "downloads": 219708256,
+   "recent_downloads": 72505629,
+   "default_version": "0.33.1",
+   "updated_at": "2026-10-09T20:45:13.979712Z"
+  },
+  {
+   "rank": 603,
+   "name": "precomputed-hash",
+   "downloads": 219391439,
+   "recent_downloads": 69429742,
+   "default_version": "0.1.1",
+   "updated_at": "2017-09-29T20:25:54.097804Z"
+  },
+  {
+   "rank": 604,
+   "name": "inotify",
+   "downloads": 219174737,
+   "recent_downloads": 64553403,
+   "default_version": "0.11.5",
+   "updated_at": "2026-08-14T17:36:29.705861Z"
+  },
+  {
+   "rank": 605,
+   "name": "raw-cpuid",
+   "downloads": 218834524,
+   "recent_downloads": 57048308,
+   "default_version": "11.6.0",
+   "updated_at": "2025-09-05T02:59:39.561516Z"
+  },
+  {
+   "rank": 606,
+   "name": "blake2",
+   "downloads": 218539997,
+   "recent_downloads": 62641948,
+   "default_version": "0.11.0",
+   "updated_at": "2026-08-26T13:23:38.306906Z"
+  },
+  {
+   "rank": 607,
+   "name": "aws-smithy-http",
+   "downloads": 218245909,
+   "recent_downloads": 73141992,
+   "default_version": "0.64.3",
+   "updated_at": "2026-10-27T13:01:24.940128Z"
+  },
+  {
+   "rank": 608,
+   "name": "secrecy",
+   "downloads": 216615694,
+   "recent_downloads": 64278208,
+   "default_version": "0.10.3",
+   "updated_at": "2024-10-09T19:23:36.825181Z"
+  },
+  {
+   "rank": 609,
+   "name": "derivative",
+   "downloads": 216160228,
+   "recent_downloads": 31317295,
+   "default_version": "2.2.0",
+   "updated_at": "2021-01-23T17:05:39.339355Z"
+  },
+  {
+   "rank": 610,
+   "name": "hash32",
+   "downloads": 214781116,
+   "recent_downloads": 63935052,
+   "default_version": "1.0.0",
+   "updated_at": "2025-05-27T07:38:28.235129Z"
+  },
+  {
+   "rank": 611,
+   "name": "approx",
+   "downloads": 214538380,
+   "recent_downloads": 63533582,
+   "default_version": "0.5.1",
+   "updated_at": "2026-02-05T14:11:21.069055Z"
+  },
+  {
+   "rank": 612,
+   "name": "os_str_bytes",
+   "downloads": 213173620,
+   "recent_downloads": 20177835,
+   "default_version": "7.2.1",
+   "updated_at": "2026-07-16T02:47:19.792003Z"
+  },
+  {
+   "rank": 613,
+   "name": "rusty-fork",
+   "downloads": 213086552,
+   "recent_downloads": 60591535,
+   "default_version": "0.3.1",
+   "updated_at": "2025-10-04T22:48:23.194025Z"
+  },
+  {
+   "rank": 614,
+   "name": "semver-parser",
+   "downloads": 212718478,
+   "recent_downloads": 25991358,
+   "default_version": "0.10.3",
+   "updated_at": "2024-11-18T23:14:40.706078Z"
+  },
+  {
+   "rank": 615,
+   "name": "dirs-sys-next",
+   "downloads": 210583694,
+   "recent_downloads": 27570887,
+   "default_version": "0.1.2",
+   "updated_at": "2021-01-09T05:59:36.540586Z"
+  },
+  {
+   "rank": 616,
+   "name": "arbitrary",
+   "downloads": 210205858,
+   "recent_downloads": 59233405,
+   "default_version": "1.5.0",
+   "updated_at": "2026-10-06T23:00:58.853193Z"
+  },
+  {
+   "rank": 617,
+   "name": "notify",
+   "downloads": 210174619,
+   "recent_downloads": 64202878,
+   "default_version": "9.0.0",
+   "updated_at": "2026-11-21T02:54:11.044824Z"
+  },
+  {
+   "rank": 618,
+   "name": "chrono-tz",
+   "downloads": 209971449,
+   "recent_downloads": 62687049,
+   "default_version": "0.10.4",
+   "updated_at": "2025-07-11T19:08:33.700056Z"
+  },
+  {
+   "rank": 619,
+   "name": "yaml-rust",
+   "downloads": 209916007,
+   "recent_downloads": 35158592,
+   "default_version": "0.4.5",
+   "updated_at": "2021-01-03T19:58:30.295058Z"
+  },
+  {
+   "rank": 620,
+   "name": "bs58",
+   "downloads": 209826426,
+   "recent_downloads": 89040330,
+   "default_version": "0.5.1",
+   "updated_at": "2024-03-19T12:50:23.529199Z"
+  },
+  {
+   "rank": 621,
+   "name": "utf16_iter",
+   "downloads": 208644727,
+   "recent_downloads": 37001200,
+   "default_version": "1.1.0",
+   "updated_at": "2026-10-29T18:46:10.380069Z"
+  },
+  {
+   "rank": 622,
+   "name": "write16",
+   "downloads": 208306707,
+   "recent_downloads": 36653947,
+   "default_version": "1.0.0",
+   "updated_at": "2022-07-18T13:23:21.837277Z"
+  },
+  {
+   "rank": 623,
+   "name": "castaway",
+   "downloads": 208132248,
+   "recent_downloads": 75114661,
+   "default_version": "0.2.4",
+   "updated_at": "2025-07-12T16:49:05.343219Z"
+  },
+  {
+   "rank": 624,
+   "name": "protobuf",
+   "downloads": 208053399,
+   "recent_downloads": 34931518,
+   "default_version": "3.7.2",
+   "updated_at": "2026-09-17T20:14:35.409380Z"
+  },
+  {
+   "rank": 625,
+   "name": "async-executor",
+   "downloads": 207724162,
+   "recent_downloads": 51078374,
+   "default_version": "1.14.1",
+   "updated_at": "2026-11-02T18:53:51.122336Z"
+  },
+  {
+   "rank": 626,
+   "name": "keccak",
+   "downloads": 206793128,
+   "recent_downloads": 60722543,
+   "default_version": "0.2.2",
+   "updated_at": "2026-08-21T12:55:13.628790Z"
+  },
+  {
+   "rank": 627,
+   "name": "opentelemetry-otlp",
+   "downloads": 206764895,
+   "recent_downloads": 62128248,
+   "default_version": "0.33.1",
+   "updated_at": "2026-10-09T20:45:16.347572Z"
+  },
+  {
+   "rank": 628,
+   "name": "owo-colors",
+   "downloads": 206239072,
+   "recent_downloads": 48841960,
+   "default_version": "4.4.1",
+   "updated_at": "2026-11-27T23:33:19.350635Z"
+  },
+  {
+   "rank": 629,
+   "name": "embedded-io",
+   "downloads": 206009414,
+   "recent_downloads": 95020164,
+   "default_version": "0.7.1",
+   "updated_at": "2025-10-01T10:36:11.222774Z"
+  },
+  {
+   "rank": 630,
+   "name": "futures-intrusive",
+   "downloads": 206008260,
+   "recent_downloads": 65890854,
+   "default_version": "0.5.0",
+   "updated_at": "2022-11-04T06:14:20.712105Z"
+  },
+  {
+   "rank": 631,
+   "name": "borsh-derive",
+   "downloads": 205480498,
+   "recent_downloads": 60512599,
+   "default_version": "1.8.1",
+   "updated_at": "2026-08-26T20:58:07.118903Z"
+  },
+  {
+   "rank": 632,
+   "name": "base64-simd",
+   "downloads": 204949162,
+   "recent_downloads": 65665626,
+   "default_version": "0.8.0",
+   "updated_at": "2022-12-28T03:07:32.705641Z"
+  },
+  {
+   "rank": 633,
+   "name": "dtoa",
+   "downloads": 204763635,
+   "recent_downloads": 57509185,
+   "default_version": "1.0.11",
+   "updated_at": "2025-12-27T06:45:26.518961Z"
+  },
+  {
+   "rank": 634,
+   "name": "weezl",
+   "downloads": 204707811,
+   "recent_downloads": 75426850,
+   "default_version": "0.2.1",
+   "updated_at": "2026-05-15T22:35:10.230480Z"
+  },
+  {
+   "rank": 635,
+   "name": "sqlx-core",
+   "downloads": 204113980,
+   "recent_downloads": 65581663,
+   "default_version": "0.9.1",
+   "updated_at": "2026-11-18T01:36:36.445445Z"
+  },
+  {
+   "rank": 636,
+   "name": "bzip2",
+   "downloads": 203921966,
+   "recent_downloads": 47405688,
+   "default_version": "0.6.1",
+   "updated_at": "2025-10-16T14:18:19.210799Z"
+  },
+  {
+   "rank": 637,
+   "name": "typeid",
+   "downloads": 203677315,
+   "recent_downloads": 71491954,
+   "default_version": "1.0.3",
+   "updated_at": "2025-03-04T00:22:40.440718Z"
+  },
+  {
+   "rank": 638,
+   "name": "md5",
+   "downloads": 203456274,
+   "recent_downloads": 52749669,
+   "default_version": "0.8.1",
+   "updated_at": "2026-07-09T09:41:18.896790Z"
+  },
+  {
+   "rank": 639,
+   "name": "inotify-sys",
+   "downloads": 203431428,
+   "recent_downloads": 61165246,
+   "default_version": "0.1.8",
+   "updated_at": "2026-07-07T14:33:29.124505Z"
+  },
+  {
+   "rank": 640,
+   "name": "glam",
+   "downloads": 202919927,
+   "recent_downloads": 72022854,
+   "default_version": "0.34.3",
+   "updated_at": "2026-11-08T02:32:02.250905Z"
+  },
+  {
+   "rank": 641,
+   "name": "aws-smithy-json",
+   "downloads": 202266290,
+   "recent_downloads": 63620990,
+   "default_version": "0.65.1",
+   "updated_at": "2026-10-27T13:01:58.732106Z"
+  },
+  {
+   "rank": 642,
+   "name": "sqlx",
+   "downloads": 201330090,
+   "recent_downloads": 63267503,
+   "default_version": "0.9.1",
+   "updated_at": "2026-11-18T01:37:20.911043Z"
+  },
+  {
+   "rank": 643,
+   "name": "matches",
+   "downloads": 201177057,
+   "recent_downloads": 19455496,
+   "default_version": "0.1.10",
+   "updated_at": "2023-01-21T21:21:50.529117Z"
+  },
+  {
+   "rank": 644,
+   "name": "sqlx-macros",
+   "downloads": 201010579,
+   "recent_downloads": 63196790,
+   "default_version": "0.9.1",
+   "updated_at": "2026-11-18T01:37:14.815199Z"
+  },
+  {
+   "rank": 645,
+   "name": "ptr_meta",
+   "downloads": 200285910,
+   "recent_downloads": 43714200,
+   "default_version": "0.3.2",
+   "updated_at": "2026-08-05T11:57:40.251295Z"
+  },
+  {
+   "rank": 646,
+   "name": "ptr_meta_derive",
+   "downloads": 200258804,
+   "recent_downloads": 43696420,
+   "default_version": "0.3.2",
+   "updated_at": "2026-08-05T11:57:38.483983Z"
+  },
+  {
+   "rank": 647,
+   "name": "bytemuck_derive",
+   "downloads": 200183654,
+   "recent_downloads": 68619542,
+   "default_version": "1.12.1",
+   "updated_at": "2026-09-11T20:47:15.014342Z"
+  },
+  {
+   "rank": 648,
+   "name": "mockall",
+   "downloads": 199056489,
+   "recent_downloads": 36927319,
+   "default_version": "0.15.0",
+   "updated_at": "2026-06-28T21:00:17.198668Z"
+  },
+  {
+   "rank": 649,
+   "name": "primeorder",
+   "downloads": 198938526,
+   "recent_downloads": 80158007,
+   "default_version": "0.14.0",
+   "updated_at": "2026-07-03T00:18:00.794603Z"
+  },
+  {
+   "rank": 650,
+   "name": "mockall_derive",
+   "downloads": 198591631,
+   "recent_downloads": 36904564,
+   "default_version": "0.15.0",
+   "updated_at": "2026-06-28T21:00:11.926232Z"
+  },
+  {
+   "rank": 651,
+   "name": "opentelemetry-http",
+   "downloads": 196854567,
+   "recent_downloads": 58915331,
+   "default_version": "0.33.1",
+   "updated_at": "2026-10-09T20:45:09.039488Z"
+  },
+  {
+   "rank": 652,
+   "name": "asn1-rs-impl",
+   "downloads": 196023452,
+   "recent_downloads": 66024829,
+   "default_version": "0.3.0",
+   "updated_at": "2025-04-14T12:04:48.354846Z"
+  },
+  {
+   "rank": 653,
+   "name": "rusticata-macros",
+   "downloads": 194974351,
+   "recent_downloads": 64757857,
+   "default_version": "5.0.0",
+   "updated_at": "2025-03-17T13:13:23.909969Z"
+  },
+  {
+   "rank": 654,
+   "name": "icu_locid_transform_data",
+   "downloads": 194645308,
+   "recent_downloads": 24823249,
+   "default_version": "1.5.1",
+   "updated_at": "2025-03-26T19:48:00.772138Z"
+  },
+  {
+   "rank": 655,
+   "name": "jiff-static",
+   "downloads": 194442066,
+   "recent_downloads": 87444417,
+   "default_version": "1.0.3",
+   "updated_at": "2026-11-24T11:54:39.118792Z"
+  },
+  {
+   "rank": 656,
+   "name": "heapless",
+   "downloads": 193724987,
+   "recent_downloads": 65191232,
+   "default_version": "0.9.4",
+   "updated_at": "2026-11-18T12:54:52.983187Z"
+  },
+  {
+   "rank": 657,
+   "name": "icu_locid",
+   "downloads": 193637375,
+   "recent_downloads": 25134745,
+   "default_version": "2.0.0",
+   "updated_at": "2025-10-14T23:48:14.069275Z"
+  },
+  {
+   "rank": 658,
+   "name": "rand_distr",
+   "downloads": 193628993,
+   "recent_downloads": 44964504,
+   "default_version": "0.6.0",
+   "updated_at": "2026-02-10T13:15:01.517269Z"
+  },
+  {
+   "rank": 659,
+   "name": "icu_provider_macros",
+   "downloads": 192426202,
+   "recent_downloads": 24848556,
+   "default_version": "1.5.0",
+   "updated_at": "2024-11-23T02:04:22.406783Z"
+  },
+  {
+   "rank": 660,
+   "name": "vec_map",
+   "downloads": 192306846,
+   "recent_downloads": 19651021,
+   "default_version": "0.8.2",
+   "updated_at": "2020-05-06T13:38:10.140555Z"
+  },
+  {
+   "rank": 661,
+   "name": "bytecount",
+   "downloads": 191843395,
+   "recent_downloads": 61874370,
+   "default_version": "0.6.9",
+   "updated_at": "2025-06-03T06:59:49.131630Z"
+  },
+  {
+   "rank": 662,
+   "name": "rkyv",
+   "downloads": 191760116,
+   "recent_downloads": 42875143,
+   "default_version": "0.8.18",
+   "updated_at": "2026-08-05T12:01:41.931822Z"
+  },
+  {
+   "rank": 663,
+   "name": "rkyv_derive",
+   "downloads": 191713191,
+   "recent_downloads": 42851963,
+   "default_version": "0.8.18",
+   "updated_at": "2026-08-05T12:01:39.666655Z"
+  },
+  {
+   "rank": 664,
+   "name": "rand_hc",
+   "downloads": 190702969,
+   "recent_downloads": 21143655,
+   "default_version": "0.5.1",
+   "updated_at": "2026-11-18T14:11:25.188523Z"
+  },
+  {
+   "rank": 665,
+   "name": "gif",
+   "downloads": 190319816,
+   "recent_downloads": 64776685,
+   "default_version": "0.14.2",
+   "updated_at": "2026-04-09T19:00:07.494155Z"
+  },
+  {
+   "rank": 666,
+   "name": "shell-words",
+   "downloads": 190284316,
+   "recent_downloads": 51557104,
+   "default_version": "1.1.1",
+   "updated_at": "2025-12-10T20:48:28.942402Z"
+  },
+  {
+   "rank": 667,
+   "name": "icu_locid_transform",
+   "downloads": 190020443,
+   "recent_downloads": 24509789,
+   "default_version": "2.0.0",
+   "updated_at": "2025-10-14T23:48:39.140863Z"
+  },
+  {
+   "rank": 668,
+   "name": "async-recursion",
+   "downloads": 189829691,
+   "recent_downloads": 51064116,
+   "default_version": "1.2.0",
+   "updated_at": "2026-10-03T13:58:56.340427Z"
+  },
+  {
+   "rank": 669,
+   "name": "getopts",
+   "downloads": 189750727,
+   "recent_downloads": 42439397,
+   "default_version": "0.2.24",
+   "updated_at": "2026-10-12T04:51:52.675991Z"
+  },
+  {
+   "rank": 670,
+   "name": "const_format",
+   "downloads": 187843621,
+   "recent_downloads": 45686138,
+   "default_version": "0.2.37",
+   "updated_at": "2026-10-23T18:24:55.077008Z"
+  },
+  {
+   "rank": 671,
+   "name": "assert-json-diff",
+   "downloads": 187716714,
+   "recent_downloads": 54495392,
+   "default_version": "2.0.2",
+   "updated_at": "2022-06-29T21:40:34.607604Z"
+  },
+  {
+   "rank": 672,
+   "name": "bytes-utils",
+   "downloads": 187638169,
+   "recent_downloads": 59211383,
+   "default_version": "0.1.4",
+   "updated_at": "2023-11-17T14:26:14.682124Z"
+  },
+  {
+   "rank": 673,
+   "name": "piper",
+   "downloads": 186354357,
+   "recent_downloads": 52811537,
+   "default_version": "0.2.5",
+   "updated_at": "2026-02-28T06:00:20.764458Z"
+  },
+  {
+   "rank": 674,
+   "name": "fiat-crypto",
+   "downloads": 186323793,
+   "recent_downloads": 56251761,
+   "default_version": "0.3.0",
+   "updated_at": "2025-06-04T02:42:06.808859Z"
+  },
+  {
+   "rank": 675,
+   "name": "fallible-streaming-iterator",
+   "downloads": 186273469,
+   "recent_downloads": 73776330,
+   "default_version": "0.1.9",
+   "updated_at": "2018-05-02T20:02:49.746627Z"
+  },
+  {
+   "rank": 676,
+   "name": "headers",
+   "downloads": 186258673,
+   "recent_downloads": 35981775,
+   "default_version": "0.4.2",
+   "updated_at": "2026-09-24T17:37:52.912201Z"
+  },
+  {
+   "rank": 677,
+   "name": "serde-value",
+   "downloads": 185649215,
+   "recent_downloads": 47850975,
+   "default_version": "0.7.0",
+   "updated_at": "2020-07-17T18:20:27.889805Z"
+  },
+  {
+   "rank": 678,
+   "name": "serial_test",
+   "downloads": 185576657,
+   "recent_downloads": 41490263,
+   "default_version": "4.0.1",
+   "updated_at": "2026-07-25T20:27:56.054089Z"
+  },
+  {
+   "rank": 679,
+   "name": "rend",
+   "downloads": 185336247,
+   "recent_downloads": 42389824,
+   "default_version": "0.5.4",
+   "updated_at": "2026-07-02T19:29:05.044252Z"
+  },
+  {
+   "rank": 680,
+   "name": "rust_decimal",
+   "downloads": 184648894,
+   "recent_downloads": 47610178,
+   "default_version": "1.43.0",
+   "updated_at": "2026-09-02T00:43:11.457502Z"
+  },
+  {
+   "rank": 681,
+   "name": "lz4_flex",
+   "downloads": 184345447,
+   "recent_downloads": 54822304,
+   "default_version": "0.14.2",
+   "updated_at": "2026-11-15T09:07:32.797714Z"
+  },
+  {
+   "rank": 682,
+   "name": "dirs-next",
+   "downloads": 184313959,
+   "recent_downloads": 21869048,
+   "default_version": "2.0.0",
+   "updated_at": "2020-10-22T03:34:04.786339Z"
+  },
+  {
+   "rank": 683,
+   "name": "serial_test_derive",
+   "downloads": 183900058,
+   "recent_downloads": 41413845,
+   "default_version": "4.0.1",
+   "updated_at": "2026-07-25T20:27:31.729767Z"
+  },
+  {
+   "rank": 684,
+   "name": "id-arena",
+   "downloads": 183733473,
+   "recent_downloads": 61583266,
+   "default_version": "2.3.0",
+   "updated_at": "2026-01-14T21:40:46.477126Z"
+  },
+  {
+   "rank": 685,
+   "name": "aws-smithy-types",
+   "downloads": 183464946,
+   "recent_downloads": 58365153,
+   "default_version": "1.9.5",
+   "updated_at": "2026-11-23T17:29:27.407986Z"
+  },
+  {
+   "rank": 686,
+   "name": "term",
+   "downloads": 183290990,
+   "recent_downloads": 27299203,
+   "default_version": "1.2.1",
+   "updated_at": "2025-12-06T16:40:14.525516Z"
+  },
+  {
+   "rank": 687,
+   "name": "headers-core",
+   "downloads": 182884796,
+   "recent_downloads": 35467274,
+   "default_version": "0.3.0",
+   "updated_at": "2023-11-24T19:13:05.687876Z"
+  },
+  {
+   "rank": 688,
+   "name": "quanta",
+   "downloads": 182686471,
+   "recent_downloads": 41728184,
+   "default_version": "0.13.0",
+   "updated_at": "2026-09-27T15:26:48.966064Z"
+  },
+  {
+   "rank": 689,
+   "name": "wit-parser",
+   "downloads": 182311141,
+   "recent_downloads": 65006857,
+   "default_version": "0.263.0",
+   "updated_at": "2026-10-30T20:31:36.918727Z"
+  },
+  {
+   "rank": 690,
+   "name": "lexical-core",
+   "downloads": 181795915,
+   "recent_downloads": 36446486,
+   "default_version": "1.0.6",
+   "updated_at": "2025-09-21T03:35:41.665207Z"
+  },
+  {
+   "rank": 691,
+   "name": "deadpool",
+   "downloads": 181675150,
+   "recent_downloads": 57725085,
+   "default_version": "0.13.1",
+   "updated_at": "2026-08-26T15:11:01.473315Z"
+  },
+  {
+   "rank": 692,
+   "name": "proc-macro-error-attr2",
+   "downloads": 181625076,
+   "recent_downloads": 37569256,
+   "default_version": "2.0.0",
+   "updated_at": "2024-09-05T11:14:52.301350Z"
+  },
+  {
+   "rank": 693,
+   "name": "proc-macro-error2",
+   "downloads": 181568275,
+   "recent_downloads": 37563443,
+   "default_version": "2.0.1",
+   "updated_at": "2024-09-06T20:04:43.796942Z"
+  },
+  {
+   "rank": 694,
+   "name": "proc-macro-hack",
+   "downloads": 181302753,
+   "recent_downloads": 20883350,
+   "default_version": "0.5.20+deprecated",
+   "updated_at": "2022-12-19T18:23:34.874100Z"
+  },
+  {
+   "rank": 695,
+   "name": "aws-sigv4",
+   "downloads": 181040453,
+   "recent_downloads": 57467763,
+   "default_version": "1.6.6",
+   "updated_at": "2026-11-17T20:09:15.182728Z"
+  },
+  {
+   "rank": 696,
+   "name": "const_format_proc_macros",
+   "downloads": 180603380,
+   "recent_downloads": 44082909,
+   "default_version": "0.2.37",
+   "updated_at": "2026-10-23T18:24:44.328084Z"
+  },
+  {
+   "rank": 697,
+   "name": "seahash",
+   "downloads": 180599310,
+   "recent_downloads": 38049714,
+   "default_version": "4.1.0",
+   "updated_at": "2021-01-16T05:41:31.670788Z"
+  },
+  {
+   "rank": 698,
+   "name": "aws-smithy-async",
+   "downloads": 180423990,
+   "recent_downloads": 57433457,
+   "default_version": "1.3.1",
+   "updated_at": "2026-10-19T19:35:12.432619Z"
+  },
+  {
+   "rank": 699,
+   "name": "bzip2-sys",
+   "downloads": 180269181,
+   "recent_downloads": 29508863,
+   "default_version": "0.1.13+1.0.8",
+   "updated_at": "2025-02-28T13:56:25.581313Z"
+  },
+  {
+   "rank": 700,
+   "name": "xmlparser",
+   "downloads": 180233954,
+   "recent_downloads": 56438536,
+   "default_version": "0.13.6",
+   "updated_at": "2023-09-30T15:21:25.478529Z"
+  },
+  {
+   "rank": 701,
+   "name": "zune-jpeg",
+   "downloads": 179160376,
+   "recent_downloads": 78253106,
+   "default_version": "0.5.15",
+   "updated_at": "2026-10-19T21:31:24.620749Z"
+  },
+  {
+   "rank": 702,
+   "name": "codespan-reporting",
+   "downloads": 178098120,
+   "recent_downloads": 43514276,
+   "default_version": "0.13.1",
+   "updated_at": "2025-10-22T11:47:14.098594Z"
+  },
+  {
+   "rank": 703,
+   "name": "matrixmultiply",
+   "downloads": 177820242,
+   "recent_downloads": 43513143,
+   "default_version": "0.3.11",
+   "updated_at": "2026-07-14T18:10:37.161378Z"
+  },
+  {
+   "rank": 704,
+   "name": "bytecheck",
+   "downloads": 177546000,
+   "recent_downloads": 39525424,
+   "default_version": "0.8.3",
+   "updated_at": "2026-08-05T11:58:05.990696Z"
+  },
+  {
+   "rank": 705,
+   "name": "bytecheck_derive",
+   "downloads": 177542048,
+   "recent_downloads": 39523924,
+   "default_version": "0.8.3",
+   "updated_at": "2026-08-05T11:58:04.258556Z"
+  },
+  {
+   "rank": 706,
+   "name": "sqlx-macros-core",
+   "downloads": 177491835,
+   "recent_downloads": 62437347,
+   "default_version": "0.9.1",
+   "updated_at": "2026-11-18T01:37:08.967849Z"
+  },
+  {
+   "rank": 707,
+   "name": "zopfli",
+   "downloads": 177347998,
+   "recent_downloads": 65901542,
+   "default_version": "0.8.4",
+   "updated_at": "2026-10-11T19:45:43.831077Z"
+  },
+  {
+   "rank": 708,
+   "name": "objc2",
+   "downloads": 177134256,
+   "recent_downloads": 73430980,
+   "default_version": "0.6.5",
+   "updated_at": "2026-10-05T18:26:53.790244Z"
+  },
+  {
+   "rank": 709,
+   "name": "opentelemetry-semantic-conventions",
+   "downloads": 177044325,
+   "recent_downloads": 46474541,
+   "default_version": "0.33.1",
+   "updated_at": "2026-10-09T20:45:14.973072Z"
+  },
+  {
+   "rank": 710,
+   "name": "aws-types",
+   "downloads": 176894674,
+   "recent_downloads": 54657765,
+   "default_version": "1.7.0",
+   "updated_at": "2026-10-20T19:07:36.762042Z"
+  },
+  {
+   "rank": 711,
+   "name": "zune-core",
+   "downloads": 176693545,
+   "recent_downloads": 78739114,
+   "default_version": "0.5.3",
+   "updated_at": "2026-08-07T20:55:44.361773Z"
+  },
+  {
+   "rank": 712,
+   "name": "sha-1",
+   "downloads": 176282576,
+   "recent_downloads": 21481134,
+   "default_version": "0.10.1",
+   "updated_at": "2022-11-28T15:23:38.331317Z"
+  },
+  {
+   "rank": 713,
+   "name": "byteorder-lite",
+   "downloads": 176265783,
+   "recent_downloads": 79177384,
+   "default_version": "0.1.0",
+   "updated_at": "2024-04-07T19:09:06.481843Z"
+  },
+  {
+   "rank": 714,
+   "name": "sqlx-postgres",
+   "downloads": 175785020,
+   "recent_downloads": 61567136,
+   "default_version": "0.9.1",
+   "updated_at": "2026-11-18T01:36:53.762553Z"
+  },
+  {
+   "rank": 715,
+   "name": "color_quant",
+   "downloads": 174474299,
+   "recent_downloads": 56500138,
+   "default_version": "2.0.0",
+   "updated_at": "2026-05-09T21:31:46.943812Z"
+  },
+  {
+   "rank": 716,
+   "name": "portable-atomic-util",
+   "downloads": 174423687,
+   "recent_downloads": 78530210,
+   "default_version": "0.2.8",
+   "updated_at": "2026-09-04T14:36:47.702530Z"
+  },
+  {
+   "rank": 717,
+   "name": "fragile",
+   "downloads": 174310865,
+   "recent_downloads": 30394935,
+   "default_version": "3.0.0",
+   "updated_at": "2026-09-04T22:54:23.273345Z"
+  },
+  {
+   "rank": 718,
+   "name": "aws-smithy-xml",
+   "downloads": 174132530,
+   "recent_downloads": 55603141,
+   "default_version": "0.64.1",
+   "updated_at": "2026-10-27T13:02:01.997415Z"
+  },
+  {
+   "rank": 719,
+   "name": "xml-rs",
+   "downloads": 173902663,
+   "recent_downloads": 34598048,
+   "default_version": "1.0.0",
+   "updated_at": "2026-08-06T16:08:01.866097Z"
+  },
+  {
+   "rank": 720,
+   "name": "cmov",
+   "downloads": 173660953,
+   "recent_downloads": 113507245,
+   "default_version": "0.5.4",
+   "updated_at": "2026-05-28T19:07:33.005301Z"
+  },
+  {
+   "rank": 721,
+   "name": "windows-registry",
+   "downloads": 173184867,
+   "recent_downloads": 53933444,
+   "default_version": "0.100.0",
+   "updated_at": "2026-09-03T16:43:10.320902Z"
+  },
+  {
+   "rank": 722,
+   "name": "ctutils",
+   "downloads": 172527947,
+   "recent_downloads": 115740173,
+   "default_version": "0.4.8",
+   "updated_at": "2026-11-02T20:07:29.778900Z"
+  },
+  {
+   "rank": 723,
+   "name": "prometheus",
+   "downloads": 171939183,
+   "recent_downloads": 32319700,
+   "default_version": "0.14.0",
+   "updated_at": "2025-03-27T08:38:33.984372Z"
+  },
+  {
+   "rank": 724,
+   "name": "aws-credential-types",
+   "downloads": 171893502,
+   "recent_downloads": 56932791,
+   "default_version": "1.3.1",
+   "updated_at": "2026-10-20T19:06:27.104831Z"
+  },
+  {
+   "rank": 725,
+   "name": "moka",
+   "downloads": 171785492,
+   "recent_downloads": 54220366,
+   "default_version": "0.12.16",
+   "updated_at": "2026-08-09T23:29:26.591998Z"
+  },
+  {
+   "rank": 726,
+   "name": "debugid",
+   "downloads": 171746603,
+   "recent_downloads": 40351905,
+   "default_version": "0.8.0",
+   "updated_at": "2022-04-26T11:03:07.242788Z"
+  },
+  {
+   "rank": 727,
+   "name": "rmp",
+   "downloads": 171435779,
+   "recent_downloads": 38070277,
+   "default_version": "0.8.15",
+   "updated_at": "2025-12-23T23:54:26.994567Z"
+  },
+  {
+   "rank": 728,
+   "name": "fxhash",
+   "downloads": 170901447,
+   "recent_downloads": 30226525,
+   "default_version": "0.2.1",
+   "updated_at": "2017-07-29T19:02:18.664479Z"
+  },
+  {
+   "rank": 729,
+   "name": "inventory",
+   "downloads": 170751227,
+   "recent_downloads": 50324663,
+   "default_version": "0.3.25",
+   "updated_at": "2026-10-07T22:08:06.210492Z"
+  },
+  {
+   "rank": 730,
+   "name": "rand_xoshiro",
+   "downloads": 170516034,
+   "recent_downloads": 51744933,
+   "default_version": "0.8.2",
+   "updated_at": "2026-11-18T14:23:31.478602Z"
+  },
+  {
+   "rank": 731,
+   "name": "sqlx-sqlite",
+   "downloads": 170415791,
+   "recent_downloads": 59487694,
+   "default_version": "0.9.1",
+   "updated_at": "2026-11-18T01:37:00.220622Z"
+  },
+  {
+   "rank": 732,
+   "name": "async-process",
+   "downloads": 169328770,
+   "recent_downloads": 47612118,
+   "default_version": "2.5.0",
+   "updated_at": "2025-09-14T14:11:17.759362Z"
+  },
+  {
+   "rank": 733,
+   "name": "rusqlite",
+   "downloads": 169288644,
+   "recent_downloads": 69920114,
+   "default_version": "0.43.0",
+   "updated_at": "2026-11-15T09:44:41.862693Z"
+  },
+  {
+   "rank": 734,
+   "name": "aws-sdk-sts",
+   "downloads": 168862132,
+   "recent_downloads": 51940893,
+   "default_version": "1.129.0",
+   "updated_at": "2026-11-25T20:00:29.882793Z"
+  },
+  {
+   "rank": 735,
+   "name": "aws-smithy-runtime-api",
+   "downloads": 168712141,
+   "recent_downloads": 57932885,
+   "default_version": "1.22.1",
+   "updated_at": "2026-11-24T17:17:27.563865Z"
+  },
+  {
+   "rank": 736,
+   "name": "fs-err",
+   "downloads": 168599229,
+   "recent_downloads": 42185541,
+   "default_version": "3.3.2",
+   "updated_at": "2026-10-04T10:37:50.746384Z"
+  },
+  {
+   "rank": 737,
+   "name": "rawpointer",
+   "downloads": 168419585,
+   "recent_downloads": 41937372,
+   "default_version": "0.2.1",
+   "updated_at": "2019-09-12T07:51:36.405018Z"
+  },
+  {
+   "rank": 738,
+   "name": "tagptr",
+   "downloads": 168001652,
+   "recent_downloads": 52911631,
+   "default_version": "0.2.0",
+   "updated_at": "2021-08-13T09:10:42.049617Z"
+  },
+  {
+   "rank": 739,
+   "name": "downcast",
+   "downloads": 167965747,
+   "recent_downloads": 29016468,
+   "default_version": "0.11.0",
+   "updated_at": "2021-11-09T09:57:28.963027Z"
+  },
+  {
+   "rank": 740,
+   "name": "number_prefix",
+   "downloads": 167964108,
+   "recent_downloads": 23460617,
+   "default_version": "0.4.0",
+   "updated_at": "2020-04-07T01:48:04.585296Z"
+  },
+  {
+   "rank": 741,
+   "name": "sqlx-mysql",
+   "downloads": 167731779,
+   "recent_downloads": 57354039,
+   "default_version": "0.9.1",
+   "updated_at": "2026-11-18T01:36:46.783372Z"
+  },
+  {
+   "rank": 742,
+   "name": "tiff",
+   "downloads": 167463242,
+   "recent_downloads": 56446168,
+   "default_version": "0.11.3",
+   "updated_at": "2026-02-10T04:18:15.326938Z"
+  },
+  {
+   "rank": 743,
+   "name": "psm",
+   "downloads": 167361614,
+   "recent_downloads": 53359258,
+   "default_version": "0.1.32",
+   "updated_at": "2026-11-11T14:07:29.364053Z"
+  },
+  {
+   "rank": 744,
+   "name": "crossbeam",
+   "downloads": 167002104,
+   "recent_downloads": 33664535,
+   "default_version": "0.8.5",
+   "updated_at": "2026-09-05T17:47:37.499898Z"
+  },
+  {
+   "rank": 745,
+   "name": "aws-config",
+   "downloads": 166964825,
+   "recent_downloads": 51224297,
+   "default_version": "1.13.4",
+   "updated_at": "2026-11-25T20:01:04.477904Z"
+  },
+  {
+   "rank": 746,
+   "name": "gethostname",
+   "downloads": 166188159,
+   "recent_downloads": 54837328,
+   "default_version": "1.1.0",
+   "updated_at": "2025-10-14T21:50:44.962698Z"
+  },
+  {
+   "rank": 747,
+   "name": "markup5ever",
+   "downloads": 166104327,
+   "recent_downloads": 66594233,
+   "default_version": "0.40.0",
+   "updated_at": "2026-09-11T14:32:52.685100Z"
+  },
+  {
+   "rank": 748,
+   "name": "password-hash",
+   "downloads": 165814289,
+   "recent_downloads": 52290683,
+   "default_version": "0.6.1",
+   "updated_at": "2026-04-08T01:00:26.839021Z"
+  },
+  {
+   "rank": 749,
+   "name": "smol_str",
+   "downloads": 165048958,
+   "recent_downloads": 55249230,
+   "default_version": "0.3.7",
+   "updated_at": "2026-10-20T14:31:51.921893Z"
+  },
+  {
+   "rank": 750,
+   "name": "leb128fmt",
+   "downloads": 164992884,
+   "recent_downloads": 62921463,
+   "default_version": "0.1.0",
+   "updated_at": "2023-10-02T21:31:24.075885Z"
+  },
+  {
+   "rank": 751,
+   "name": "html5ever",
+   "downloads": 164677216,
+   "recent_downloads": 66064738,
+   "default_version": "0.40.1",
+   "updated_at": "2026-09-14T22:43:12.364843Z"
+  },
+  {
+   "rank": 752,
+   "name": "aws-smithy-runtime",
+   "downloads": 164439295,
+   "recent_downloads": 54899866,
+   "default_version": "1.16.4",
+   "updated_at": "2026-11-16T23:54:02.962828Z"
+  },
+  {
+   "rank": 753,
+   "name": "deadpool-runtime",
+   "downloads": 164334988,
+   "recent_downloads": 55045909,
+   "default_version": "0.3.1",
+   "updated_at": "2026-02-03T12:32:30.795538Z"
+  },
+  {
+   "rank": 754,
+   "name": "enum-as-inner",
+   "downloads": 164163551,
+   "recent_downloads": 27952863,
+   "default_version": "0.7.0",
+   "updated_at": "2026-02-02T05:05:11.471053Z"
+  },
+  {
+   "rank": 755,
+   "name": "aws-runtime",
+   "downloads": 163326704,
+   "recent_downloads": 54461800,
+   "default_version": "1.10.4",
+   "updated_at": "2026-11-10T19:58:53.321312Z"
+  },
+  {
+   "rank": 756,
+   "name": "async-broadcast",
+   "downloads": 163087098,
+   "recent_downloads": 56476694,
+   "default_version": "0.7.2",
+   "updated_at": "2024-12-23T21:10:23.927278Z"
+  },
+  {
+   "rank": 757,
+   "name": "aws-smithy-query",
+   "downloads": 162959821,
+   "recent_downloads": 51515482,
+   "default_version": "0.64.0",
+   "updated_at": "2026-10-19T19:40:12.509006Z"
+  },
+  {
+   "rank": 758,
+   "name": "tracing-futures",
+   "downloads": 162698887,
+   "recent_downloads": 25716705,
+   "default_version": "0.2.5",
+   "updated_at": "2021-02-16T21:17:03.683426Z"
+  },
+  {
+   "rank": 759,
+   "name": "tonic-prost",
+   "downloads": 161766851,
+   "recent_downloads": 72880010,
+   "default_version": "0.14.9",
+   "updated_at": "2026-10-29T17:37:55.097535Z"
+  },
+  {
+   "rank": 760,
+   "name": "difflib",
+   "downloads": 161606527,
+   "recent_downloads": 28427601,
+   "default_version": "0.4.0",
+   "updated_at": "2018-07-22T12:47:54.378558Z"
+  },
+  {
+   "rank": 761,
+   "name": "yasna",
+   "downloads": 161504691,
+   "recent_downloads": 66038362,
+   "default_version": "0.6.0",
+   "updated_at": "2026-03-14T04:29:57.441431Z"
+  },
+  {
+   "rank": 762,
+   "name": "rcgen",
+   "downloads": 161139178,
+   "recent_downloads": 67654482,
+   "default_version": "0.14.10",
+   "updated_at": "2026-08-28T21:30:01.600392Z"
+  },
+  {
+   "rank": 763,
+   "name": "webpki-root-certs",
+   "downloads": 159666071,
+   "recent_downloads": 76250938,
+   "default_version": "1.0.12",
+   "updated_at": "2026-11-10T21:09:05.937402Z"
+  },
+  {
+   "rank": 764,
+   "name": "rmp-serde",
+   "downloads": 159499821,
+   "recent_downloads": 34669523,
+   "default_version": "1.3.1",
+   "updated_at": "2025-12-23T23:54:42.671970Z"
+  },
+  {
+   "rank": 765,
+   "name": "lexical-util",
+   "downloads": 158916693,
+   "recent_downloads": 38839871,
+   "default_version": "1.0.7",
+   "updated_at": "2025-09-21T03:34:19.801133Z"
+  },
+  {
+   "rank": 766,
+   "name": "string_cache_codegen",
+   "downloads": 158899854,
+   "recent_downloads": 60963638,
+   "default_version": "0.11.2",
+   "updated_at": "2026-09-14T16:33:40.622431Z"
+  },
+  {
+   "rank": 767,
+   "name": "lexical-parse-float",
+   "downloads": 158831419,
+   "recent_downloads": 38822300,
+   "default_version": "1.0.6",
+   "updated_at": "2025-09-21T03:35:27.221493Z"
+  },
+  {
+   "rank": 768,
+   "name": "lexical-parse-integer",
+   "downloads": 158769194,
+   "recent_downloads": 38752135,
+   "default_version": "1.0.6",
+   "updated_at": "2025-09-21T03:34:50.189836Z"
+  },
+  {
+   "rank": 769,
+   "name": "tracing-appender",
+   "downloads": 158198204,
+   "recent_downloads": 51215419,
+   "default_version": "0.2.5",
+   "updated_at": "2026-04-17T13:23:16.002139Z"
+  },
+  {
+   "rank": 770,
+   "name": "cbc",
+   "downloads": 158167405,
+   "recent_downloads": 65811605,
+   "default_version": "0.2.1",
+   "updated_at": "2026-05-20T12:23:22.500181Z"
+  },
+  {
+   "rank": 771,
+   "name": "rstest",
+   "downloads": 157965174,
+   "recent_downloads": 43380008,
+   "default_version": "0.29.0",
+   "updated_at": "2026-11-22T14:46:27.298182Z"
+  },
+  {
+   "rank": 772,
+   "name": "maplit",
+   "downloads": 157739743,
+   "recent_downloads": 28843732,
+   "default_version": "1.0.2",
+   "updated_at": "2019-08-24T17:23:26.045525Z"
+  },
+  {
+   "rank": 773,
+   "name": "wasm-metadata",
+   "downloads": 157212006,
+   "recent_downloads": 57940397,
+   "default_version": "0.263.0",
+   "updated_at": "2026-10-30T20:31:38.708792Z"
+  },
+  {
+   "rank": 774,
+   "name": "rgb",
+   "downloads": 156999433,
+   "recent_downloads": 45117036,
+   "default_version": "0.8.53",
+   "updated_at": "2026-02-25T18:28:51.603642Z"
+  },
+  {
+   "rank": 775,
+   "name": "block2",
+   "downloads": 156942570,
+   "recent_downloads": 65707570,
+   "default_version": "0.6.2",
+   "updated_at": "2025-10-04T16:00:20.987008Z"
+  },
+  {
+   "rank": 776,
+   "name": "wit-component",
+   "downloads": 156890511,
+   "recent_downloads": 57916027,
+   "default_version": "0.263.0",
+   "updated_at": "2026-10-30T20:31:40.694547Z"
+  },
+  {
+   "rank": 777,
+   "name": "signal-hook-mio",
+   "downloads": 155725828,
+   "recent_downloads": 49197170,
+   "default_version": "0.3.0",
+   "updated_at": "2026-01-01T13:30:03.607638Z"
+  },
+  {
+   "rank": 778,
+   "name": "ndarray",
+   "downloads": 154526645,
+   "recent_downloads": 39250442,
+   "default_version": "0.17.2",
+   "updated_at": "2026-01-10T23:19:18.256265Z"
+  },
+  {
+   "rank": 779,
+   "name": "infer",
+   "downloads": 154282082,
+   "recent_downloads": 40011253,
+   "default_version": "0.22.0",
+   "updated_at": "2026-07-15T15:05:03.081761Z"
+  },
+  {
+   "rank": 780,
+   "name": "bigdecimal",
+   "downloads": 154260344,
+   "recent_downloads": 42154844,
+   "default_version": "0.4.11",
+   "updated_at": "2026-09-28T07:03:20.743936Z"
+  },
+  {
+   "rank": 781,
+   "name": "xxhash-rust",
+   "downloads": 154112120,
+   "recent_downloads": 57557403,
+   "default_version": "0.8.21",
+   "updated_at": "2026-11-15T13:38:51.385871Z"
+  },
+  {
+   "rank": 782,
+   "name": "waker-fn",
+   "downloads": 154062842,
+   "recent_downloads": 18894109,
+   "default_version": "1.2.0",
+   "updated_at": "2024-05-13T00:24:30.171231Z"
+  },
+  {
+   "rank": 783,
+   "name": "enumflags2",
+   "downloads": 153776732,
+   "recent_downloads": 51205512,
+   "default_version": "0.7.12",
+   "updated_at": "2025-06-09T22:16:25.147642Z"
+  },
+  {
+   "rank": 784,
+   "name": "windows-future",
+   "downloads": 153760445,
+   "recent_downloads": 70373483,
+   "default_version": "0.100.0",
+   "updated_at": "2026-09-03T16:44:03.555455Z"
+  },
+  {
+   "rank": 785,
+   "name": "enumflags2_derive",
+   "downloads": 153725953,
+   "recent_downloads": 51159566,
+   "default_version": "0.7.12",
+   "updated_at": "2025-06-09T22:15:13.358677Z"
+  },
+  {
+   "rank": 786,
+   "name": "crypto-mac",
+   "downloads": 153556071,
+   "recent_downloads": 16449090,
+   "default_version": "0.11.1",
+   "updated_at": "2021-07-20T13:10:34.870407Z"
+  },
+  {
+   "rank": 787,
+   "name": "windows-numerics",
+   "downloads": 152859342,
+   "recent_downloads": 70129407,
+   "default_version": "0.100.0",
+   "updated_at": "2026-09-03T16:44:16.620261Z"
+  },
+  {
+   "rank": 788,
+   "name": "windows-collections",
+   "downloads": 152849729,
+   "recent_downloads": 70130971,
+   "default_version": "0.100.0",
+   "updated_at": "2026-09-03T16:43:47.705066Z"
+  },
+  {
+   "rank": 789,
+   "name": "doc-comment",
+   "downloads": 152471435,
+   "recent_downloads": 19107591,
+   "default_version": "0.3.4",
+   "updated_at": "2025-10-24T10:01:18.978216Z"
+  },
+  {
+   "rank": 790,
+   "name": "threadpool",
+   "downloads": 152413757,
+   "recent_downloads": 28335924,
+   "default_version": "1.8.1",
+   "updated_at": "2020-05-11T15:44:07.541079Z"
+  },
+  {
+   "rank": 791,
+   "name": "cesu8",
+   "downloads": 152212294,
+   "recent_downloads": 35948474,
+   "default_version": "1.1.0",
+   "updated_at": "2016-05-15T12:20:41.086989Z"
+  },
+  {
+   "rank": 792,
+   "name": "axum-macros",
+   "downloads": 151994646,
+   "recent_downloads": 38437836,
+   "default_version": "0.5.1",
+   "updated_at": "2026-04-14T07:55:01.145948Z"
+  },
+  {
+   "rank": 793,
+   "name": "etcetera",
+   "downloads": 151681556,
+   "recent_downloads": 51264036,
+   "default_version": "0.11.0",
+   "updated_at": "2025-10-28T13:28:11.765603Z"
+  },
+  {
+   "rank": 794,
+   "name": "pastey",
+   "downloads": 150344494,
+   "recent_downloads": 86311827,
+   "default_version": "0.2.3",
+   "updated_at": "2026-05-20T05:43:36.527579Z"
+  },
+  {
+   "rank": 795,
+   "name": "compression-codecs",
+   "downloads": 150316618,
+   "recent_downloads": 69816835,
+   "default_version": "0.4.49",
+   "updated_at": "2026-11-24T16:57:48.920194Z"
+  },
+  {
+   "rank": 796,
+   "name": "rust-ini",
+   "downloads": 150109679,
+   "recent_downloads": 29544384,
+   "default_version": "0.21.3",
+   "updated_at": "2025-08-30T17:27:36.967500Z"
+  },
+  {
+   "rank": 797,
+   "name": "rstest_macros",
+   "downloads": 150063104,
+   "recent_downloads": 42050934,
+   "default_version": "0.29.0",
+   "updated_at": "2026-11-22T14:46:13.108675Z"
+  },
+  {
+   "rank": 798,
+   "name": "stacker",
+   "downloads": 149059670,
+   "recent_downloads": 50919235,
+   "default_version": "0.1.25",
+   "updated_at": "2026-11-11T14:07:31.358980Z"
+  },
+  {
+   "rank": 799,
+   "name": "seq-macro",
+   "downloads": 148797733,
+   "recent_downloads": 45261700,
+   "default_version": "0.3.6",
+   "updated_at": "2025-03-04T00:15:39.018851Z"
+  },
+  {
+   "rank": 800,
+   "name": "ureq-proto",
+   "downloads": 148508120,
+   "recent_downloads": 68455594,
+   "default_version": "0.7.1",
+   "updated_at": "2026-11-02T17:48:40.385271Z"
+  },
+  {
+   "rank": 801,
+   "name": "compression-core",
+   "downloads": 148482516,
+   "recent_downloads": 69110792,
+   "default_version": "0.4.34",
+   "updated_at": "2026-10-17T04:48:30.955274Z"
+  },
+  {
+   "rank": 802,
+   "name": "http-range-header",
+   "downloads": 148278143,
+   "recent_downloads": 35638380,
+   "default_version": "1.1.0",
+   "updated_at": "2026-11-12T02:39:43.654783Z"
+  },
+  {
+   "rank": 803,
+   "name": "clap_complete",
+   "downloads": 148236481,
+   "recent_downloads": 40452370,
+   "default_version": "4.6.12",
+   "updated_at": "2026-11-16T23:54:41.497407Z"
+  },
+  {
+   "rank": 804,
+   "name": "ttf-parser",
+   "downloads": 148056056,
+   "recent_downloads": 47597245,
+   "default_version": "0.25.1",
+   "updated_at": "2024-11-29T19:59:37.395141Z"
+  },
+  {
+   "rank": 805,
+   "name": "indenter",
+   "downloads": 148023706,
+   "recent_downloads": 30360376,
+   "default_version": "0.3.4",
+   "updated_at": "2025-08-06T20:29:35.416164Z"
+  },
+  {
+   "rank": 806,
+   "name": "ctrlc",
+   "downloads": 147871500,
+   "recent_downloads": 27984282,
+   "default_version": "3.5.3",
+   "updated_at": "2026-11-18T08:24:15.264612Z"
+  },
+  {
+   "rank": 807,
+   "name": "windows-threading",
+   "downloads": 147558510,
+   "recent_downloads": 69257129,
+   "default_version": "0.100.0",
+   "updated_at": "2026-09-03T16:41:59.294207Z"
+  },
+  {
+   "rank": 808,
+   "name": "resolv-conf",
+   "downloads": 146947789,
+   "recent_downloads": 33748389,
+   "default_version": "0.7.6",
+   "updated_at": "2025-11-18T08:33:47.255263Z"
+  },
+  {
+   "rank": 809,
+   "name": "wit-bindgen-core",
+   "downloads": 146873925,
+   "recent_downloads": 52502098,
+   "default_version": "0.63.0",
+   "updated_at": "2026-10-14T18:03:35.719181Z"
+  },
+  {
+   "rank": 810,
+   "name": "objc2-encode",
+   "downloads": 146766614,
+   "recent_downloads": 59022862,
+   "default_version": "4.1.0",
+   "updated_at": "2025-01-22T23:40:12.051433Z"
+  },
+  {
+   "rank": 811,
+   "name": "tendril",
+   "downloads": 146189621,
+   "recent_downloads": 59247826,
+   "default_version": "0.5.1",
+   "updated_at": "2026-07-06T14:29:34.019165Z"
+  },
+  {
+   "rank": 812,
+   "name": "wit-bindgen-rust",
+   "downloads": 146082331,
+   "recent_downloads": 52342675,
+   "default_version": "0.63.0",
+   "updated_at": "2026-10-14T18:03:42.274981Z"
+  },
+  {
+   "rank": 813,
+   "name": "raw-window-handle",
+   "downloads": 145863239,
+   "recent_downloads": 50541101,
+   "default_version": "0.6.2",
+   "updated_at": "2024-05-17T19:41:38.796080Z"
+  },
+  {
+   "rank": 814,
+   "name": "snap",
+   "downloads": 145846458,
+   "recent_downloads": 34579477,
+   "default_version": "1.1.2",
+   "updated_at": "2026-07-15T11:40:42.657953Z"
+  },
+  {
+   "rank": 815,
+   "name": "moxcms",
+   "downloads": 145789475,
+   "recent_downloads": 76827797,
+   "default_version": "0.9.2",
+   "updated_at": "2026-11-07T08:08:55.861388Z"
+  },
+  {
+   "rank": 816,
+   "name": "poly1305",
+   "downloads": 145588853,
+   "recent_downloads": 55431652,
+   "default_version": "0.9.1",
+   "updated_at": "2026-07-08T16:33:33.076148Z"
+  },
+  {
+   "rank": 817,
+   "name": "wit-bindgen-rust-macro",
+   "downloads": 144721823,
+   "recent_downloads": 51936872,
+   "default_version": "0.63.0",
+   "updated_at": "2026-10-14T18:03:55.277332Z"
+  },
+  {
+   "rank": 818,
+   "name": "multer",
+   "downloads": 143826583,
+   "recent_downloads": 37960311,
+   "default_version": "3.1.0",
+   "updated_at": "2026-11-24T11:43:45.820522Z"
+  },
+  {
+   "rank": 819,
+   "name": "slotmap",
+   "downloads": 143499967,
+   "recent_downloads": 44772355,
+   "default_version": "1.1.1",
+   "updated_at": "2025-12-06T12:30:22.308199Z"
+  },
+  {
+   "rank": 820,
+   "name": "derive_arbitrary",
+   "downloads": 142661385,
+   "recent_downloads": 32584055,
+   "default_version": "1.5.0",
+   "updated_at": "2026-10-06T23:00:50.933345Z"
+  },
+  {
+   "rank": 821,
+   "name": "critical-section",
+   "downloads": 142412105,
+   "recent_downloads": 56460456,
+   "default_version": "1.2.0",
+   "updated_at": "2026-06-09T18:20:52.842600Z"
+  },
+  {
+   "rank": 822,
+   "name": "json-patch",
+   "downloads": 142101500,
+   "recent_downloads": 43670008,
+   "default_version": "5.0.0",
+   "updated_at": "2026-11-04T16:20:23.203425Z"
+  },
+  {
+   "rank": 823,
+   "name": "peeking_take_while",
+   "downloads": 141686208,
+   "recent_downloads": 13145558,
+   "default_version": "1.0.0",
+   "updated_at": "2021-09-03T17:58:50.443671Z"
+  },
+  {
+   "rank": 824,
+   "name": "webpki",
+   "downloads": 141624921,
+   "recent_downloads": 9764014,
+   "default_version": "0.22.4",
+   "updated_at": "2023-10-09T00:31:09.299041Z"
+  },
+  {
+   "rank": 825,
+   "name": "pxfm",
+   "downloads": 141546154,
+   "recent_downloads": 76124333,
+   "default_version": "0.1.30",
+   "updated_at": "2026-07-06T06:43:55.517978Z"
+  },
+  {
+   "rank": 826,
+   "name": "plain",
+   "downloads": 141436077,
+   "recent_downloads": 46477682,
+   "default_version": "0.2.3",
+   "updated_at": "2017-11-24T15:28:33.966750Z"
+  },
+  {
+   "rank": 827,
+   "name": "tokio-io-timeout",
+   "downloads": 141047473,
+   "recent_downloads": 14040460,
+   "default_version": "1.2.1",
+   "updated_at": "2025-07-20T00:47:43.200104Z"
+  },
+  {
+   "rank": 828,
+   "name": "aws-sdk-sso",
+   "downloads": 140557648,
+   "recent_downloads": 35342001,
+   "default_version": "1.123.0",
+   "updated_at": "2026-11-25T20:00:20.290261Z"
+  },
+  {
+   "rank": 829,
+   "name": "educe",
+   "downloads": 140360183,
+   "recent_downloads": 37415239,
+   "default_version": "0.8.2",
+   "updated_at": "2026-11-08T03:11:29.789529Z"
+  },
+  {
+   "rank": 830,
+   "name": "android-tzdata",
+   "downloads": 140181309,
+   "recent_downloads": 9408774,
+   "default_version": "0.1.1",
+   "updated_at": "2023-03-05T09:25:18.541477Z"
+  },
+  {
+   "rank": 831,
+   "name": "objc2-foundation",
+   "downloads": 140080645,
+   "recent_downloads": 63439119,
+   "default_version": "0.3.2",
+   "updated_at": "2025-10-04T15:47:21.149969Z"
+  },
+  {
+   "rank": 832,
+   "name": "relative-path",
+   "downloads": 140022753,
+   "recent_downloads": 37943280,
+   "default_version": "2.0.3",
+   "updated_at": "2026-10-21T15:51:29.661667Z"
+  },
+  {
+   "rank": 833,
+   "name": "objc2-core-foundation",
+   "downloads": 139774426,
+   "recent_downloads": 66814034,
+   "default_version": "0.3.2",
+   "updated_at": "2025-10-04T15:46:51.264986Z"
+  },
+  {
+   "rank": 834,
+   "name": "ntapi",
+   "downloads": 139454571,
+   "recent_downloads": 31207139,
+   "default_version": "0.4.3",
+   "updated_at": "2026-02-10T12:59:29.080382Z"
+  },
+  {
+   "rank": 835,
+   "name": "unicode-linebreak",
+   "downloads": 139174994,
+   "recent_downloads": 37276432,
+   "default_version": "0.1.5",
+   "updated_at": "2023-07-25T11:49:38.560848Z"
+  },
+  {
+   "rank": 836,
+   "name": "atomic",
+   "downloads": 139116412,
+   "recent_downloads": 40594782,
+   "default_version": "0.6.1",
+   "updated_at": "2025-06-20T07:00:18.336083Z"
+  },
+  {
+   "rank": 837,
+   "name": "lexical-write-float",
+   "downloads": 138825945,
+   "recent_downloads": 32927520,
+   "default_version": "1.0.6",
+   "updated_at": "2025-09-21T03:35:10.738070Z"
+  },
+  {
+   "rank": 838,
+   "name": "lexical-write-integer",
+   "downloads": 138739176,
+   "recent_downloads": 32916683,
+   "default_version": "1.0.6",
+   "updated_at": "2025-09-21T03:34:35.057671Z"
+  },
+  {
+   "rank": 839,
+   "name": "remove_dir_all",
+   "downloads": 138733628,
+   "recent_downloads": 11809375,
+   "default_version": "1.0.0",
+   "updated_at": "2024-11-22T13:28:04.656448Z"
+  },
+  {
+   "rank": 840,
+   "name": "enum-ordinalize",
+   "downloads": 138705954,
+   "recent_downloads": 39421523,
+   "default_version": "4.4.2",
+   "updated_at": "2026-07-29T09:23:50.431714Z"
+  },
+  {
+   "rank": 841,
+   "name": "async-signal",
+   "downloads": 138232081,
+   "recent_downloads": 45242893,
+   "default_version": "0.2.14",
+   "updated_at": "2026-04-07T11:50:26.817406Z"
+  },
+  {
+   "rank": 842,
+   "name": "eyre",
+   "downloads": 137987132,
+   "recent_downloads": 28274526,
+   "default_version": "0.6.14",
+   "updated_at": "2026-08-11T19:47:48.521837Z"
+  },
+  {
+   "rank": 843,
+   "name": "value-bag",
+   "downloads": 137828056,
+   "recent_downloads": 20329219,
+   "default_version": "1.14.1",
+   "updated_at": "2026-09-01T22:08:19.738990Z"
+  },
+  {
+   "rank": 844,
+   "name": "ascii",
+   "downloads": 137708060,
+   "recent_downloads": 30493604,
+   "default_version": "1.1.0",
+   "updated_at": "2022-09-18T13:04:12.231348Z"
+  },
+  {
+   "rank": 845,
+   "name": "insta",
+   "downloads": 137502583,
+   "recent_downloads": 43509987,
+   "default_version": "1.49.0",
+   "updated_at": "2026-10-03T01:12:59.795476Z"
+  },
+  {
+   "rank": 846,
+   "name": "redis",
+   "downloads": 137401343,
+   "recent_downloads": 39683328,
+   "default_version": "1.8.3",
+   "updated_at": "2026-11-23T11:31:35.543419Z"
+  },
+  {
+   "rank": 847,
+   "name": "void",
+   "downloads": 137059128,
+   "recent_downloads": 16232961,
+   "default_version": "1.0.2",
+   "updated_at": "2016-04-18T07:21:21.674123Z"
+  },
+  {
+   "rank": 848,
+   "name": "dlv-list",
+   "downloads": 136523770,
+   "recent_downloads": 28244431,
+   "default_version": "0.6.0",
+   "updated_at": "2024-11-17T07:31:26.465286Z"
+  },
+  {
+   "rank": 849,
+   "name": "cfg-expr",
+   "downloads": 135776253,
+   "recent_downloads": 41051452,
+   "default_version": "0.20.11",
+   "updated_at": "2026-11-13T10:28:02.545841Z"
+  },
+  {
+   "rank": 850,
+   "name": "metrics",
+   "downloads": 135475456,
+   "recent_downloads": 32508232,
+   "default_version": "0.24.6",
+   "updated_at": "2026-05-13T17:50:59.032914Z"
+  },
+  {
+   "rank": 851,
+   "name": "hdrhistogram",
+   "downloads": 135319577,
+   "recent_downloads": 26018897,
+   "default_version": "7.6.0",
+   "updated_at": "2026-07-18T17:50:04.467821Z"
+  },
+  {
+   "rank": 852,
+   "name": "Inflector",
+   "downloads": 135253262,
+   "recent_downloads": 25672986,
+   "default_version": "0.11.4",
+   "updated_at": "2019-01-20T20:55:29.171696Z"
+  },
+  {
+   "rank": 853,
+   "name": "widestring",
+   "downloads": 134783565,
+   "recent_downloads": 31936767,
+   "default_version": "1.2.1",
+   "updated_at": "2025-10-09T01:35:09.994302Z"
+  },
+  {
+   "rank": 854,
+   "name": "gloo-timers",
+   "downloads": 134682972,
+   "recent_downloads": 29879910,
+   "default_version": "0.4.1",
+   "updated_at": "2026-11-15T11:08:20.489233Z"
+  },
+  {
+   "rank": 855,
+   "name": "snafu-derive",
+   "downloads": 134577267,
+   "recent_downloads": 29057887,
+   "default_version": "0.9.2",
+   "updated_at": "2026-07-21T17:52:49.322595Z"
+  },
+  {
+   "rank": 856,
+   "name": "snafu",
+   "downloads": 134575173,
+   "recent_downloads": 29068632,
+   "default_version": "0.9.2",
+   "updated_at": "2026-07-21T17:52:51.420139Z"
+  },
+  {
+   "rank": 857,
+   "name": "ordered-multimap",
+   "downloads": 134457844,
+   "recent_downloads": 27466412,
+   "default_version": "0.7.3",
+   "updated_at": "2024-04-01T10:34:17.349186Z"
+  },
+  {
+   "rank": 858,
+   "name": "config",
+   "downloads": 134135902,
+   "recent_downloads": 24556880,
+   "default_version": "0.15.27",
+   "updated_at": "2026-09-30T00:35:54.283138Z"
+  },
+  {
+   "rank": 859,
+   "name": "ron",
+   "downloads": 134016480,
+   "recent_downloads": 25154220,
+   "default_version": "0.12.3",
+   "updated_at": "2026-10-28T08:18:43.442639Z"
+  },
+  {
+   "rank": 860,
+   "name": "nohash-hasher",
+   "downloads": 133792690,
+   "recent_downloads": 46797652,
+   "default_version": "0.2.0",
+   "updated_at": "2020-02-17T11:38:13.111407Z"
+  },
+  {
+   "rank": 861,
+   "name": "jsonschema",
+   "downloads": 132808890,
+   "recent_downloads": 47788272,
+   "default_version": "0.63.2",
+   "updated_at": "2026-11-26T09:17:49.872533Z"
+  },
+  {
+   "rank": 862,
+   "name": "flatbuffers",
+   "downloads": 132346431,
+   "recent_downloads": 35777108,
+   "default_version": "25.12.19",
+   "updated_at": "2025-12-19T23:16:16.576273Z"
+  },
+  {
+   "rank": 863,
+   "name": "defmt",
+   "downloads": 131741095,
+   "recent_downloads": 97830400,
+   "default_version": "1.2.0",
+   "updated_at": "2026-10-15T14:47:59.084397Z"
+  },
+  {
+   "rank": 864,
+   "name": "cssparser",
+   "downloads": 131206147,
+   "recent_downloads": 51186102,
+   "default_version": "0.38.0",
+   "updated_at": "2026-09-07T11:36:13.335039Z"
+  },
+  {
+   "rank": 865,
+   "name": "os_pipe",
+   "downloads": 131172162,
+   "recent_downloads": 35855472,
+   "default_version": "1.2.3",
+   "updated_at": "2025-10-11T19:15:04.313994Z"
+  },
+  {
+   "rank": 866,
+   "name": "git2",
+   "downloads": 130615329,
+   "recent_downloads": 19866695,
+   "default_version": "0.21.0",
+   "updated_at": "2026-10-06T17:41:52.379983Z"
+  },
+  {
+   "rank": 867,
+   "name": "libgit2-sys",
+   "downloads": 130274416,
+   "recent_downloads": 19908206,
+   "default_version": "0.18.8+1.9.7",
+   "updated_at": "2026-10-06T17:41:53.229676Z"
+  },
+  {
+   "rank": 868,
+   "name": "p384",
+   "downloads": 129929085,
+   "recent_downloads": 48321904,
+   "default_version": "0.14.0",
+   "updated_at": "2026-07-06T16:39:16.314110Z"
+  },
+  {
+   "rank": 869,
+   "name": "cpp_demangle",
+   "downloads": 129125466,
+   "recent_downloads": 33562410,
+   "default_version": "0.6.0",
+   "updated_at": "2026-11-15T20:35:16.652944Z"
+  },
+  {
+   "rank": 870,
+   "name": "openssl-src",
+   "downloads": 128480124,
+   "recent_downloads": 31013595,
+   "default_version": "400.0.2+4.0.3",
+   "updated_at": "2026-10-01T20:54:04.180476Z"
+  },
+  {
+   "rank": 871,
+   "name": "fraction",
+   "downloads": 128259456,
+   "recent_downloads": 46291226,
+   "default_version": "0.17.0",
+   "updated_at": "2026-08-22T19:46:13.717628Z"
+  },
+  {
+   "rank": 872,
+   "name": "arrow-schema",
+   "downloads": 127918235,
+   "recent_downloads": 37635870,
+   "default_version": "60.2.0",
+   "updated_at": "2026-11-21T16:09:11.630391Z"
+  },
+  {
+   "rank": 873,
+   "name": "arrow-buffer",
+   "downloads": 127792137,
+   "recent_downloads": 37573240,
+   "default_version": "60.2.0",
+   "updated_at": "2026-11-21T16:08:49.106215Z"
+  },
+  {
+   "rank": 874,
+   "name": "wasip3",
+   "downloads": 127762764,
+   "recent_downloads": 44359616,
+   "default_version": "0.10.0+wasi-0.3.2",
+   "updated_at": "2026-10-27T22:05:17.773859Z"
+  },
+  {
+   "rank": 875,
+   "name": "arrow-array",
+   "downloads": 127731637,
+   "recent_downloads": 37622033,
+   "default_version": "60.2.0",
+   "updated_at": "2026-11-21T16:09:21.962969Z"
+  },
+  {
+   "rank": 876,
+   "name": "aws-smithy-observability",
+   "downloads": 127516637,
+   "recent_downloads": 53921271,
+   "default_version": "0.3.1",
+   "updated_at": "2026-11-07T04:02:04.415132Z"
+  },
+  {
+   "rank": 877,
+   "name": "tikv-jemalloc-sys",
+   "downloads": 127453952,
+   "recent_downloads": 30584582,
+   "default_version": "0.7.1+5.3.1-0-g81034ce1f1373e37dc865038e1bc8eeecf559ce8",
+   "updated_at": "2026-05-25T17:24:11.567882Z"
+  },
+  {
+   "rank": 878,
+   "name": "normalize-line-endings",
+   "downloads": 127423238,
+   "recent_downloads": 21530002,
+   "default_version": "0.3.0",
+   "updated_at": "2018-12-16T15:17:15.641063Z"
+  },
+  {
+   "rank": 879,
+   "name": "ark-std",
+   "downloads": 127171328,
+   "recent_downloads": 36097983,
+   "default_version": "0.6.0",
+   "updated_at": "2026-04-26T19:08:23.453381Z"
+  },
+  {
+   "rank": 880,
+   "name": "arrow-data",
+   "downloads": 127140951,
+   "recent_downloads": 37317114,
+   "default_version": "60.2.0",
+   "updated_at": "2026-11-21T16:09:16.311214Z"
+  },
+  {
+   "rank": 881,
+   "name": "bytesize",
+   "downloads": 127125574,
+   "recent_downloads": 27220988,
+   "default_version": "2.7.0",
+   "updated_at": "2026-08-02T03:27:39.038202Z"
+  },
+  {
+   "rank": 882,
+   "name": "aws-smithy-http-client",
+   "downloads": 126853297,
+   "recent_downloads": 52667594,
+   "default_version": "1.5.3",
+   "updated_at": "2026-11-16T23:53:27.947384Z"
+  },
+  {
+   "rank": 883,
+   "name": "typed-builder",
+   "downloads": 126749706,
+   "recent_downloads": 27239935,
+   "default_version": "0.23.2",
+   "updated_at": "2025-11-19T11:12:56.673010Z"
+  },
+  {
+   "rank": 884,
+   "name": "arrow-select",
+   "downloads": 126395607,
+   "recent_downloads": 37172592,
+   "default_version": "60.2.0",
+   "updated_at": "2026-11-21T16:09:33.355370Z"
+  },
+  {
+   "rank": 885,
+   "name": "aws-smithy-eventstream",
+   "downloads": 126152327,
+   "recent_downloads": 38172218,
+   "default_version": "0.61.6",
+   "updated_at": "2026-10-21T21:08:15.689361Z"
+  },
+  {
+   "rank": 886,
+   "name": "ark-serialize",
+   "downloads": 125930776,
+   "recent_downloads": 35679935,
+   "default_version": "0.6.0",
+   "updated_at": "2026-04-26T19:41:59.025452Z"
+  },
+  {
+   "rank": 887,
+   "name": "ark-ff-asm",
+   "downloads": 125863876,
+   "recent_downloads": 35669646,
+   "default_version": "0.6.0",
+   "updated_at": "2026-04-26T19:27:41.787310Z"
+  },
+  {
+   "rank": 888,
+   "name": "ark-ff-macros",
+   "downloads": 125839956,
+   "recent_downloads": 35673368,
+   "default_version": "0.6.0",
+   "updated_at": "2026-04-26T19:27:58.117694Z"
+  },
+  {
+   "rank": 889,
+   "name": "chacha20poly1305",
+   "downloads": 125636882,
+   "recent_downloads": 47703610,
+   "default_version": "0.11.0",
+   "updated_at": "2026-08-05T13:00:37.663365Z"
+  },
+  {
+   "rank": 890,
+   "name": "unicode_categories",
+   "downloads": 125604099,
+   "recent_downloads": 25700849,
+   "default_version": "0.1.1",
+   "updated_at": "2016-10-22T17:57:09.493733Z"
+  },
+  {
+   "rank": 891,
+   "name": "ark-ff",
+   "downloads": 125599168,
+   "recent_downloads": 35697936,
+   "default_version": "0.6.0",
+   "updated_at": "2026-04-26T19:42:22.232900Z"
+  },
+  {
+   "rank": 892,
+   "name": "integer-encoding",
+   "downloads": 125091430,
+   "recent_downloads": 21587370,
+   "default_version": "4.1.0",
+   "updated_at": "2025-10-28T19:39:51.535502Z"
+  },
+  {
+   "rank": 893,
+   "name": "backon",
+   "downloads": 124707715,
+   "recent_downloads": 48510594,
+   "default_version": "1.6.0",
+   "updated_at": "2025-10-18T14:26:03.985662Z"
+  },
+  {
+   "rank": 894,
+   "name": "aws-sdk-ssooidc",
+   "downloads": 124672600,
+   "recent_downloads": 34853125,
+   "default_version": "1.125.0",
+   "updated_at": "2026-11-25T20:00:25.233136Z"
+  },
+  {
+   "rank": 895,
+   "name": "zbus",
+   "downloads": 123234463,
+   "recent_downloads": 46526599,
+   "default_version": "6.5.0",
+   "updated_at": "2026-11-20T22:32:30.156210Z"
+  },
+  {
+   "rank": 896,
+   "name": "zbus_macros",
+   "downloads": 123229269,
+   "recent_downloads": 46475994,
+   "default_version": "6.5.0",
+   "updated_at": "2026-11-20T22:32:04.829890Z"
+  },
+  {
+   "rank": 897,
+   "name": "fluent-uri",
+   "downloads": 122182037,
+   "recent_downloads": 56464582,
+   "default_version": "0.4.1",
+   "updated_at": "2025-11-04T16:55:20.820735Z"
+  },
+  {
+   "rank": 898,
+   "name": "zvariant_derive",
+   "downloads": 122165760,
+   "recent_downloads": 45159539,
+   "default_version": "5.15.1",
+   "updated_at": "2026-10-16T14:49:09.378713Z"
+  },
+  {
+   "rank": 899,
+   "name": "zvariant",
+   "downloads": 122130509,
+   "recent_downloads": 45195973,
+   "default_version": "5.15.1",
+   "updated_at": "2026-10-16T14:49:21.755597Z"
+  },
+  {
+   "rank": 900,
+   "name": "comfy-table",
+   "downloads": 121827725,
+   "recent_downloads": 26883160,
+   "default_version": "8.0.1",
+   "updated_at": "2026-09-25T15:21:37.465536Z"
+  },
+  {
+   "rank": 901,
+   "name": "arrow-cast",
+   "downloads": 121534985,
+   "recent_downloads": 33877410,
+   "default_version": "60.2.0",
+   "updated_at": "2026-11-21T16:09:46.688870Z"
+  },
+  {
+   "rank": 902,
+   "name": "cbindgen",
+   "downloads": 120926401,
+   "recent_downloads": 21412884,
+   "default_version": "0.29.4",
+   "updated_at": "2026-06-09T19:03:00.526368Z"
+  },
+  {
+   "rank": 903,
+   "name": "image-webp",
+   "downloads": 120772756,
+   "recent_downloads": 53147528,
+   "default_version": "0.2.4",
+   "updated_at": "2025-08-27T01:41:15.168634Z"
+  },
+  {
+   "rank": 904,
+   "name": "backoff",
+   "downloads": 120421670,
+   "recent_downloads": 20492135,
+   "default_version": "0.4.0",
+   "updated_at": "2021-12-14T21:16:45.606935Z"
+  },
+  {
+   "rank": 905,
+   "name": "smawk",
+   "downloads": 120124635,
+   "recent_downloads": 31441156,
+   "default_version": "0.3.3",
+   "updated_at": "2026-06-16T07:57:57.903963Z"
+  },
+  {
+   "rank": 906,
+   "name": "tikv-jemallocator",
+   "downloads": 119949100,
+   "recent_downloads": 28605724,
+   "default_version": "0.7.0",
+   "updated_at": "2026-05-25T17:14:14.038227Z"
+  },
+  {
+   "rank": 907,
+   "name": "defmt-macros",
+   "downloads": 118332621,
+   "recent_downloads": 89662725,
+   "default_version": "1.2.0",
+   "updated_at": "2026-10-15T14:45:36.471016Z"
+  },
+  {
+   "rank": 908,
+   "name": "zbus_names",
+   "downloads": 117546520,
+   "recent_downloads": 44662264,
+   "default_version": "4.3.5",
+   "updated_at": "2026-10-16T14:49:32.038590Z"
+  },
+  {
+   "rank": 909,
+   "name": "rustls-platform-verifier-android",
+   "downloads": 117182871,
+   "recent_downloads": 58299205,
+   "default_version": "0.2.0",
+   "updated_at": "2026-09-24T20:38:29.961870Z"
+  },
+  {
+   "rank": 910,
+   "name": "roxmltree",
+   "downloads": 117112507,
+   "recent_downloads": 48383262,
+   "default_version": "0.21.2",
+   "updated_at": "2026-10-24T06:49:28.599056Z"
+  },
+  {
+   "rank": 911,
+   "name": "defmt-parser",
+   "downloads": 117088950,
+   "recent_downloads": 88906903,
+   "default_version": "1.1.0",
+   "updated_at": "2026-10-15T14:45:32.962096Z"
+  },
+  {
+   "rank": 912,
+   "name": "object_store",
+   "downloads": 116825921,
+   "recent_downloads": 34395430,
+   "default_version": "0.14.2",
+   "updated_at": "2026-09-15T15:15:46.622836Z"
+  },
+  {
+   "rank": 913,
+   "name": "aws-sdk-s3",
+   "downloads": 116716086,
+   "recent_downloads": 34818340,
+   "default_version": "1.162.0",
+   "updated_at": "2026-11-25T20:32:18.506388Z"
+  },
+  {
+   "rank": 914,
+   "name": "ipnetwork",
+   "downloads": 116415060,
+   "recent_downloads": 23175785,
+   "default_version": "0.21.1",
+   "updated_at": "2025-01-07T18:56:45.259380Z"
+  },
+  {
+   "rank": 915,
+   "name": "jsonpath-rust",
+   "downloads": 115284046,
+   "recent_downloads": 28411977,
+   "default_version": "1.0.13",
+   "updated_at": "2026-11-14T10:30:48.875614Z"
+  },
+  {
+   "rank": 916,
+   "name": "notify-types",
+   "downloads": 114563733,
+   "recent_downloads": 53868538,
+   "default_version": "2.3.1",
+   "updated_at": "2026-11-15T08:47:58.772339Z"
+  },
+  {
+   "rank": 917,
+   "name": "zvariant_utils",
+   "downloads": 114523851,
+   "recent_downloads": 45931972,
+   "default_version": "4.2.0",
+   "updated_at": "2026-08-18T11:45:57.255393Z"
+  },
+  {
+   "rank": 918,
+   "name": "salsa20",
+   "downloads": 114401121,
+   "recent_downloads": 35659607,
+   "default_version": "0.11.0",
+   "updated_at": "2026-03-30T21:13:10.362825Z"
+  },
+  {
+   "rank": 919,
+   "name": "aws-smithy-checksums",
+   "downloads": 114190104,
+   "recent_downloads": 34382803,
+   "default_version": "0.65.1",
+   "updated_at": "2026-11-07T04:01:31.185818Z"
+  },
+  {
+   "rank": 920,
+   "name": "sketches-ddsketch",
+   "downloads": 114143775,
+   "recent_downloads": 32082316,
+   "default_version": "0.4.2",
+   "updated_at": "2026-10-25T14:44:57.502091Z"
+  },
+  {
+   "rank": 921,
+   "name": "wasite",
+   "downloads": 113973395,
+   "recent_downloads": 35465928,
+   "default_version": "1.0.2",
+   "updated_at": "2026-01-08T04:37:24.431809Z"
+  },
+  {
+   "rank": 922,
+   "name": "lz4-sys",
+   "downloads": 113937584,
+   "recent_downloads": 21898493,
+   "default_version": "1.11.1+lz4-1.10.0",
+   "updated_at": "2024-09-26T11:51:34.999693Z"
+  },
+  {
+   "rank": 923,
+   "name": "arrow-ipc",
+   "downloads": 113895845,
+   "recent_downloads": 32142677,
+   "default_version": "60.2.0",
+   "updated_at": "2026-11-21T16:09:50.540649Z"
+  },
+  {
+   "rank": 924,
+   "name": "tokio-test",
+   "downloads": 113727081,
+   "recent_downloads": 23255512,
+   "default_version": "0.4.6",
+   "updated_at": "2026-09-25T09:30:40.570499Z"
+  },
+  {
+   "rank": 925,
+   "name": "metrics-util",
+   "downloads": 113694173,
+   "recent_downloads": 26506469,
+   "default_version": "0.20.4",
+   "updated_at": "2026-05-13T17:52:28.813201Z"
+  },
+  {
+   "rank": 926,
+   "name": "enum-ordinalize-derive",
+   "downloads": 113678230,
+   "recent_downloads": 37039810,
+   "default_version": "4.4.2",
+   "updated_at": "2026-08-01T03:09:18.297565Z"
+  },
+  {
+   "rank": 927,
+   "name": "triomphe",
+   "downloads": 113572044,
+   "recent_downloads": 26273106,
+   "default_version": "0.1.17",
+   "updated_at": "2026-10-10T18:00:59.144320Z"
+  },
+  {
+   "rank": 928,
+   "name": "hickory-proto",
+   "downloads": 112734232,
+   "recent_downloads": 38546495,
+   "default_version": "0.26.4",
+   "updated_at": "2026-11-24T15:38:41.575834Z"
+  },
+  {
+   "rank": 929,
+   "name": "endian-type",
+   "downloads": 112669319,
+   "recent_downloads": 29568560,
+   "default_version": "0.2.0",
+   "updated_at": "2023-03-06T12:19:53.764548Z"
+  },
+  {
+   "rank": 930,
+   "name": "radix_trie",
+   "downloads": 112653683,
+   "recent_downloads": 29625105,
+   "default_version": "0.3.0",
+   "updated_at": "2025-09-16T06:13:19.569086Z"
+  },
+  {
+   "rank": 931,
+   "name": "dispatch2",
+   "downloads": 112643371,
+   "recent_downloads": 55549611,
+   "default_version": "0.3.1",
+   "updated_at": "2026-02-26T15:35:48.969374Z"
+  },
+  {
+   "rank": 932,
+   "name": "crossterm_winapi",
+   "downloads": 112441539,
+   "recent_downloads": 33075194,
+   "default_version": "0.9.1",
+   "updated_at": "2023-06-12T18:05:33.496457Z"
+  },
+  {
+   "rank": 933,
+   "name": "wiremock",
+   "downloads": 112260650,
+   "recent_downloads": 39280378,
+   "default_version": "0.6.5",
+   "updated_at": "2025-08-24T11:50:14.017097Z"
+  },
+  {
+   "rank": 934,
+   "name": "email_address",
+   "downloads": 111272744,
+   "recent_downloads": 51324921,
+   "default_version": "0.2.10",
+   "updated_at": "2026-11-16T19:58:10.992632Z"
+  },
+  {
+   "rank": 935,
+   "name": "async-global-executor",
+   "downloads": 110875740,
+   "recent_downloads": 14008004,
+   "default_version": "3.1.0",
+   "updated_at": "2025-02-26T14:26:42.950567Z"
+  },
+  {
+   "rank": 936,
+   "name": "logos",
+   "downloads": 110671302,
+   "recent_downloads": 37940702,
+   "default_version": "0.16.1",
+   "updated_at": "2026-01-30T13:55:20.724734Z"
+  },
+  {
+   "rank": 937,
+   "name": "logos-derive",
+   "downloads": 110627216,
+   "recent_downloads": 37917560,
+   "default_version": "0.16.1",
+   "updated_at": "2026-01-30T13:54:49.372011Z"
+  },
+  {
+   "rank": 938,
+   "name": "jni-sys-macros",
+   "downloads": 110511268,
+   "recent_downloads": 69403242,
+   "default_version": "0.4.1",
+   "updated_at": "2026-01-09T00:23:44.614075Z"
+  },
+  {
+   "rank": 939,
+   "name": "euclid",
+   "downloads": 110507070,
+   "recent_downloads": 50031928,
+   "default_version": "0.22.14",
+   "updated_at": "2026-03-18T20:00:26.960761Z"
+  },
+  {
+   "rank": 940,
+   "name": "aligned-vec",
+   "downloads": 110487205,
+   "recent_downloads": 36840686,
+   "default_version": "0.6.4",
+   "updated_at": "2025-03-15T15:53:06.610902Z"
+  },
+  {
+   "rank": 941,
+   "name": "wit-bindgen-rt",
+   "downloads": 110465037,
+   "recent_downloads": 14362485,
+   "default_version": "0.44.0",
+   "updated_at": "2025-12-05T18:56:04.277517Z"
+  },
+  {
+   "rank": 942,
+   "name": "dtoa-short",
+   "downloads": 110424432,
+   "recent_downloads": 42747572,
+   "default_version": "0.3.5",
+   "updated_at": "2024-06-07T11:52:25.119732Z"
+  },
+  {
+   "rank": 943,
+   "name": "equator",
+   "downloads": 110389900,
+   "recent_downloads": 39391036,
+   "default_version": "0.6.0",
+   "updated_at": "2025-10-20T08:02:02.102665Z"
+  },
+  {
+   "rank": 944,
+   "name": "equator-macro",
+   "downloads": 110371852,
+   "recent_downloads": 39388915,
+   "default_version": "0.6.0",
+   "updated_at": "2025-10-20T07:59:38.359870Z"
+  },
+  {
+   "rank": 945,
+   "name": "adler32",
+   "downloads": 110260825,
+   "recent_downloads": 15892491,
+   "default_version": "1.2.0",
+   "updated_at": "2020-07-30T19:05:16.808788Z"
+  },
+  {
+   "rank": 946,
+   "name": "jsonptr",
+   "downloads": 110247542,
+   "recent_downloads": 41939985,
+   "default_version": "0.8.2",
+   "updated_at": "2026-08-20T07:25:18.159952Z"
+  },
+  {
+   "rank": 947,
+   "name": "selectors",
+   "downloads": 110029187,
+   "recent_downloads": 41314534,
+   "default_version": "0.43.0",
+   "updated_at": "2026-11-11T13:05:02.701553Z"
+  },
+  {
+   "rank": 948,
+   "name": "scroll",
+   "downloads": 109193289,
+   "recent_downloads": 28666078,
+   "default_version": "0.13.0",
+   "updated_at": "2025-05-26T03:04:05.745482Z"
+  },
+  {
+   "rank": 949,
+   "name": "match_cfg",
+   "downloads": 108841836,
+   "recent_downloads": 8429459,
+   "default_version": "0.1.0",
+   "updated_at": "2019-04-02T10:50:59.802728Z"
+  },
+  {
+   "rank": 950,
+   "name": "handlebars",
+   "downloads": 108792404,
+   "recent_downloads": 19158220,
+   "default_version": "6.4.4",
+   "updated_at": "2026-08-12T04:01:58.673164Z"
+  },
+  {
+   "rank": 951,
+   "name": "fs2",
+   "downloads": 108743871,
+   "recent_downloads": 28785146,
+   "default_version": "0.4.3",
+   "updated_at": "2018-01-06T20:18:30.565584Z"
+  },
+  {
+   "rank": 952,
+   "name": "tokio-retry",
+   "downloads": 108688418,
+   "recent_downloads": 11507801,
+   "default_version": "0.3.2",
+   "updated_at": "2026-06-09T13:20:30.927377Z"
+  },
+  {
+   "rank": 953,
+   "name": "thrift",
+   "downloads": 108682161,
+   "recent_downloads": 18086676,
+   "default_version": "0.25.0",
+   "updated_at": "2026-09-30T21:49:14.075296Z"
+  },
+  {
+   "rank": 954,
+   "name": "bit_field",
+   "downloads": 108545982,
+   "recent_downloads": 30489575,
+   "default_version": "0.10.4",
+   "updated_at": "2026-11-10T14:07:12.567031Z"
+  },
+  {
+   "rank": 955,
+   "name": "proc-macro2-diagnostics",
+   "downloads": 108371099,
+   "recent_downloads": 32013482,
+   "default_version": "0.11.0",
+   "updated_at": "2026-09-26T14:28:15.759923Z"
+  },
+  {
+   "rank": 956,
+   "name": "plist",
+   "downloads": 108250102,
+   "recent_downloads": 47697180,
+   "default_version": "1.10.5",
+   "updated_at": "2026-11-27T12:34:01.354493Z"
+  },
+  {
+   "rank": 957,
+   "name": "x25519-dalek",
+   "downloads": 108237035,
+   "recent_downloads": 39156366,
+   "default_version": "3.0.0",
+   "updated_at": "2026-07-06T16:23:00.505143Z"
+  },
+  {
+   "rank": 958,
+   "name": "arraydeque",
+   "downloads": 108172623,
+   "recent_downloads": 47850451,
+   "default_version": "0.5.1",
+   "updated_at": "2023-02-05T09:45:24.217513Z"
+  },
+  {
+   "rank": 959,
+   "name": "wayland-sys",
+   "downloads": 107795680,
+   "recent_downloads": 38265574,
+   "default_version": "0.31.11",
+   "updated_at": "2026-03-31T02:20:48.724050Z"
+  },
+  {
+   "rank": 960,
+   "name": "hickory-resolver",
+   "downloads": 107732159,
+   "recent_downloads": 36003407,
+   "default_version": "0.26.4",
+   "updated_at": "2026-11-24T15:39:00.259212Z"
+  },
+  {
+   "rank": 961,
+   "name": "cssparser-macros",
+   "downloads": 107711192,
+   "recent_downloads": 40289514,
+   "default_version": "0.7.1",
+   "updated_at": "2026-09-07T11:36:04.699064Z"
+  },
+  {
+   "rank": 962,
+   "name": "nibble_vec",
+   "downloads": 106993719,
+   "recent_downloads": 26412099,
+   "default_version": "0.1.0",
+   "updated_at": "2020-06-27T23:13:10.337313Z"
+  },
+  {
+   "rank": 963,
+   "name": "arrow-ord",
+   "downloads": 106941967,
+   "recent_downloads": 32370251,
+   "default_version": "60.2.0",
+   "updated_at": "2026-11-21T16:09:39.786680Z"
+  },
+  {
+   "rank": 964,
+   "name": "scc",
+   "downloads": 106741911,
+   "recent_downloads": 22871141,
+   "default_version": "3.9.3",
+   "updated_at": "2026-11-23T09:43:50.582982Z"
+  },
+  {
+   "rank": 965,
+   "name": "cookie_store",
+   "downloads": 106631498,
+   "recent_downloads": 32015427,
+   "default_version": "0.22.1",
+   "updated_at": "2026-02-16T16:26:43.229591Z"
+  },
+  {
+   "rank": 966,
+   "name": "serde_qs",
+   "downloads": 106460267,
+   "recent_downloads": 17543785,
+   "default_version": "1.1.3",
+   "updated_at": "2026-08-07T18:59:57.888959Z"
+  },
+  {
+   "rank": 967,
+   "name": "prost-reflect",
+   "downloads": 106439870,
+   "recent_downloads": 30043126,
+   "default_version": "0.16.5",
+   "updated_at": "2026-07-09T22:11:04.717484Z"
+  },
+  {
+   "rank": 968,
+   "name": "profiling",
+   "downloads": 106367332,
+   "recent_downloads": 38788887,
+   "default_version": "1.0.18",
+   "updated_at": "2026-05-04T03:33:15.842050Z"
+  },
+  {
+   "rank": 969,
+   "name": "core-graphics",
+   "downloads": 106075101,
+   "recent_downloads": 38419957,
+   "default_version": "0.25.0",
+   "updated_at": "2025-05-27T01:46:19.413008Z"
+  },
+  {
+   "rank": 970,
+   "name": "sdd",
+   "downloads": 105971410,
+   "recent_downloads": 22826208,
+   "default_version": "4.10.3",
+   "updated_at": "2026-11-16T11:39:29.333539Z"
+  },
+  {
+   "rank": 971,
+   "name": "nalgebra",
+   "downloads": 105800567,
+   "recent_downloads": 19439155,
+   "default_version": "0.35.0",
+   "updated_at": "2026-05-24T16:12:14.939059Z"
+  },
+  {
+   "rank": 972,
+   "name": "serde-untagged",
+   "downloads": 105745306,
+   "recent_downloads": 34973430,
+   "default_version": "0.1.9",
+   "updated_at": "2025-09-14T16:02:35.620500Z"
+  },
+  {
+   "rank": 973,
+   "name": "arrow-arith",
+   "downloads": 105529728,
+   "recent_downloads": 31329709,
+   "default_version": "60.2.0",
+   "updated_at": "2026-11-21T16:10:03.840257Z"
+  },
+  {
+   "rank": 974,
+   "name": "crc32c",
+   "downloads": 105461064,
+   "recent_downloads": 27026497,
+   "default_version": "0.6.9",
+   "updated_at": "2026-11-02T21:36:08.512534Z"
+  },
+  {
+   "rank": 975,
+   "name": "lalrpop-util",
+   "downloads": 105384169,
+   "recent_downloads": 24168375,
+   "default_version": "0.23.2",
+   "updated_at": "2026-10-19T17:28:29.126841Z"
+  },
+  {
+   "rank": 976,
+   "name": "arrow",
+   "downloads": 105253484,
+   "recent_downloads": 30754995,
+   "default_version": "60.2.0",
+   "updated_at": "2026-11-21T16:10:22.675957Z"
+  },
+  {
+   "rank": 977,
+   "name": "fsevent-sys",
+   "downloads": 105252689,
+   "recent_downloads": 30093675,
+   "default_version": "5.2.0",
+   "updated_at": "2025-11-17T08:54:38.956557Z"
+  },
+  {
+   "rank": 978,
+   "name": "arrow-string",
+   "downloads": 105023825,
+   "recent_downloads": 31239757,
+   "default_version": "60.2.0",
+   "updated_at": "2026-11-21T16:10:07.983574Z"
+  },
+  {
+   "rank": 979,
+   "name": "cobs",
+   "downloads": 104823480,
+   "recent_downloads": 47918381,
+   "default_version": "0.5.1",
+   "updated_at": "2026-03-03T09:27:47.024041Z"
+  },
+  {
+   "rank": 980,
+   "name": "pulldown-cmark-to-cmark",
+   "downloads": 104619506,
+   "recent_downloads": 41266713,
+   "default_version": "23.0.3",
+   "updated_at": "2026-11-17T04:17:07.019463Z"
+  },
+  {
+   "rank": 981,
+   "name": "servo_arc",
+   "downloads": 104575909,
+   "recent_downloads": 38869836,
+   "default_version": "0.6.0",
+   "updated_at": "2026-11-02T20:14:48.326182Z"
+  },
+  {
+   "rank": 982,
+   "name": "language-tags",
+   "downloads": 104471690,
+   "recent_downloads": 15186879,
+   "default_version": "0.3.2",
+   "updated_at": "2021-05-24T17:56:55.679036Z"
+  },
+  {
+   "rank": 983,
+   "name": "secp256k1",
+   "downloads": 104239437,
+   "recent_downloads": 28783032,
+   "default_version": "0.33.1",
+   "updated_at": "2026-11-13T16:37:50.294439Z"
+  },
+  {
+   "rank": 984,
+   "name": "wide",
+   "downloads": 104239065,
+   "recent_downloads": 35228093,
+   "default_version": "1.7.1",
+   "updated_at": "2026-09-14T17:06:02.853323Z"
+  },
+  {
+   "rank": 985,
+   "name": "postcard",
+   "downloads": 104128155,
+   "recent_downloads": 47078092,
+   "default_version": "1.2.0",
+   "updated_at": "2026-11-27T14:51:47.658109Z"
+  },
+  {
+   "rank": 986,
+   "name": "arrow-row",
+   "downloads": 103785599,
+   "recent_downloads": 30808178,
+   "default_version": "60.2.0",
+   "updated_at": "2026-11-21T16:10:11.850623Z"
+  },
+  {
+   "rank": 987,
+   "name": "typed-arena",
+   "downloads": 103432158,
+   "recent_downloads": 25396524,
+   "default_version": "2.0.2",
+   "updated_at": "2023-01-09T06:53:08.531421Z"
+  },
+  {
+   "rank": 988,
+   "name": "reqwest-middleware",
+   "downloads": 103260213,
+   "recent_downloads": 26326912,
+   "default_version": "0.5.2",
+   "updated_at": "2026-05-19T15:11:50.613768Z"
+  },
+  {
+   "rank": 989,
+   "name": "lru-cache",
+   "downloads": 103254600,
+   "recent_downloads": 13747817,
+   "default_version": "0.1.2",
+   "updated_at": "2019-03-21T01:04:02.527231Z"
+  },
+  {
+   "rank": 990,
+   "name": "ordered-stream",
+   "downloads": 103003059,
+   "recent_downloads": 40477365,
+   "default_version": "0.2.0",
+   "updated_at": "2023-02-11T15:42:09.415977Z"
+  },
+  {
+   "rank": 991,
+   "name": "wayland-protocols",
+   "downloads": 102831249,
+   "recent_downloads": 35210694,
+   "default_version": "0.32.13",
+   "updated_at": "2026-06-19T15:32:40.359346Z"
+  },
+  {
+   "rank": 992,
+   "name": "jiff-core",
+   "downloads": 102712937,
+   "recent_downloads": 92010041,
+   "default_version": "1.0.2",
+   "updated_at": "2026-11-24T11:54:34.376623Z"
+  },
+  {
+   "rank": 993,
+   "name": "num-cmp",
+   "downloads": 102666529,
+   "recent_downloads": 42858071,
+   "default_version": "0.1.0",
+   "updated_at": "2017-03-02T12:27:31.839910Z"
+  },
+  {
+   "rank": 994,
+   "name": "async-std",
+   "downloads": 102625774,
+   "recent_downloads": 11995211,
+   "default_version": "1.13.2",
+   "updated_at": "2025-08-15T01:43:25.834384Z"
+  },
+  {
+   "rank": 995,
+   "name": "safe_arch",
+   "downloads": 102566381,
+   "recent_downloads": 34516927,
+   "default_version": "1.2.0",
+   "updated_at": "2026-08-14T18:24:39.540247Z"
+  },
+  {
+   "rank": 996,
+   "name": "k256",
+   "downloads": 102272840,
+   "recent_downloads": 26912549,
+   "default_version": "0.14.0",
+   "updated_at": "2026-07-08T18:31:08.018952Z"
+  },
+  {
+   "rank": 997,
+   "name": "enum_dispatch",
+   "downloads": 102178578,
+   "recent_downloads": 26101813,
+   "default_version": "0.3.13",
+   "updated_at": "2024-03-28T16:25:44.789544Z"
+  },
+  {
+   "rank": 998,
+   "name": "assert_cmd",
+   "downloads": 102014358,
+   "recent_downloads": 22145437,
+   "default_version": "2.2.2",
+   "updated_at": "2026-05-11T14:12:46.232740Z"
+  },
+  {
+   "rank": 999,
+   "name": "vte",
+   "downloads": 101904077,
+   "recent_downloads": 30811586,
+   "default_version": "0.15.0",
+   "updated_at": "2025-02-02T16:23:10.564882Z"
+  },
+  {
+   "rank": 1000,
+   "name": "procfs",
+   "downloads": 101702254,
+   "recent_downloads": 26223568,
+   "default_version": "0.18.0",
+   "updated_at": "2025-08-30T01:07:56.244208Z"
+  }
+ ]
+}
