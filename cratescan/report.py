@@ -18,6 +18,12 @@ RUNS_PROGRAMS = {
 REGISTRY_HOSTS = {"index.crates.io", "static.crates.io", "crates.io"}
 
 
+def runs_non_rustc(r):
+    b = r["build"]
+    return bool(set(b["programs"]) - {"rustc"}) or any(RUNS_PROGRAMS[d] != "rustc" for d in (r.get("build_deps") or {})
+                                                        if d in RUNS_PROGRAMS)
+
+
 def pct(a, b):
     return f"{100 * a / b:.1f}%" if b else "n/a"
 
@@ -113,6 +119,8 @@ def static_section(rows, by_key, top, clos, topmeta):
         ("runs a program itself (`Command::new`)", len(spawn), pct(len(spawn), B)),
         ("runs a program through a helper build-dependency (cc, cmake, pkg-config, autocfg, ...)", len(helper_spawn), pct(len(helper_spawn), B)),
         ("runs a program, either way", len(any_spawn), pct(len(any_spawn), B)),
+        ("runs a program other than rustc, either way", len([r for r in bs if runs_non_rustc(r)]),
+         pct(len([r for r in bs if runs_non_rustc(r)]), B)),
         ("can reach the network (HTTP client build-dep, `std::net`, curl/wget/git clone)", len(net), pct(len(net), B)),
         ("contains a URL literal", len(urls), pct(len(urls), B)),
         ("contains a URL to an archive or binary", len(arch), pct(len(arch), B)),
@@ -186,7 +194,7 @@ def static_section(rows, by_key, top, clos, topmeta):
              f"`{r['binaries'][0]['path']}` ({r['binaries'][0]['kind']})") for r in bins]))
         L.append("")
     return L, {"N": N, "bs": len(bs), "pm": len(pm), "links": len(links), "spawn": len(spawn),
-               "any_spawn": len(any_spawn), "net": len(net), "outside": len(outside), "ext_env": len(ext_env),
+               "any_spawn": len(any_spawn), "non_rustc": len([r for r in bs if runs_non_rustc(r)]), "net": len(net), "outside": len(outside), "ext_env": len(ext_env),
                "bins": len(bins), "nat": len(nat)}
 
 
@@ -202,7 +210,7 @@ def closure_section(rows, by_key, top, clos):
         mem = cl.get(k)
         if mem is None:
             continue
-        nb = npm = nspawn = nnet = 0
+        nb = npm = nspawn = nnet = nnative = nother = nother_nolibc = 0
         for m in mem:
             r = by_key.get(m)
             if r is None or r.get("error"):
@@ -217,17 +225,27 @@ def closure_section(rows, by_key, top, clos):
                     nspawn += 1
                 if b["can_network"]:
                     nnet += 1
+                if "compile native code" in b["purposes"]:
+                    nnative += 1
+                if runs_non_rustc(r):
+                    nother += 1
+                    if r["name"] != "libc":
+                        nother_nolibc += 1
             if r.get("proc_macro"):
                 npm += 1
                 if m != k:
                     appear_pm[r["name"]] += 1
-        stats.append({"root": k, "size": len(mem), "bs": nb, "pm": npm, "spawn": nspawn, "net": nnet})
+        stats.append({"root": k, "size": len(mem), "bs": nb, "pm": npm, "spawn": nspawn, "net": nnet, "native": nnative, "other": nother, "other_nolibc": nother_nolibc})
     n = len(stats)
     any_bs = sum(1 for s in stats if s["bs"])
     any_pm = sum(1 for s in stats if s["pm"])
     either = sum(1 for s in stats if s["bs"] or s["pm"])
     spawn = sum(1 for s in stats if s["spawn"])
     netn = sum(1 for s in stats if s["net"])
+    native = sum(1 for s in stats if s["native"])
+    other = sum(1 for s in stats if s["other"])
+    other_nolibc = sum(1 for s in stats if s["other_nolibc"])
+    distinct_bs = {m for k in roots for m in cl.get(k, []) if (by_key.get(m) or {}).get("has_build_script")}
     sizes = sorted(s["size"] for s in stats)
     L.append("## Dependency closures\n")
     L.append(f"For each of the {n} crates, the set of crates `cargo build` would compile after `cargo add <crate>` "
@@ -239,6 +257,8 @@ def closure_section(rows, by_key, top, clos):
         ("proc macro", any_pm, pct(any_pm, n)),
         ("build script or proc macro", either, pct(either, n)),
         ("build script that runs a program (directly or via a helper)", spawn, pct(spawn, n)),
+        ("build script that runs a program other than rustc", other, pct(other, n)),
+        ("build script that compiles C, C++ or assembly", native, pct(native, n)),
         ("build script that can reach the network", netn, pct(netn, n)),
     ]))
     L.append("")
@@ -246,14 +266,18 @@ def closure_section(rows, by_key, top, clos):
              f"90th percentile {sizes[int(0.9 * (n - 1))]}, max {sizes[-1]}. Build scripts per closure: median "
              f"{statistics.median(s['bs'] for s in stats):.0f}, max {max(s['bs'] for s in stats)}. Proc macros per closure: "
              f"median {statistics.median(s['pm'] for s in stats):.0f}, max {max(s['pm'] for s in stats)}.\n")
+    L.append(f"The \"other than rustc\" row is dominated by libc, whose build script starts `freebsd-version` or "
+             f"`emcc` only when the target is FreeBSD or Emscripten; on Linux it runs only rustc. Without libc the row "
+             f"is {other_nolibc} ({pct(other_nolibc, n)}).\n")
+    L.append(f"Building all {n} crates one by one runs {len(distinct_bs)} distinct build scripts (crate versions).\n")
     L.append("Build scripts that are compiled and run for the most top crates (as a dependency):\n")
     L.append(table(["crate", "in closures of"], appear_bs.most_common(15)))
     L.append("")
     L.append("Proc macros pulled in most often:\n")
     L.append(table(["crate", "in closures of"], appear_pm.most_common(10)))
     L.append("")
-    return L, {"n": n, "any_bs": any_bs, "any_pm": any_pm, "either": either, "spawn": spawn, "net": netn,
-               "median_size": statistics.median(sizes)}
+    return L, {"n": n, "any_bs": any_bs, "any_pm": any_pm, "either": either, "spawn": spawn, "net": netn, "native": native, "non_rustc": other, "non_rustc_without_libc": other_nolibc,
+               "distinct_build_scripts": len(distinct_bs), "median_size": statistics.median(sizes)}
 
 
 def dynamic_section(results):

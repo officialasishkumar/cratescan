@@ -16,3 +16,20 @@
    Compiling once_cell v1.21.4
    Compiling log v0.4.35
    Compiling subtle v2.6.1
+   Compiling rustls-webpki v0.103.17
+   Compiling probe v0.1.0 (/tmp/probe)
+warning: unused dependency `rustls`
+ --> Cargo.toml:7:1
+  |
+7 | rustls = "=0.23.46"
+  | ^^^^^^^^^^^^^^^^^^^
+  |
+  = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `rustls`
+warning: `probe` (manifest) generated 1 warning
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 56.48s
+
+buildtrace: cargo build --locked
+exit 0 after 56.7s; 0 hosts, 0 B down, 0 B up
+no network traffic observed
+report written to /out/rustls.online.json

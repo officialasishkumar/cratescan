@@ -58,6 +58,7 @@ Counted from the build script source (comments removed) and the modules it decla
 | runs a program itself (`Command::new`) | 36 | 27.3% |
 | runs a program through a helper build-dependency (cc, cmake, pkg-config, autocfg, ...) | 35 | 26.5% |
 | runs a program, either way | 65 | 49.2% |
+| runs a program other than rustc, either way | 21 | 15.9% |
 | can reach the network (HTTP client build-dep, `std::net`, curl/wget/git clone) | 0 | 0.0% |
 | contains a URL literal | 5 | 3.8% |
 | contains a URL to an archive or binary | 0 | 0.0% |
@@ -70,11 +71,10 @@ Programs build scripts start directly (number of crates; `unknown` = the program
 
 | program | crates |
 |---|---:|
-| rustc | 25 |
+| rustc | 27 |
 | unknown | 4 |
 | freebsd-version | 2 |
 | git | 2 |
-| $CARGO_ENCODED_RUSTFLAGS | 2 |
 | pkg-config | 2 |
 | emcc | 1 |
 | nasm | 1 |
@@ -185,9 +185,15 @@ For each of the 1000 crates, the set of crates `cargo build` would compile after
 | proc macro | 266 | 26.6% |
 | build script or proc macro | 541 | 54.1% |
 | build script that runs a program (directly or via a helper) | 484 | 48.4% |
+| build script that runs a program other than rustc | 191 | 19.1% |
+| build script that compiles C, C++ or assembly | 57 | 5.7% |
 | build script that can reach the network | 0 | 0.0% |
 
 Closure size (crates compiled, including the crate itself): median 3, 90th percentile 23, max 189. Build scripts per closure: median 1, max 21. Proc macros per closure: median 0, max 11.
+
+The "other than rustc" row is dominated by libc, whose build script starts `freebsd-version` or `emcc` only when the target is FreeBSD or Emscripten; on Linux it runs only rustc. Without libc the row is 73 (7.3%).
+
+Building all 1000 crates one by one runs 168 distinct build scripts (crate versions).
 
 Build scripts that are compiled and run for the most top crates (as a dependency):
 
@@ -228,12 +234,12 @@ Proc macros pulled in most often:
 
 Environment: rustc 1.100.0 (0ef1bc386 2026-11-09); cargo 1.100.0 (3acc79c0c 2026-11-05); arch aarch64; faae65570cd3c86f5b5e1cc178a16298b25c604bb63635e3addc9113225d8e84  /usr/local/bin/buildtrace; Debian GNU/Linux 12 (bookworm); started 2026-11-28T11:28:38+0530
 
-19 crates attempted (the most-downloaded crates with a build script). 0 failed before building (cargo add/fetch), 0 timed out.
+23 crates attempted (the most-downloaded crates with a build script). 0 failed before building (cargo add/fetch), 0 timed out.
 
 | result | crates |
 |---|---:|
-| built with the network on (exit 0) | 18 |
-| built with no network at all (exit 0) | 19 |
+| built with the network on (exit 0) | 23 |
+| built with no network at all (exit 0) | 23 |
 | failed with no network | 0 |
 | tried to open a connection (other than DNS) with no network | 0 |
 | contacted a host during the build with the network on | 0 |

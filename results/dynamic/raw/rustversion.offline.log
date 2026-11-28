@@ -1,0 +1,17 @@
+   Compiling rustversion v1.0.23
+   Compiling probe v0.1.0 (/tmp/probe)
+warning: unused dependency `rustversion`
+ --> Cargo.toml:7:1
+  |
+7 | rustversion = "=1.0.23"
+  | ^^^^^^^^^^^^^^^^^^^^^^^
+  |
+  = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `rustversion`
+warning: `probe` (manifest) generated 1 warning
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.01s
+
+buildtrace: cargo build --locked
+exit 0 after 3.1s; 0 hosts, 0 B down, 0 B up
+
+offline run: exit 0 after 3.1s — the command works without the network

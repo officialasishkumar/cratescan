@@ -1,0 +1,14 @@
+    Updating crates.io index
+      Adding ahash =0.8.15 to dependencies
+             Features:
+             + getrandom
+             + runtime-rng
+             + std
+             - atomic-polyfill
+             - compile-time-rng
+             - const-random
+             - nightly-arm-aes
+             - no-rng
+             - serde
+    Updating crates.io index
+     Locking 24 packages to highest Rust 1.100.0 compatible versions

@@ -6,6 +6,7 @@
   "links": 18,
   "spawn": 36,
   "any_spawn": 65,
+  "non_rustc": 21,
   "net": 0,
   "outside": 1,
   "ext_env": 28,
@@ -19,12 +20,16 @@
   "either": 541,
   "spawn": 484,
   "net": 0,
+  "native": 57,
+  "non_rustc": 191,
+  "non_rustc_without_libc": 73,
+  "distinct_build_scripts": 168,
   "median_size": 3.0
  },
  "dynamic": {
-  "n": 19,
-  "on_ok": 18,
-  "off_ok": 19,
+  "n": 23,
+  "on_ok": 23,
+  "off_ok": 23,
   "off_fail": 0,
   "attempt": 0,
   "contacted": 0

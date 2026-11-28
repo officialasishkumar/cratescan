@@ -1,0 +1,17 @@
+   Compiling crossbeam-utils v0.8.23
+   Compiling probe v0.1.0 (/tmp/probe)
+warning: unused dependency `crossbeam-utils`
+ --> Cargo.toml:7:1
+  |
+7 | crossbeam-utils = "=0.8.23"
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  |
+  = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `crossbeam-utils`
+warning: `probe` (manifest) generated 1 warning
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 2.13s
+
+buildtrace: cargo build --locked
+exit 0 after 2.2s; 0 hosts, 0 B down, 0 B up
+
+offline run: exit 0 after 2.2s — the command works without the network

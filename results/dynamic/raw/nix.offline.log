@@ -1,0 +1,21 @@
+   Compiling cfg_aliases v0.2.2
+   Compiling libc v0.2.191
+   Compiling nix v0.32.0
+   Compiling bitflags v2.13.2
+   Compiling cfg-if v1.0.5
+   Compiling probe v0.1.0 (/tmp/probe)
+warning: unused dependency `nix`
+ --> Cargo.toml:7:1
+  |
+7 | nix = "=0.32.0"
+  | ^^^^^^^^^^^^^^^
+  |
+  = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `nix`
+warning: `probe` (manifest) generated 1 warning
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 3.35s
+
+buildtrace: cargo build --locked
+exit 0 after 3.4s; 0 hosts, 0 B down, 0 B up
+
+offline run: exit 0 after 3.4s — the command works without the network

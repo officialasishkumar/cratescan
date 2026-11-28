@@ -253,6 +253,8 @@ def program_of(code_full, code_nostr, args_start, args_end):
     lit = re.match(r"\s*&?\s*\"([^\"]*)\"", args)
     if lit:
         return _prog_name(lit[1]), "literal"
+    if PROGRAM_HINTS[0][1].search(args):
+        return "rustc", "identifier"
     expr = _resolve(code_full, args.strip(), args_start)
     # drop cfg!(...) and comparisons, whose string literals are not program names
     expr = re.sub(r"cfg!\s*\([^)]*\)", " ", expr)

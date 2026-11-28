@@ -1,0 +1,8 @@
+   Compiling libc v0.2.191
+   Compiling getrandom v0.4.3
+   Compiling zerocopy v0.8.66
+   Compiling version_check v0.9.5
+   Compiling ahash v0.8.15
+   Compiling cfg-if v1.0.5
+   Compiling once_cell v1.21.4
+   Compiling probe v0.1.0 (/tmp/probe)
