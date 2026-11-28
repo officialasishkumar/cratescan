@@ -1,7 +1,0 @@
-    Updating crates.io index
-      Adding anyhow =1.0.105 to dependencies
-             Features:
-             + std
-             - backtrace
-    Updating crates.io index
-     Locking 1 package to highest Rust 1.100.0 compatible version

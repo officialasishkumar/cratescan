@@ -1,8 +1,0 @@
-    Updating crates.io index
-      Adding num-traits =0.2.19 to dependencies
-             Features:
-             + std
-             - i128
-             - libm
-    Updating crates.io index
-     Locking 2 packages to highest Rust 1.100.0 compatible versions

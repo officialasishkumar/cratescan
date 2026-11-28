@@ -1,8 +1,0 @@
-    Updating crates.io index
-      Adding proc-macro2 =1.0.107 to dependencies
-             Features:
-             + proc-macro
-             - nightly
-             - span-locations
-    Updating crates.io index
-     Locking 2 packages to highest Rust 1.100.0 compatible versions
