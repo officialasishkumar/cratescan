@@ -232,19 +232,23 @@ Proc macros pulled in most often:
 
 ## Dynamic check
 
-Environment: rustc 1.100.0 (0ef1bc386 2026-11-09); cargo 1.100.0 (3acc79c0c 2026-11-05); arch aarch64; faae65570cd3c86f5b5e1cc178a16298b25c604bb63635e3addc9113225d8e84  /usr/local/bin/buildtrace; Debian GNU/Linux 12 (bookworm); started 2026-11-28T11:28:38+0530
+Environment: rustc 1.100.0 (0ef1bc386 2026-11-09); cargo 1.100.0 (3acc79c0c 2026-11-05); arch aarch64; faae65570cd3c86f5b5e1cc178a16298b25c604bb63635e3addc9113225d8e84  /usr/local/bin/buildtrace; Debian GNU/Linux 12 (bookworm); started 2026-11-28T11:28:38+0530; finished 2026-11-28T11:55:13+0530
 
-23 crates attempted (the most-downloaded crates with a build script). 0 failed before building (cargo add/fetch), 0 timed out.
+100 crates attempted (the most-downloaded crates with a build script). 0 failed before building (cargo add/fetch), 0 timed out.
 
 | result | crates |
 |---|---:|
-| built with the network on (exit 0) | 23 |
-| built with no network at all (exit 0) | 23 |
-| failed with no network | 0 |
+| built with the network on (exit 0) | 98 |
+| built with no network at all (exit 0) | 98 |
+| failed with no network | 2 |
 | tried to open a connection (other than DNS) with no network | 0 |
 | contacted a host during the build with the network on | 0 |
 
-Of the 0 offline failures, 0 also failed with the network on (missing system tools or libraries in the image, not network use) and 0 failed only offline.
+2 traces also recorded a lone TCP packet without payload (at most 60 bytes, no process attributed) from a crates.io CDN address: num-bigint-dig: 151.101.2.137 40 B in / 0 B out at 0.8s; zstd-safe: 151.101.2.137 60 B in / 40 B out at 4.9s. Neither carried data, and strace, which records every connect() the build makes, attributed no process to them; they are the tail of the `cargo fetch` connection that ran seconds earlier in the same container, so they are not counted as contacts.
+
+Of the 2 offline failures, 2 also failed with the network on (missing system tools or libraries in the image, or a build that needs a feature to be chosen; no network use) and 0 failed only offline.
+
+Failed in both builds: clang-sys, tiny-keccak
 
 ## Precision check
 

@@ -6,3 +6,18 @@
    Compiling cfg-if v1.0.5
    Compiling once_cell v1.21.4
    Compiling probe v0.1.0 (/tmp/probe)
+warning: unused dependency `ahash`
+ --> Cargo.toml:7:1
+  |
+7 | ahash = "=0.8.15"
+  | ^^^^^^^^^^^^^^^^^
+  |
+  = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `ahash`
+warning: `probe` (manifest) generated 1 warning
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 28.02s
+
+buildtrace: cargo build --locked
+exit 0 after 28.5s; 0 hosts, 0 B down, 0 B up
+
+offline run: exit 0 after 28.5s — the command works without the network

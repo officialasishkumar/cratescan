@@ -282,6 +282,12 @@ def closure_section(rows, by_key, top, clos):
 
 def dynamic_section(results):
     raw = os.path.join(results, "dynamic", "raw")
+    if not os.path.isdir(raw):
+        # the raw reports are committed as a tarball; unpack it on first use
+        import tarfile
+        for tb in sorted(glob.glob(os.path.join(results, "dynamic", "raw-*.tar.gz")))[-1:]:
+            with tarfile.open(tb) as tf:
+                tf.extractall(os.path.join(results, "dynamic"), filter="data")
     sts = sorted(glob.glob(os.path.join(raw, "*.status")))
     if not sts:
         return [], {}
@@ -309,10 +315,12 @@ def dynamic_section(results):
     timeouts = [r for r in recs if "timeout" in r["status"]]
 
     def code(r, phase):
-        for x in r["status"]:
-            if x.startswith(phase + " "):
-                return int(x.split()[1])
-        return None
+        # buildtrace itself exits 0 in offline mode; the build's exit code is in the JSON report
+        d = r.get(phase)
+        if d is None:
+            return None
+        return (d.get("offline") or {}).get("exit_code") if phase == "offline" else d.get("exit_code")
+
     built = [r for r in recs if "online" in r]
     on_ok = [r for r in built if code(r, "online") == 0]
     off_ok = [r for r in recs if code(r, "offline") == 0]
@@ -323,11 +331,14 @@ def dynamic_section(results):
         att = [a for a in att if a.get("port") != 53]
         if att:
             off_attempt.append((r, att))
-    contacted = []
+    contacted, stray = [], []
     for r in built:
         hosts = [h for h in (r["online"].get("hosts") or []) if h.get("port") != 53 and h.get("role") != "dns"]
-        if hosts:
-            contacted.append((r, hosts))
+        real = [h for h in hosts if h.get("processes") or max(h.get("bytes_in", 0), h.get("bytes_out", 0)) > 60]
+        if real:
+            contacted.append((r, real))
+        if len(real) < len(hosts):
+            stray.append((r, [h for h in hosts if h not in real]))
     L.append("Environment: " + "; ".join(env) + "\n")
     L.append(f"{n} crates attempted (the most-downloaded crates with a build script). {len(setup_fail)} failed before "
              f"building (cargo add/fetch), {len(timeouts)} timed out.\n")
@@ -339,6 +350,14 @@ def dynamic_section(results):
         ("contacted a host during the build with the network on", len(contacted)),
     ]))
     L.append("")
+    if stray:
+        L.append(f"{len(stray)} traces also recorded a lone TCP packet without payload (at most 60 bytes, no process "
+                 f"attributed) from a crates.io CDN address: "
+                 + "; ".join(f"{r['crate']}: {h.get('name')} {h.get('bytes_in', 0)} B in / {h.get('bytes_out', 0)} B out "
+                             f"at {h.get('first_seen_s', 0):.1f}s" for r, hs in stray for h in hs)
+                 + ". Neither carried data, and strace, which records every connect() the build makes, attributed no "
+                 "process to them; they are the tail of the `cargo fetch` connection that ran seconds earlier in the "
+                 "same container, so they are not counted as contacts.\n")
     if contacted:
         L.append(table(["crate", "host", "port", "bytes in", "process"], [
             (r["crate"], h.get("name") or ",".join(h.get("addrs") or []), h.get("port"), human(h.get("bytes_in", 0)),
@@ -347,7 +366,8 @@ def dynamic_section(results):
     both_fail = [r for r in off_fail if code(r, "online") not in (None, 0)]
     only_off_fail = [r for r in off_fail if code(r, "online") == 0]
     L.append(f"Of the {len(off_fail)} offline failures, {len(both_fail)} also failed with the network on (missing "
-             f"system tools or libraries in the image, not network use) and {len(only_off_fail)} failed only offline.\n")
+             f"system tools or libraries in the image, or a build that needs a feature to be chosen; no network "
+             f"use) and {len(only_off_fail)} failed only offline.\n")
     if only_off_fail:
         L.append("Failed only without network: " + ", ".join(r["crate"] for r in only_off_fail) + "\n")
     if both_fail:

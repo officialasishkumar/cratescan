@@ -27,10 +27,10 @@
   "median_size": 3.0
  },
  "dynamic": {
-  "n": 23,
-  "on_ok": 23,
-  "off_ok": 23,
-  "off_fail": 0,
+  "n": 100,
+  "on_ok": 98,
+  "off_ok": 98,
+  "off_fail": 2,
   "attempt": 0,
   "contacted": 0
  }
