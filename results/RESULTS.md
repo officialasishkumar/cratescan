@@ -14,7 +14,7 @@ Top 1000 crates by all-time downloads from the crates.io API, fetched 2026-11-28
 | build script or proc macro | 203 | 20.3% |
 | has build-dependencies | 53 | 5.3% |
 
-Build scripts are short: median 32 lines including modules they declare, largest 9014 (aws-lc-sys).
+Build scripts are short: median 32 lines including modules they declare, largest 7401 (aws-lc-sys).
 
 ### Build-dependencies
 
@@ -61,19 +61,20 @@ Counted from the build script source (comments removed) and the modules it decla
 | can reach the network (HTTP client build-dep, `std::net`, curl/wget/git clone) | 0 | 0.0% |
 | contains a URL literal | 5 | 3.8% |
 | contains a URL to an archive or binary | 0 | 0.0% |
-| reads an environment variable Cargo does not set | 31 | 23.5% |
-| writes into OUT_DIR | 29 | 22.0% |
-| has code that writes outside OUT_DIR | 2 | 1.5% |
+| reads an environment variable Cargo does not set | 28 | 21.2% |
+| writes into OUT_DIR | 34 | 25.8% |
+| has code that writes outside OUT_DIR | 1 | 0.8% |
 | prints `cargo:rustc-link-*` itself | 30 | 22.7% |
 
 Programs build scripts start directly (number of crates; `unknown` = the program name is computed at run time and could not be resolved statically):
 
 | program | crates |
 |---|---:|
-| rustc | 28 |
+| rustc | 25 |
 | unknown | 4 |
 | freebsd-version | 2 |
 | git | 2 |
+| $CARGO_ENCODED_RUSTFLAGS | 2 |
 | pkg-config | 2 |
 | emcc | 1 |
 | nasm | 1 |
@@ -88,12 +89,12 @@ What build scripts are for (a crate can have several purposes):
 | purpose | crates | share |
 |---|---:|---:|
 | probe compiler or cfg | 84 | 63.6% |
+| generate code | 35 | 26.5% |
 | link native library | 33 | 25.0% |
-| generate code | 30 | 22.7% |
 | compile native code | 15 | 11.4% |
-| other (metadata, rerun, env only) | 15 | 11.4% |
+| other (metadata, rerun, env only) | 14 | 10.6% |
 
-64 build scripts (48.5%) do nothing but probe the compiler or set cfg flags.
+61 build scripts (46.2%) do nothing but probe the compiler or set cfg flags.
 
 Most common environment variables read that Cargo does not set:
 
@@ -104,28 +105,27 @@ Most common environment variables read that Cargo does not set:
 | WINAPI_NO_BUNDLED_LIBRARIES | 4 |
 | ICU4X_DATA_DIR | 3 |
 | PORTABLE_ATOMIC_DENY_WARNINGS | 2 |
-| LLVM_CONFIG_PATH | 2 |
-| CFLAGS | 2 |
 | PYO3_WIP_NO_STD | 2 |
-| LIBC_BUILD_VERBOSE | 1 |
 | RUST_LIBC_UNSTABLE_FREEBSD_VERSION | 1 |
 | RUST_LIBC_UNSTABLE_GNU_FILE_OFFSET_BITS | 1 |
 | RUST_LIBC_UNSTABLE_GNU_TIME_BITS | 1 |
 | RUST_LIBC_UNSTABLE_MUSL_V1_2_3 | 1 |
 | WIND_RELEASE_ID | 1 |
 | ENSURE_NO_PANIC | 1 |
-| RUSTFLAGS | 1 |
 | WINAPI_STATIC_NOBUNDLE | 1 |
-| PKG_CONFIG_ALLOW_CROSS | 1 |
-| BINDGEN_EXTRA_CLANG_ARGS | 1 |
-| BINDGEN_EXTRA_CLANG_ARGS_ | 1 |
+| ZSTD_SYS_NO_HIDE_SYMBOLS | 1 |
+| ZSTD_SYS_USE_PKG_CONFIG | 1 |
+| COUNT_INSTRUCTIONS_TEST | 1 |
+| LD_LIBRARY_PATH | 1 |
+| LIBRARY_PATH | 1 |
+| LLVM_CONFIG_PATH | 1 |
+| _CLANG_SYS_TEST | 1 |
 
 Crates whose build script has code writing outside OUT_DIR:
 
 | crate | evidence |
 |---|---|
 | ring | `build.rs:373` fs::create_dir(&pregenerated).unwrap(); |
-| aws-lc-sys | `builder/main.rs:1090` let _ = std::fs::create_dir_all(&src_dir);; `builder/cc_builder.rs:1473` std::fs::create_dir_all(&header_dir).unwrap(); |
 
 Libraries named literally in `cargo:rustc-link-lib` lines (lines whose name is a format placeholder, filled in at build time, are left out):
 
@@ -228,15 +228,36 @@ Proc macros pulled in most often:
 
 Environment: rustc 1.100.0 (0ef1bc386 2026-11-09); cargo 1.100.0 (3acc79c0c 2026-11-05); arch aarch64; faae65570cd3c86f5b5e1cc178a16298b25c604bb63635e3addc9113225d8e84  /usr/local/bin/buildtrace; Debian GNU/Linux 12 (bookworm); started 2026-11-28T11:28:38+0530
 
-4 crates attempted (the most-downloaded crates with a build script). 0 failed before building (cargo add/fetch), 0 timed out.
+19 crates attempted (the most-downloaded crates with a build script). 0 failed before building (cargo add/fetch), 0 timed out.
 
 | result | crates |
 |---|---:|
-| built with the network on (exit 0) | 3 |
-| built with no network at all (exit 0) | 4 |
+| built with the network on (exit 0) | 18 |
+| built with no network at all (exit 0) | 19 |
 | failed with no network | 0 |
 | tried to open a connection (other than DNS) with no network | 0 |
 | contacted a host during the build with the network on | 0 |
 
 Of the 0 offline failures, 0 also failed with the network on (missing system tools or libraries in the image, not network use) and 0 failed only offline.
+
+## Precision check
+
+Random static findings about the top crates' build scripts (`python3 -m cratescan sample --n 30 --seed S`), each checked by hand against the build script source. Round 1 found analyser errors, which were fixed; round 2 is a fresh sample drawn after the fixes.
+
+| round | seed | analyser | correct |
+|---|---|---|---|
+| precision-round1 | 2026 | before fixes (first static run) | 25/30 |
+| precision-round2 | 7 | after round-1 fixes | 30/30 |
+
+- precision-round1: portable-atomic@1.15.0 "reads external env var: RUSTFLAGS" was wrong: rerun-if-env-changed=RUSTFLAGS is a rerun declaration; the script never reads RUSTFLAGS
+- precision-round1: aws-lc-sys@0.47.0 "reads external env var: CMAKE" was wrong: env::set_var("CMAKE", ...) sets the variable; the read pattern matched set_var
+- precision-round1: clang-sys@1.9.1 "reads external env var: _CLANG_SYS_TEST_OS" was wrong: read only inside `cfg!(test) && ...`, which is false in a real build
+- precision-round1: aws-lc-sys@0.47.0 "reads external env var: CFLAGS_thumbv8m_main_none_eabi" was wrong: inside a #[cfg(test)] unit-test module of the build script
+- precision-round1: aws-lc-sys@0.47.0 "reads external env var: TARGET_CFLAGS" was wrong: inside a #[cfg(test)] unit-test module of the build script
+
+Additional checks:
+
+- All network findings: the analyser reported no build script that can reach the network. To test recall, every line of all 168 analysed build scripts (132 top crates plus 36 that only appear in closures) was searched for download, http(s)://, TcpStream, curl, wget, reqwest, ureq, fetch, socket and clone. The hits were documentation URLs in error messages, XML namespace strings (web_atoms), a C file name (aws-lc-sys crypto/bio/socket.c) and `.clone()` calls; none was network code.
+- All 'writes outside OUT_DIR' findings at the time (2): aws-lc-sys builder/main.rs:1090 was a false positive (the directory is out_dir().join(...).join("src"); the resolver did not follow the head of a method chain; fixed). ring build.rs:373 is correct but only runs when RING_PREGENERATE_ASM is set, a maintainer mode.
+- Known remaining error: clang-sys `_CLANG_SYS_TEST_OS` is still counted as an environment read although it is guarded by cfg!(test). Known recall gap: a variable name held in a const (ring reads RING_PREGENERATE_ASM through `env::var_os(RING_PREGENERATE_ASM)`) is not counted.
 

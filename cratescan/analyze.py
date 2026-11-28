@@ -218,17 +218,17 @@ def _lookup_let(code, ident, before):
     return best
 
 
-def _resolve(code, expr, before, depth=2):
-    """Expand a bare identifier through `let` bindings, up to depth levels."""
+def _resolve(code, expr, before, depth=3):
+    """Expand a bare identifier, or the identifier at the head of a method chain, through `let` bindings."""
     text = expr
     for _ in range(depth):
-        m = re.fullmatch(r"\s*&?\s*(?:mut\s+)?([A-Za-z_][A-Za-z0-9_]*)\s*(?:\.\s*(?:clone|as_ref|as_path|to_path_buf)\(\s*\))?\s*", text)
+        m = re.match(r"\s*&?\s*(?:mut\s+)?([A-Za-z_][A-Za-z0-9_]*)\b(?!\s*[(!:])", text)
         if not m:
             break
         val = _lookup_let(code, m[1], before)
         if val is None:
             break
-        text = val
+        text = val + text[m.end():]
     return text
 
 
@@ -280,17 +280,16 @@ def program_of(code_full, code_nostr, args_start, args_end):
 
 def classify_write_target(code_full, expr, before):
     text = _resolve(code_full, expr, before)
-    low = text.lower()
-    if re.search(r"out_?dir|\bout\b|out_path|outdir|\bdst\b|\bdest\b|out_file|outfile|target_dir|\"out_dir\"|OUT_DIR", text, re.I) \
-            or "out_dir" in low:
+    if re.search(r"out_?dir|\bout\b|out_path|outdir|\bdst\b|\bdest\b|out_file|outfile|target_dir|OUT_DIR", text, re.I):
         return "out_dir"
-    if re.search(r"manifest_dir|CARGO_MANIFEST_DIR|\"(?:\./)?src/|\"\.\./|\bsrc_dir\b|crate_dir|root_dir|\bsrc\b", text, re.I):
+    if re.search(r"manifest_dir|CARGO_MANIFEST_DIR|current_dir\s*\(|\bsrc_dir\b|crate_dir|root_dir", text, re.I):
         return "source_tree"
     if re.search(r"\"/(?:tmp|usr|etc|var|home)", text):
         return "absolute"
-    lit = re.fullmatch(r"\s*&?\s*\"([^\"]+)\"\s*", text)
+    lit = re.fullmatch(r"\s*&?\s*(?:(?:Path\s*::\s*new|PathBuf\s*::\s*from)\s*\(\s*)?\"([^\"]+)\"\s*\)?\s*", text)
     if lit:
-        return "source_tree" if not lit[1].startswith("/") else "absolute"
+        # a relative path is resolved against the build script's working directory, the package root
+        return "absolute" if lit[1].startswith("/") else "source_tree"
     return "unknown"
 
 
@@ -333,16 +332,16 @@ def analyse_build_script(sources):
             open_at = m.end() - 1
             inner = rustlex.balanced(nostr, open_at)
             args = full[open_at + 1:open_at + 1 + len(inner)]
-            if op in ("copy", "rename", "hard_link"):
-                # destination is the second argument
-                depth, cut = 0, None
-                for i, ch in enumerate(inner):
-                    depth += ch in "([{"
-                    depth -= ch in ")]}"
-                    if ch == "," and depth == 0:
-                        cut = i
-                        break
-                args = args[cut + 1:] if cut is not None else args
+            # split at top-level commas; the destination is the second argument of copy/rename/hard_link
+            depth, cuts = 0, []
+            for i, ch in enumerate(inner):
+                depth += ch in "([{"
+                depth -= ch in ")]}"
+                if ch == "," and depth == 0:
+                    cuts.append(i)
+            bounds = [-1] + cuts + [len(inner)]
+            parts = [args[bounds[i] + 1:bounds[i + 1]] for i in range(len(bounds) - 1)]
+            args = parts[1] if op in ("copy", "rename", "hard_link") and len(parts) > 1 else parts[0]
             add("write", classify_write_target(full, args.strip(), m.start()), m.start(), op)
         for off, lit in rustlex.string_literals(text):
             if off not in live:

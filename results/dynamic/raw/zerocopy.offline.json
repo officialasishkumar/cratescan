@@ -1,0 +1,24 @@
+{
+  "command": "cargo build --locked",
+  "started": "2026-11-28T06:01:05.444734292Z",
+  "duration_s": 6.419664378,
+  "exit_code": 0,
+  "hostname": "69b4ba7c1343",
+  "packets": 0,
+  "hosts": null,
+  "resolvers": null,
+  "by_country": null,
+  "by_org": null,
+  "bytes_in": 0,
+  "bytes_out": 0,
+  "hosts_without_name": 0,
+  "inbound_connections": 0,
+  "plaintext_http_hosts": 0,
+  "process_attribution": false,
+  "offline": {
+    "exit_code": 0,
+    "duration_s": 6.419664378,
+    "attempts": null
+  },
+  "generated_by": "buildtrace dev"
+}

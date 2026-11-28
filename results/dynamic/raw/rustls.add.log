@@ -1,0 +1,20 @@
+    Updating crates.io index
+      Adding rustls =0.23.46 to dependencies
+             Features:
+             + aws_lc_rs
+             + log
+             + logging
+             + prefer-post-quantum
+             + std
+             + tls12
+             - aws-lc-rs
+             - brotli
+             - custom-provider
+             - fips
+             - hashbrown
+             - read_buf
+             - ring
+             - rustversion
+             - zlib
+    Updating crates.io index
+     Locking 35 packages to highest Rust 1.100.0 compatible versions

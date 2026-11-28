@@ -1,0 +1,17 @@
+   Compiling windows_x86_64_gnullvm v0.53.1
+   Compiling probe v0.1.0 (/tmp/probe)
+warning: unused dependency `windows_x86_64_gnullvm`
+ --> Cargo.toml:7:1
+  |
+7 | windows_x86_64_gnullvm = "=0.53.1"
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  |
+  = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `windows_x86_64_gnullvm`
+warning: `probe` (manifest) generated 1 warning
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 1.77s
+
+buildtrace: cargo build --locked
+exit 0 after 1.8s; 0 hosts, 0 B down, 0 B up
+no network traffic observed
+report written to /out/windows_x86_64_gnullvm.online.json

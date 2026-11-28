@@ -1,0 +1,5 @@
+{"checks": [
+ "All network findings: the analyser reported no build script that can reach the network. To test recall, every line of all 168 analysed build scripts (132 top crates plus 36 that only appear in closures) was searched for download, http(s)://, TcpStream, curl, wget, reqwest, ureq, fetch, socket and clone. The hits were documentation URLs in error messages, XML namespace strings (web_atoms), a C file name (aws-lc-sys crypto/bio/socket.c) and `.clone()` calls; none was network code.",
+ "All 'writes outside OUT_DIR' findings at the time (2): aws-lc-sys builder/main.rs:1090 was a false positive (the directory is out_dir().join(...).join(\"src\"); the resolver did not follow the head of a method chain; fixed). ring build.rs:373 is correct but only runs when RING_PREGENERATE_ASM is set, a maintainer mode.",
+ "Known remaining error: clang-sys `_CLANG_SYS_TEST_OS` is still counted as an environment read although it is guarded by cfg!(test). Known recall gap: a variable name held in a const (ring reads RING_PREGENERATE_ASM through `env::var_os(RING_PREGENERATE_ASM)`) is not counted."
+]}

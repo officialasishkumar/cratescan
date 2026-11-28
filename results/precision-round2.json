@@ -1,0 +1,283 @@
+{
+ "seed": 7,
+ "analyser": "after round-1 fixes",
+ "items": [
+  {
+   "crate": "target-lexicon@0.13.6",
+   "claim": "spawns process",
+   "detail": "rustc",
+   "evidence": [
+    "build.rs:63: let output = Command::new(rustc).arg(\"--version\").output().ok()?;"
+   ],
+   "verdict": "correct"
+  },
+  {
+   "crate": "ring@0.17.14",
+   "claim": "emits link directive",
+   "detail": "rustc-link-lib=static={}",
+   "evidence": [
+    "build.rs:548: println!(\"cargo:rustc-link-lib=static={}\", lib_name);"
+   ],
+   "verdict": "correct"
+  },
+  {
+   "crate": "clang-sys@1.9.1",
+   "claim": "emits link directive",
+   "detail": "rustc-link-lib=dylib=libclang",
+   "evidence": [
+    "build/dynamic.rs:265: println!(\"cargo:rustc-link-lib=dylib=libclang\");"
+   ],
+   "verdict": "correct"
+  },
+  {
+   "crate": "inotify-sys@0.1.8",
+   "claim": "emits link directive",
+   "detail": "rustc-link-lib=inotify",
+   "evidence": [
+    "build.rs:28: println!(\"cargo:rustc-link-lib=inotify\");"
+   ],
+   "verdict": "correct"
+  },
+  {
+   "crate": "proc-macro2@1.0.107",
+   "claim": "reads external env var",
+   "detail": "RUSTC_STAGE",
+   "evidence": [
+    "build.rs:158: env::var_os(\"RUSTC_STAGE\").is_none() && do_compile_probe(feature, rustc_bootstrap)"
+   ],
+   "verdict": "correct"
+  },
+  {
+   "crate": "serde@1.0.229",
+   "claim": "writes into OUT_DIR",
+   "detail": "",
+   "evidence": [
+    "build.rs:27: fs::write(out_dir.join(\"private.rs\"), module).unwrap();"
+   ],
+   "verdict": "correct"
+  },
+  {
+   "crate": "tikv-jemalloc-sys@0.7.1+5.3.1-0-g81034ce1f1373e37dc865038e1bc8eeecf559ce8",
+   "claim": "emits link directive",
+   "detail": "rustc-link-lib=unwind",
+   "evidence": [
+    "build.rs:305: println!(\"cargo:rustc-link-lib=unwind\");"
+   ],
+   "verdict": "correct"
+  },
+  {
+   "crate": "aws-lc-sys@0.47.0",
+   "claim": "emits link directive",
+   "detail": "rustc-link-lib={}={lib_name}",
+   "evidence": [
+    "builder/cc_builder.rs:776: \"cargo:rustc-link-lib={}={lib_name}\","
+   ],
+   "verdict": "correct"
+  },
+  {
+   "crate": "windows_i686_gnu@0.53.1",
+   "claim": "emits link directive",
+   "detail": "rustc-link-search=native={}",
+   "evidence": [
+    "build.rs:5: \"cargo:rustc-link-search=native={}\","
+   ],
+   "verdict": "correct"
+  },
+  {
+   "crate": "clang-sys@1.9.1",
+   "claim": "reads external env var",
+   "detail": "LD_LIBRARY_PATH",
+   "evidence": [
+    "build/common.rs:303: if let Ok(path) = env::var(\"LD_LIBRARY_PATH\") {"
+   ],
+   "verdict": "correct"
+  },
+  {
+   "crate": "pyo3-ffi@0.30.1",
+   "claim": "reads external env var",
+   "detail": "UNSAFE_PYO3_SKIP_VERSION_CHECK",
+   "evidence": [
+    "build.rs:59: if std::env::var(\"UNSAFE_PYO3_SKIP_VERSION_CHECK\").as_deref() == Ok(\"1\") {"
+   ],
+   "verdict": "correct"
+  },
+  {
+   "crate": "thiserror@2.0.21",
+   "claim": "writes into OUT_DIR",
+   "detail": "",
+   "evidence": [
+    "build.rs:28: fs::write(out_dir.join(\"private.rs\"), module).unwrap();",
+    "build.rs:108: if let Err(err) = fs::create_dir(&out_subdir) {",
+    "build.rs:160: if let Err(err) = fs::remove_dir_all(&out_subdir) {"
+   ],
+   "verdict": "correct"
+  },
+  {
+   "crate": "aws-lc-sys@0.47.0",
+   "claim": "reads external env var",
+   "detail": "LDFLAGS",
+   "evidence": [
+    "builder/cc_builder.rs:896: if let Ok(ldflags) = std::env::var(\"LDFLAGS\") {"
+   ],
+   "verdict": "correct"
+  },
+  {
+   "crate": "portable-atomic@1.15.0",
+   "claim": "reads external env var",
+   "detail": "RUSTC_BOOTSTRAP",
+   "evidence": [
+    "version.rs:74: let nightly = match env::var_os(\"RUSTC_BOOTSTRAP\") {"
+   ],
+   "verdict": "correct"
+  },
+  {
+   "crate": "proc-macro2@1.0.107",
+   "claim": "spawns process",
+   "detail": "rustc",
+   "evidence": [
+    "build.rs:190: let mut cmd = Command::new(rustc.next().unwrap());",
+    "build.rs:250: let output = Command::new(rustc).arg(\"--version\").output().ok()?;"
+   ],
+   "verdict": "correct"
+  },
+  {
+   "crate": "windows_aarch64_msvc@0.53.1",
+   "claim": "emits link directive",
+   "detail": "rustc-link-search=native={}",
+   "evidence": [
+    "build.rs:5: \"cargo:rustc-link-search=native={}\","
+   ],
+   "verdict": "correct"
+  },
+  {
+   "crate": "libsqlite3-sys@0.40.0",
+   "claim": "writes into OUT_DIR",
+   "detail": "",
+   "evidence": [
+    "build.rs:68: std::fs::copy(from, out_path).expect(\"Could not copy bindings to output directory\");",
+    "build.rs:700: std::fs::write(out_path, output.as_bytes())"
+   ],
+   "verdict": "correct",
+   "note": "out_path is Path::new(&out_dir).join(\"bindgen.rs\") at the call site (build.rs:73)"
+  },
+  {
+   "crate": "wit-bindgen@0.63.0",
+   "claim": "emits link directive",
+   "detail": "rustc-link-search=native={}",
+   "evidence": [
+    "build.rs:45: println!(\"cargo:rustc-link-search=native={}\", out_dir.display());"
+   ],
+   "verdict": "correct"
+  },
+  {
+   "crate": "serde@1.0.229",
+   "claim": "spawns process",
+   "detail": "rustc",
+   "evidence": [
+    "build.rs:62: let output = Command::new(rustc).arg(\"--version\").output().ok()?;"
+   ],
+   "verdict": "correct"
+  },
+  {
+   "crate": "openssl-sys@0.9.118",
+   "claim": "spawns process",
+   "detail": "unknown",
+   "evidence": [
+    "build/find_normal.rs:277: let out = Command::new(cmd).args(args).output();"
+   ],
+   "verdict": "correct",
+   "note": "real spawn; program chosen at run time, reported as unknown"
+  },
+  {
+   "crate": "windows_i686_msvc@0.53.1",
+   "claim": "emits link directive",
+   "detail": "rustc-link-search=native={}",
+   "evidence": [
+    "build.rs:5: \"cargo:rustc-link-search=native={}\","
+   ],
+   "verdict": "correct"
+  },
+  {
+   "crate": "aws-lc-rs@1.19.0",
+   "claim": "reads external env var",
+   "detail": "AWS_LC_RS_DISABLE_SLOW_TESTS",
+   "evidence": [
+    "build.rs:16: if let Ok(disable) = env::var(\"AWS_LC_RS_DISABLE_SLOW_TESTS\") {"
+   ],
+   "verdict": "correct"
+  },
+  {
+   "crate": "iana-time-zone-haiku@0.1.2",
+   "claim": "emits link directive",
+   "detail": "rustc-link-lib=be",
+   "evidence": [
+    "build.rs:20: println!(\"cargo:rustc-link-lib=be\");"
+   ],
+   "verdict": "correct"
+  },
+  {
+   "crate": "thiserror@2.0.21",
+   "claim": "reads external env var",
+   "detail": "RUSTC_BOOTSTRAP",
+   "evidence": [
+    "build.rs:38: } else if let Some(rustc_bootstrap) = env::var_os(\"RUSTC_BOOTSTRAP\") {"
+   ],
+   "verdict": "correct"
+  },
+  {
+   "crate": "pyo3-macros-backend@0.30.1",
+   "claim": "reads external env var",
+   "detail": "PYO3_WIP_NO_STD",
+   "evidence": [
+    "build.rs:14: match env_var(\"PYO3_WIP_NO_STD\").map(|s| s.into_string().unwrap()) {"
+   ],
+   "verdict": "correct"
+  },
+  {
+   "crate": "zerocopy@0.8.66",
+   "claim": "spawns process",
+   "detail": "rustc",
+   "evidence": [
+    "build.rs:239: Command::new(rustc_cmd_name).arg(\"--version\").output().expect(\"could not invoke rustc\");"
+   ],
+   "verdict": "correct"
+  },
+  {
+   "crate": "winapi@0.3.9",
+   "claim": "reads external env var",
+   "detail": "WINAPI_STATIC_NOBUNDLE",
+   "evidence": [
+    "build.rs:504: if var(\"WINAPI_STATIC_NOBUNDLE\").is_ok() {"
+   ],
+   "verdict": "correct"
+  },
+  {
+   "crate": "system-configuration-sys@0.6.0",
+   "claim": "emits link directive",
+   "detail": "rustc-link-lib=framework=SystemConfiguration",
+   "evidence": [
+    "build.rs:11: println!(\"cargo:rustc-link-lib=framework=SystemConfiguration\");"
+   ],
+   "verdict": "correct"
+  },
+  {
+   "crate": "io-lifetimes@3.0.1",
+   "claim": "spawns process",
+   "detail": "rustc",
+   "evidence": [
+    "build.rs:52: let mut cmd = std::process::Command::new(wrapper);",
+    "build.rs:57: std::process::Command::new(rustc)"
+   ],
+   "verdict": "correct"
+  },
+  {
+   "crate": "tikv-jemalloc-sys@0.7.1+5.3.1-0-g81034ce1f1373e37dc865038e1bc8eeecf559ce8",
+   "claim": "emits link directive",
+   "detail": "rustc-link-lib=static=jemalloc_pic",
+   "evidence": [
+    "build.rs:370: println!(\"cargo:rustc-link-lib=static=jemalloc_pic\");"
+   ],
+   "verdict": "correct"
+  }
+ ]
+}
