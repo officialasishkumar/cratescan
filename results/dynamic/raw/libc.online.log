@@ -1,0 +1,17 @@
+   Compiling libc v0.2.191
+   Compiling probe v0.1.0 (/tmp/probe)
+warning: unused dependency `libc`
+ --> Cargo.toml:7:1
+  |
+7 | libc = "=0.2.191"
+  | ^^^^^^^^^^^^^^^^^
+  |
+  = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `libc`
+warning: `probe` (manifest) generated 1 warning
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 2.48s
+
+buildtrace: cargo build --locked
+exit 0 after 2.5s; 0 hosts, 0 B down, 0 B up
+no network traffic observed
+report written to /out/libc.online.json

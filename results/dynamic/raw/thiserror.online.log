@@ -1,0 +1,22 @@
+   Compiling proc-macro2 v1.0.107
+   Compiling unicode-ident v1.0.27
+   Compiling quote v1.0.47
+   Compiling thiserror v2.0.21
+   Compiling syn v3.0.10
+   Compiling thiserror-impl v2.0.21
+   Compiling probe v0.1.0 (/tmp/probe)
+warning: unused dependency `thiserror`
+ --> Cargo.toml:7:1
+  |
+7 | thiserror = "=2.0.21"
+  | ^^^^^^^^^^^^^^^^^^^^^
+  |
+  = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `thiserror`
+warning: `probe` (manifest) generated 1 warning
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 6.45s
+
+buildtrace: cargo build --locked
+exit 0 after 6.5s; 0 hosts, 0 B down, 0 B up
+no network traffic observed
+report written to /out/thiserror.online.json

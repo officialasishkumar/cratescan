@@ -1,0 +1,32 @@
+{
+ "static": {
+  "N": 1000,
+  "bs": 132,
+  "pm": 79,
+  "links": 18,
+  "spawn": 36,
+  "any_spawn": 65,
+  "net": 0,
+  "outside": 2,
+  "ext_env": 31,
+  "bins": 15,
+  "nat": 27
+ },
+ "closure": {
+  "n": 1000,
+  "any_bs": 534,
+  "any_pm": 266,
+  "either": 541,
+  "spawn": 484,
+  "net": 0,
+  "median_size": 3.0
+ },
+ "dynamic": {
+  "n": 4,
+  "on_ok": 3,
+  "off_ok": 4,
+  "off_fail": 0,
+  "attempt": 0,
+  "contacted": 0
+ }
+}

@@ -1,0 +1,288 @@
+{
+ "seed": 2026,
+ "analyser": "before fixes (first static run)",
+ "items": [
+  {
+   "crate": "anyhow@1.0.105",
+   "claim": "reads external env var",
+   "detail": "RUSTC_BOOTSTRAP",
+   "evidence": [
+    "build.rs:24: } else if let Some(rustc_bootstrap) = env::var_os(\"RUSTC_BOOTSTRAP\") {"
+   ],
+   "verdict": "correct"
+  },
+  {
+   "crate": "winapi-i686-pc-windows-gnu@0.4.0",
+   "claim": "reads external env var",
+   "detail": "WINAPI_NO_BUNDLED_LIBRARIES",
+   "evidence": [
+    "build.rs:11: if var(\"WINAPI_NO_BUNDLED_LIBRARIES\").is_ok() {"
+   ],
+   "verdict": "correct"
+  },
+  {
+   "crate": "libsqlite3-sys@0.40.0",
+   "claim": "emits link directive",
+   "detail": "rustc-link-lib=dylib=crypto",
+   "evidence": [
+    "build.rs:271: println!(\"cargo:rustc-link-lib=dylib=crypto\");"
+   ],
+   "verdict": "correct"
+  },
+  {
+   "crate": "libsqlite3-sys@0.40.0",
+   "claim": "emits link directive",
+   "detail": "rustc-link-lib=framework=Security",
+   "evidence": [
+    "build.rs:267: println!(\"cargo:rustc-link-lib=framework=Security\");"
+   ],
+   "verdict": "correct"
+  },
+  {
+   "crate": "pyo3-ffi@0.30.1",
+   "claim": "reads external env var",
+   "detail": "PYO3_USE_ABI3_FORWARD_COMPATIBILITY",
+   "evidence": [
+    "build.rs:118: ) && env_var(\"PYO3_USE_ABI3_FORWARD_COMPATIBILITY\").is_none_or(|os_str| os_str != \"1\")"
+   ],
+   "verdict": "correct"
+  },
+  {
+   "crate": "tikv-jemalloc-sys@0.7.1+5.3.1-0-g81034ce1f1373e37dc865038e1bc8eeecf559ce8",
+   "claim": "writes into OUT_DIR",
+   "detail": "",
+   "evidence": [
+    "build.rs:57: fs::create_dir_all(dst)?;",
+    "build.rs:66: fs::copy(entry.path(), dst.join(entry.file_name()))?;",
+    "build.rs:184: fs::remove_dir_all(build_dir.clone()).unwrap();"
+   ],
+   "verdict": "correct"
+  },
+  {
+   "crate": "windows_aarch64_gnullvm@0.53.1",
+   "claim": "emits link directive",
+   "detail": "rustc-link-search=native={}",
+   "evidence": [
+    "build.rs:5: \"cargo:rustc-link-search=native={}\","
+   ],
+   "verdict": "correct"
+  },
+  {
+   "crate": "tikv-jemalloc-sys@0.7.1+5.3.1-0-g81034ce1f1373e37dc865038e1bc8eeecf559ce8",
+   "claim": "emits link directive",
+   "detail": "rustc-link-lib=gcc",
+   "evidence": [
+    "build.rs:374: println!(\"cargo:rustc-link-lib=gcc\");"
+   ],
+   "verdict": "correct"
+  },
+  {
+   "crate": "portable-atomic@1.15.0",
+   "claim": "reads external env var",
+   "detail": "RUSTFLAGS",
+   "evidence": [
+    "build.rs:77: println!(\"cargo:rerun-if-env-changed=RUSTFLAGS\");"
+   ],
+   "verdict": "wrong",
+   "note": "rerun-if-env-changed=RUSTFLAGS is a rerun declaration; the script never reads RUSTFLAGS"
+  },
+  {
+   "crate": "tikv-jemalloc-sys@0.7.1+5.3.1-0-g81034ce1f1373e37dc865038e1bc8eeecf559ce8",
+   "claim": "emits link directive",
+   "detail": "rustc-link-lib=unwind",
+   "evidence": [
+    "build.rs:305: println!(\"cargo:rustc-link-lib=unwind\");"
+   ],
+   "verdict": "correct"
+  },
+  {
+   "crate": "aws-lc-sys@0.47.0",
+   "claim": "emits link directive",
+   "detail": "rustc-link-lib={crypto_kind}={}",
+   "evidence": [
+    "builder/system_library.rs:407: println!(\"cargo:rustc-link-lib={crypto_kind}={}\", crypto_lib.name);"
+   ],
+   "verdict": "correct"
+  },
+  {
+   "crate": "aws-lc-rs@1.19.0",
+   "claim": "reads external env var",
+   "detail": "AWS_LC_RS_DEV_TESTS_ONLY",
+   "evidence": [
+    "build.rs:31: if let Ok(dev_tests) = env::var(\"AWS_LC_RS_DEV_TESTS_ONLY\") {"
+   ],
+   "verdict": "correct"
+  },
+  {
+   "crate": "aws-lc-sys@0.47.0",
+   "claim": "reads external env var",
+   "detail": "CMAKE",
+   "evidence": [
+    "builder/cmake_builder.rs:713: env::set_var(\"CMAKE\", cmake_cmd);"
+   ],
+   "verdict": "wrong",
+   "note": "env::set_var(\"CMAKE\", ...) sets the variable; the read pattern matched set_var"
+  },
+  {
+   "crate": "clang-sys@1.9.1",
+   "claim": "reads external env var",
+   "detail": "_CLANG_SYS_TEST_OS",
+   "evidence": [
+    "build/macros.rs:12: let var = ::std::env::var(\"_CLANG_SYS_TEST_OS\");"
+   ],
+   "verdict": "wrong",
+   "note": "read only inside `cfg!(test) && ...`, which is false in a real build"
+  },
+  {
+   "crate": "ntapi@0.4.3",
+   "claim": "emits link directive",
+   "detail": "rustc-link-lib=winapi_ntdll",
+   "evidence": [
+    "build.rs:11: println!(\"cargo:rustc-link-lib=winapi_ntdll\");"
+   ],
+   "verdict": "correct"
+  },
+  {
+   "crate": "aws-lc-sys@0.47.0",
+   "claim": "reads external env var",
+   "detail": "LDFLAGS",
+   "evidence": [
+    "builder/cc_builder.rs:896: if let Ok(ldflags) = std::env::var(\"LDFLAGS\") {"
+   ],
+   "verdict": "correct"
+  },
+  {
+   "crate": "aws-lc-sys@0.47.0",
+   "claim": "reads external env var",
+   "detail": "CFLAGS_thumbv8m_main_none_eabi",
+   "evidence": [
+    "builder/cc_builder.rs:1424: env::var(\"CFLAGS_thumbv8m_main_none_eabi\").unwrap(),"
+   ],
+   "verdict": "wrong",
+   "note": "inside a #[cfg(test)] unit-test module of the build script"
+  },
+  {
+   "crate": "libgit2-sys@0.18.8+1.9.7",
+   "claim": "emits link directive",
+   "detail": "rustc-link-lib=winhttp",
+   "evidence": [
+    "build.rs:313: println!(\"cargo:rustc-link-lib=winhttp\");"
+   ],
+   "verdict": "correct"
+  },
+  {
+   "crate": "icu_locid_transform_data@1.5.1",
+   "claim": "reads external env var",
+   "detail": "ICU4X_DATA_DIR",
+   "evidence": [
+    "build.rs:6: if std::env::var(\"ICU4X_DATA_DIR\").is_ok() {"
+   ],
+   "verdict": "correct"
+  },
+  {
+   "crate": "ntapi@0.4.3",
+   "claim": "reads external env var",
+   "detail": "WINAPI_NO_BUNDLED_LIBRARIES",
+   "evidence": [
+    "build.rs:8: if var(\"WINAPI_NO_BUNDLED_LIBRARIES\").is_ok() {"
+   ],
+   "verdict": "correct"
+  },
+  {
+   "crate": "doc-comment@0.3.4",
+   "claim": "spawns process",
+   "detail": "rustc",
+   "evidence": [
+    "build.rs:4: if let Ok(v) = Command::new(\"rustc\").arg(\"--version\").output() {"
+   ],
+   "verdict": "correct"
+  },
+  {
+   "crate": "libsqlite3-sys@0.40.0",
+   "claim": "reads external env var",
+   "detail": "SQLITE_MAX_EXPR_DEPTH",
+   "evidence": [
+    "build.rs:330: if let Ok(limit) = env::var(\"SQLITE_MAX_EXPR_DEPTH\") {"
+   ],
+   "verdict": "correct"
+  },
+  {
+   "crate": "portable-atomic-util@0.2.8",
+   "claim": "reads external env var",
+   "detail": "PORTABLE_ATOMIC_DENY_WARNINGS",
+   "evidence": [
+    "build.rs:17: if env::var_os(\"PORTABLE_ATOMIC_DENY_WARNINGS\").is_some() {"
+   ],
+   "verdict": "correct"
+  },
+  {
+   "crate": "snap@1.1.2",
+   "claim": "writes into OUT_DIR",
+   "detail": "",
+   "evidence": [
+    "build.rs:30: let mut out = io::BufWriter::new(File::create(out_path)?);",
+    "build.rs:71: let mut out = io::BufWriter::new(File::create(out_path)?);"
+   ],
+   "verdict": "correct"
+  },
+  {
+   "crate": "aws-lc-sys@0.47.0",
+   "claim": "reads external env var",
+   "detail": "TARGET_CFLAGS",
+   "evidence": [
+    "builder/cc_builder.rs:1242: assert!(env::var(\"TARGET_CFLAGS\").is_err());"
+   ],
+   "verdict": "wrong",
+   "note": "inside a #[cfg(test)] unit-test module of the build script"
+  },
+  {
+   "crate": "clang-sys@1.9.1",
+   "claim": "emits link directive",
+   "detail": "rustc-link-search={}",
+   "evidence": [
+    "build/dynamic.rs:230: println!(\"cargo:rustc-link-search={}\", directory.display());",
+    "build/dynamic.rs:242: println!(\"cargo:rustc-link-search={}\", lib.display());"
+   ],
+   "verdict": "correct"
+  },
+  {
+   "crate": "openssl-sys@0.9.118",
+   "claim": "spawns process",
+   "detail": "bindgen",
+   "evidence": [
+    "build/run_bindgen.rs:237: let mut bindgen_cmd = process::Command::new(\"bindgen\");",
+    "build/run_bindgen.rs:373: let mut bindgen_cmd = process::Command::new(\"bindgen\");"
+   ],
+   "verdict": "correct"
+  },
+  {
+   "crate": "libc@0.2.191",
+   "claim": "spawns process",
+   "detail": "emcc",
+   "evidence": [
+    "build.rs:585: let output = Command::new(emcc).arg(\"-dumpversion\").output().ok()?;"
+   ],
+   "verdict": "correct"
+  },
+  {
+   "crate": "aws-lc-sys@0.47.0",
+   "claim": "emits link directive",
+   "detail": "rustc-link-lib={}={}",
+   "evidence": [
+    "builder/cmake_builder.rs:741: \"cargo:rustc-link-lib={}={}\",",
+    "builder/cmake_builder.rs:748: \"cargo:rustc-link-lib={}={}\","
+   ],
+   "verdict": "correct"
+  },
+  {
+   "crate": "rustix@1.1.6",
+   "claim": "spawns process",
+   "detail": "rustc",
+   "evidence": [
+    "build.rs:246: let mut cmd = std::process::Command::new(wrapper);",
+    "build.rs:251: std::process::Command::new(rustc)"
+   ],
+   "verdict": "correct"
+  }
+ ]
+}

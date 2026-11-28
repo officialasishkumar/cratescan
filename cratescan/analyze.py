@@ -50,7 +50,7 @@ NET_CODE = re.compile(
     r"(?:git2|gix)\s*::\s*(?:build\s*::\s*RepoBuilder|Remote|FetchOptions|clone|prepare_clone)|"
     r"\bRepository\s*::\s*clone\b)")
 SPAWN = re.compile(r"\b(?:Command|process\s*::\s*Command)\s*::\s*new\s*\(")
-ENV_READ = re.compile(r"\b(?:[a-z_]*_)?(?:var|var_os|getenv|get_env|tracked_env|env_var)\s*\(\s*\"([A-Za-z_][A-Za-z0-9_]*)\"")
+ENV_READ = re.compile(r"\b(?!set_|remove_)(?:[a-z_]*_)?(?:var|var_os|getenv|get_env|tracked_env|env_var)\s*\(\s*\"([A-Za-z_][A-Za-z0-9_]*)\"")
 ENV_MACRO = re.compile(r"\b(?:env|option_env)\s*!\s*\(\s*\"([A-Za-z_][A-Za-z0-9_]*)\"")
 RERUN_ENV = re.compile(r"rerun-if-env-changed=([A-Za-z_][A-Za-z0-9_]*)")
 WRITE = re.compile(r"\b(?:(?:fs\s*::\s*)(write|copy|create_dir_all|create_dir|remove_file|remove_dir_all|rename|hard_link)"
@@ -61,6 +61,36 @@ DIRECTIVE = re.compile(r"cargo::?(rustc-link-lib|rustc-link-search|rustc-link-ar
 URL = re.compile(r"\b(?:https?|ftp)://[^\s\"'<>)\\]+")
 MOD_DECL = re.compile(r"(?:#\s*\[\s*path\s*=\s*\"([^\"]+)\"\s*\]\s*)?(?:pub(?:\s*\([^)]*\))?\s+)?mod\s+([A-Za-z_][A-Za-z0-9_]*)\s*;")
 INCLUDE = re.compile(r"\binclude\s*!\s*\(\s*\"([^\"]+)\"\s*\)")
+
+
+CFG_TEST = re.compile(r"#\s*\[\s*cfg\s*\(\s*test\s*\)\s*\]")
+
+
+def drop_test_items(full, nostr):
+    """Blank items marked #[cfg(test)] (unit tests inside build script modules never run during a build)."""
+    spans = []
+    for m in CFG_TEST.finditer(nostr):
+        semi, brace = nostr.find(";", m.end()), nostr.find("{", m.end())
+        if brace < 0 or (0 <= semi < brace):
+            end = semi + 1 if semi >= 0 else m.end()
+        else:
+            body = rustlex.balanced(nostr, brace)
+            end = brace + len(body) + 2
+        spans.append((m.start(), end))
+    if not spans:
+        return full, nostr
+
+    def blank(text):
+        out, last = [], 0
+        for a, b in spans:
+            if a < last:
+                continue
+            out.append(text[last:a])
+            out.append("".join(c if c == "\n" else " " for c in text[a:b]))
+            last = b
+        out.append(text[last:])
+        return "".join(out)
+    return blank(full), blank(nostr)
 
 
 def classify_env(name):
@@ -157,7 +187,7 @@ def build_script_sources(files, build_path, limit=60):
             continue
         text = files[path].decode("utf-8", "replace")
         out[path] = text
-        code = rustlex.strip(text)
+        code, _ = drop_test_items(rustlex.strip(text), rustlex.strip(text, strings=True))
         d = posixpath.dirname(path)
         stem = posixpath.splitext(posixpath.basename(path))[0]
         sub = d if is_root or stem == "mod" else posixpath.join(d, stem)
@@ -192,7 +222,7 @@ def _resolve(code, expr, before, depth=2):
     """Expand a bare identifier through `let` bindings, up to depth levels."""
     text = expr
     for _ in range(depth):
-        m = re.fullmatch(r"\s*&?\s*(?:mut\s+)?([a-z_][A-Za-z0-9_]*)\s*(?:\.\s*(?:clone|as_ref|as_path|to_path_buf)\(\s*\))?\s*", text)
+        m = re.fullmatch(r"\s*&?\s*(?:mut\s+)?([A-Za-z_][A-Za-z0-9_]*)\s*(?:\.\s*(?:clone|as_ref|as_path|to_path_buf)\(\s*\))?\s*", text)
         if not m:
             break
         val = _lookup_let(code, m[1], before)
@@ -203,9 +233,12 @@ def _resolve(code, expr, before, depth=2):
 
 
 PROGRAM_HINTS = [
-    ("rustc", re.compile(r"\bRUSTC\b|\brustc\b|\bRUSTC_WRAPPER\b", re.I)),
-    ("C/C++ compiler", re.compile(r"\b(?:cc|cxx|compiler|gcc|clang|\"CC\"|\"CXX\"|get_compiler|tool)\b")),
+    ("rustc", re.compile(r"rustc|wrapper", re.I)),
+    ("C/C++ compiler", re.compile(r"\b(?:cc|cxx|compiler|gcc|clang|\"CC\"|\"CXX\"|get_compiler)\b")),
     ("cargo", re.compile(r"\bCARGO\b|\bcargo\b")),
+    ("make", re.compile(r"\bmake(?:_cmd|_program|_tool)?\b", re.I)),
+    ("strip", re.compile(r"\bstrip\b")),
+    ("llvm-config", re.compile(r"llvm_config|llvm-config", re.I)),
 ]
 
 
@@ -267,6 +300,11 @@ def analyse_build_script(sources):
     for path, text in sources.items():
         full = rustlex.strip(text)            # comments blanked, strings kept
         nostr = rustlex.strip(text, strings=True)
+        full, nostr = drop_test_items(full, nostr)
+        live = set()                          # offsets of string literals that survive the cfg(test) blanking
+        for off, _ in rustlex.string_literals(text):
+            if nostr[off:off + 1] != " ":
+                live.add(off)
 
         def add(kind, detail, off, how=None):
             ln = rustlex.line_of(text, off)
@@ -307,6 +345,8 @@ def analyse_build_script(sources):
                 args = args[cut + 1:] if cut is not None else args
             add("write", classify_write_target(full, args.strip(), m.start()), m.start(), op)
         for off, lit in rustlex.string_literals(text):
+            if off not in live:
+                continue
             for d in DIRECTIVE.finditer(lit):
                 kind = d[1]
                 if kind.startswith("rustc-link") or kind in ("rustc-flags", "rustc-cdylib-link-arg"):
@@ -318,9 +358,8 @@ def analyse_build_script(sources):
                 kind = "archive_url" if url.lower().split("?")[0].endswith(ARCHIVE_EXT) else "url"
                 add(kind, url, off)
             for e in RERUN_ENV.finditer(lit):
-                if e[1] not in seen_env:
-                    seen_env.add(e[1])
-                    add("env", e[1], off, classify_env(e[1]))
+                # declared as an input via rerun-if-env-changed; not counted as a read
+                add("env_watch", e[1], off, classify_env(e[1]))
     return findings
 
 
@@ -350,6 +389,7 @@ def summarise_build(findings, build_deps):
         "archive_urls": sorted({f["detail"] for f in kinds.get("archive_url", [])}),
         "env_external": sorted({f["detail"] for f in kinds.get("env", []) if f.get("how") == "external"}),
         "env_cargo": sorted({f["detail"] for f in kinds.get("env", []) if f.get("how") == "cargo"}),
+        "env_watched": sorted({f["detail"] for f in kinds.get("env_watch", [])}),
         "writes": sorted({f["detail"] for f in kinds.get("write", []) if f.get("how") not in ("remove_file", "remove_dir_all")}),
         "writes_outside_out_dir": any(f["detail"] in ("source_tree", "absolute") and
                                       f.get("how") not in ("remove_file", "remove_dir_all")

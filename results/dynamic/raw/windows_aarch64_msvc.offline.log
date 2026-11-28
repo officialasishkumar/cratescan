@@ -1,0 +1,17 @@
+   Compiling windows_aarch64_msvc v0.53.1
+   Compiling probe v0.1.0 (/tmp/probe)
+warning: unused dependency `windows_aarch64_msvc`
+ --> Cargo.toml:7:1
+  |
+7 | windows_aarch64_msvc = "=0.53.1"
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  |
+  = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `windows_aarch64_msvc`
+warning: `probe` (manifest) generated 1 warning
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 4.08s
+
+buildtrace: cargo build --locked
+exit 0 after 4.3s; 0 hosts, 0 B down, 0 B up
+
+offline run: exit 0 after 4.3s — the command works without the network

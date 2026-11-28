@@ -1,0 +1,19 @@
+   Compiling proc-macro2 v1.0.107
+   Compiling quote v1.0.47
+   Compiling unicode-ident v1.0.27
+   Compiling probe v0.1.0 (/tmp/probe)
+warning: unused dependency `quote`
+ --> Cargo.toml:7:1
+  |
+7 | quote = "=1.0.47"
+  | ^^^^^^^^^^^^^^^^^
+  |
+  = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `quote`
+warning: `probe` (manifest) generated 1 warning
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 2.75s
+
+buildtrace: cargo build --locked
+exit 0 after 2.8s; 0 hosts, 0 B down, 0 B up
+
+offline run: exit 0 after 2.8s — the command works without the network

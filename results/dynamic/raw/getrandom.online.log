@@ -1,0 +1,19 @@
+   Compiling libc v0.2.191
+   Compiling getrandom v0.4.3
+   Compiling cfg-if v1.0.5
+   Compiling probe v0.1.0 (/tmp/probe)
+warning: unused dependency `getrandom`
+ --> Cargo.toml:7:1
+  |
+7 | getrandom = "=0.4.3"
+  | ^^^^^^^^^^^^^^^^^^^^
+  |
+  = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `getrandom`
+warning: `probe` (manifest) generated 1 warning
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 4.10s
+
+buildtrace: cargo build --locked
+exit 0 after 4.2s; 0 hosts, 0 B down, 0 B up
+no network traffic observed
+report written to /out/getrandom.online.json

@@ -1,0 +1,8 @@
+    Updating crates.io index
+      Adding rustix =1.1.6 to dependencies
+             Features:
+             + alloc
+             + std
+             32 deactivated features
+    Updating crates.io index
+     Locking 7 packages to highest Rust 1.100.0 compatible versions

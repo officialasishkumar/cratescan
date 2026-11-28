@@ -152,7 +152,8 @@ class AnalyseTest(unittest.TestCase):
         self.assertEqual(b["network_build_deps"], ["ureq"])
         self.assertTrue(b["can_network"])
         self.assertEqual(b["archive_urls"], ["https://example.org/foo-1.0.tar.gz"])
-        self.assertEqual(b["env_external"], ["FOO_DIR", "FOO_STATIC"])
+        self.assertEqual(b["env_external"], ["FOO_STATIC"])
+        self.assertEqual(b["env_watched"], ["FOO_DIR"])
         self.assertIn("OUT_DIR", b["env_cargo"])
         self.assertIn("RUSTC", b["env_cargo"])
         self.assertTrue(b["writes_outside_out_dir"])
@@ -200,6 +201,24 @@ class AnalyseTest(unittest.TestCase):
         f = analyze.analyse_build_script({"build.rs": src})
         progs = [x["detail"] for x in f if x["kind"] == "spawn"]
         self.assertEqual(progs, ["emcc", "rustc", "$PROTOC"])
+
+    def test_set_var_and_test_code_are_not_reads(self):
+        src = '''
+        fn main() {
+            unsafe { std::env::set_var("CMAKE", "/usr/bin/cmake"); }
+            let _ = std::env::var("REAL_ONE");
+        }
+        #[cfg(test)]
+        mod tests {
+            #[test]
+            fn t() { assert!(std::env::var("TEST_ONLY").is_err()); println!("cargo:rustc-link-lib=testlib"); }
+        }
+        #[cfg(test)]
+        mod more;
+        '''
+        f = analyze.analyse_build_script({"build.rs": src})
+        self.assertEqual([x["detail"] for x in f if x["kind"] == "env"], ["REAL_ONE"])
+        self.assertEqual([x for x in f if x["kind"] == "link"], [])
 
     def test_command_env_is_not_a_read(self):
         f = analyze.analyse_build_script({"build.rs": 'fn main(){ Command::new("make").env("CFLAGS", "-O2"); }'})

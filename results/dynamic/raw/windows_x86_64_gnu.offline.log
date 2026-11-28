@@ -1,0 +1,17 @@
+   Compiling windows_x86_64_gnu v0.53.1
+   Compiling probe v0.1.0 (/tmp/probe)
+warning: unused dependency `windows_x86_64_gnu`
+ --> Cargo.toml:7:1
+  |
+7 | windows_x86_64_gnu = "=0.53.1"
+  | ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  |
+  = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `windows_x86_64_gnu`
+warning: `probe` (manifest) generated 1 warning
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 1.94s
+
+buildtrace: cargo build --locked
+exit 0 after 2.0s; 0 hosts, 0 B down, 0 B up
+
+offline run: exit 0 after 2.0s — the command works without the network

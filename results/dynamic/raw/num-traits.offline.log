@@ -1,0 +1,18 @@
+   Compiling autocfg v1.5.1
+   Compiling num-traits v0.2.19
+   Compiling probe v0.1.0 (/tmp/probe)
+warning: unused dependency `num-traits`
+ --> Cargo.toml:7:1
+  |
+7 | num-traits = "=0.2.19"
+  | ^^^^^^^^^^^^^^^^^^^^^^
+  |
+  = note: `cargo::unused_dependencies` is set to `warn` by default
+help: consider removing the dependency on `num-traits`
+warning: `probe` (manifest) generated 1 warning
+    Finished `dev` profile [unoptimized + debuginfo] target(s) in 4.63s
+
+buildtrace: cargo build --locked
+exit 0 after 4.7s; 0 hosts, 0 B down, 0 B up
+
+offline run: exit 0 after 4.7s — the command works without the network

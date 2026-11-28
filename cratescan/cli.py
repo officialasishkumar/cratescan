@@ -72,6 +72,8 @@ def cmd_sample(a):
             pool.append((r, "can do network", ", ".join(b["net_code"] + b["network_build_deps"] + b["spawns_network_tool"])))
         if b["writes_outside_out_dir"]:
             pool.append((r, "writes outside OUT_DIR", ""))
+        if "out_dir" in b["writes"]:
+            pool.append((r, "writes into OUT_DIR", ""))
         for e in b["env_external"]:
             pool.append((r, "reads external env var", e))
         for l in b["link_directives"]:
@@ -84,6 +86,7 @@ def cmd_sample(a):
               or (claim == "reads external env var" and f["kind"] == "env" and f["detail"] == detail)
               or (claim == "emits link directive" and f["kind"] == "link" and f["detail"] == detail)
               or (claim == "writes outside OUT_DIR" and f["kind"] == "write" and f["detail"] in ("source_tree", "absolute"))
+              or (claim == "writes into OUT_DIR" and f["kind"] == "write" and f["detail"] == "out_dir")
               or (claim == "can do network" and f["kind"] == "net_code")]
         out.append({"crate": f"{r['name']}@{r['version']}", "claim": claim, "detail": detail,
                     "evidence": [f"{e['file']}:{e['line']}: {e['text']}" for e in ev[:3]]})
